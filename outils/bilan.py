@@ -5,7 +5,7 @@ ajouts, suppressions (passés / retirés des sources), doublons fusionnés, tota
 Usage : python3 -I bilan.py <ancien events.json> <nouveau events.json> <bilan.json à écrire> [--fusions journal.txt] [--note "remarque"]...
 COÛT API (demande d'Ad du 05/12/2026, 20h15) : ajouter --pages-lues N (nombre de pages web réellement lues pendant
 la mise à jour, pages vides et fiches événement comprises, refus non comptés) : le bilan estime alors le coût d'une clé
-API Claude pour 2 mises à jour complètes par semaine (8,7 par mois), avec la même méthode que le test du 05/12/2026 14h56.
+API Claude pour UNE synchronisation complète par semaine, le vendredi à 5h (≈ 4,33 par mois ; précision d'Ad du 06/12/2026), avec la même méthode que le test du 05/12/2026 14h56.
 TEMPS DE SYNCHRO, DÉTAIL DES PAGES, DOUBLONS (demande d'Ad du 06/12/2026, à chaque mise à jour) :
 --debut "AAAA-MM-JJTHH:MM:SS+01:00" (heure notée au tout début de la mise à jour, `date -Iseconds` en TZ Europe/Paris),
 --fin (facultatif, par défaut maintenant), --pages-detail "salles=49;fest.fr=59;..." (pages lues par type),
@@ -42,7 +42,7 @@ def light(e):
 # Sonnet 5.5 2/10, Opus 5.5 4/20, cache lu 10 %, 1 € = 1,09 $). Haiku 0,85 €, Sonnet 10,50 €, Opus 21 € pour 263 pages.
 PAGES_TEST = 263
 COUT_TEST = [("Haiku", 0.85, "conseillé"), ("Sonnet", 10.50, "plus fort"), ("Opus", 21.00, "le plus fort")]
-MAJ_PAR_MOIS = 8.7   # 2 mises à jour par semaine
+MAJ_PAR_MOIS = 4.33  # 1 synchronisation par semaine, le vendredi à 5h (52/12 ; demande d'Ad du 06/12/2026)
 KIT_TEL_QUEL_HAIKU = 10.0  # kit API livré le 28/11, non réglé, pour 263 pages (et il ne lit pas tout)
 
 def cout_api(pages):
@@ -149,7 +149,7 @@ def main():
     eu = lambda x: f"{x:.2f}".replace(".", ",") + " €"
     if pages_lues:
         c = bilan["cout_api"]
-        print(f"Coût avec une clé API Claude, 2 mises à jour complètes par semaine (≈ 8,7 par mois), pour {pages_lues} pages lues :")
+        print(f"Coût avec une clé API Claude, 1 synchronisation par semaine le vendredi à 5h (≈ 4,33 par mois), pour {pages_lues} pages lues :")
         for m in c["modeles"]:
             print(f"- {m['modele']} ({m['note']}) : ≈ {eu(m['par_maj'])} par mise à jour, ≈ {eu(m['par_mois'])} par mois")
         print(f"Prudence Haiku (x2) : ≈ {eu(c['prudence_haiku_mois'])} par mois au maximum. Kit tel quel (non réglé), Haiku : ≈ {eu(c['kit_tel_quel_haiku_maj'])} par mise à jour.")

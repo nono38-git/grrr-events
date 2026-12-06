@@ -412,28 +412,28 @@
 ],
 "cout_api": {
 "pages_lues": 11,
-"maj_par_mois": 8.7,
+"maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
 "par_maj": 0.04,
-"par_mois": 0.31
+"par_mois": 0.17
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
 "par_maj": 0.44,
-"par_mois": 3.82
+"par_mois": 1.91
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
 "par_maj": 0.88,
-"par_mois": 7.64
+"par_mois": 3.81
 }
 ],
-"prudence_haiku_mois": 0.62,
+"prudence_haiku_mois": 0.34,
 "kit_tel_quel_haiku_maj": 0.42,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 },

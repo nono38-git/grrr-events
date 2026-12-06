@@ -517,7 +517,8 @@ input,select,textarea,button,details,dialog{color-scheme:light}
         <h3 class="fam-t">🔄 Mise à jour et horizon</h3>
         <ul>
           <li><b>Chaque matin à 5h</b> : événements passés retirés, nouveaux ajoutés, horaires de cinéma du jour.</li>
-          <li><b>Bilan</b> : touchez « MAJ … » en haut à gauche (annulations des 7 prochains jours en tête, puis <b>temps de synchro</b> : début, fin, durée et pages lues, chiffres, coût estimé en euros d'une clé API Claude pour 2 mises à jour par semaine, <b>détail des ajouts et des suppressions</b>, et <b>doublons</b> fusionnés, retirés ou à vérifier).</li>
+          <li><b>Bilan</b> : touchez « MAJ … » en haut à gauche (annulations des 7 prochains jours en tête, puis <b>temps de synchro</b> : début, fin, durée et pages lues, chiffres, coût estimé en euros d'une clé API Claude pour 1 synchronisation par semaine, le vendredi à 5h, <b>détail des ajouts et des suppressions</b>, et <b>doublons</b> fusionnés, retirés ou à vérifier).</li>
+          <li><b>Clé API Claude (option)</b> : coût estimé pour <b>1 synchronisation complète par semaine, le vendredi à 5h</b>. Repère pour une synchro complète (≈ 263 pages) : Haiku ≈ 0,85 € par semaine, soit ≈ 3,70 € par mois (conseillé) ; Sonnet ≈ 46 € par mois ; Opus ≈ 91 € par mois. Le bilan recalcule ce coût à chaque mise à jour selon les pages réellement lues.</li>
           <li><b>Horizon</b> : 3 mois pour toutes les activités, 1 an pour les concerts.</li>
           <li><b>Exceptions</b> : le <b>Summum</b> et son Auditorium en entier (toutes les dates annoncées) ; <b>La Belle Électrique</b>, <b>Alpexpo</b>, le <b>Palais des Sports</b> et <b>Le Grand Angle</b> (Voiron) sur 1 an pour toutes les activités.</li>
         </ul>
@@ -542,7 +543,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
           <li><b>iPhone</b> : dans Safari, bouton Partager, puis « Sur l'écran d'accueil ».</li>
           <li><b>Android</b> : menu ⋮, puis « Ajouter à l'écran d'accueil ».</li>
           <li><b>Icône</b> : l'explosion « GRRR! » jaune et rouge sur fond menthe (depuis le 6 déc.). Si l'ancienne icône reste affichée, supprimez le raccourci et ajoutez-le de nouveau.</li>
-          <li><b>Mode nuit</b> : l'appli garde toujours ses couleurs pop art (fond menthe), même quand le téléphone est en mode sombre (depuis le 6 déc.). Si un navigateur assombrit quand même la page (Samsung Internet par exemple), désactivez son « mode sombre des sites web » dans ses réglages.</li>
+          <li><b>Mode nuit</b> : l'appli garde toujours ses couleurs pop art (fond menthe), même quand le téléphone est en mode sombre (depuis le 6 déc.). Avec <b>Samsung Internet</b>, qui assombrit les pages de force : menu ☰ → Paramètres → Labs → activer « Utiliser le thème sombre des sites web » (ou couper le mode sombre du navigateur dans le menu ☰).</li>
         </ul>
       </section>
       <button type="button" class="memo-close">✕ Fermer le mémo</button>
@@ -941,11 +942,11 @@ function renderBilan() {
     <table><thead><tr><th>Catégorie</th><th>Avant</th><th>Après</th><th>+</th><th>−</th></tr></thead><tbody>` +
     (b.categories || []).map(r => { const c = CATS[r.cat] || CATS.autre; return `<tr><td><span class="dot" style="background:var(${c.color})"></span>${esc(c.label)}</td><td>${r.avant}</td><td><b>${r.apres}</b></td><td class="p">${r.plus ? "+" + r.plus : ""}</td><td class="m">${r.moins ? "−" + r.moins : ""}</td></tr>`; }).join("") +
     `<tr><td><b>Total</b></td><td>${b.avant}</td><td><b>${b.apres}</b></td><td></td><td></td></tr></tbody></table></div>`;
-  // Coût d'une clé API Claude pour 2 mises à jour par semaine, estimé sur les pages lues ce matin (demande d'Ad, 05/12/2026)
+  // Coût d'une clé API Claude pour 1 synchronisation par semaine (vendredi 5h, précision d'Ad du 06/12/2026), estimé sur les pages lues ce matin (demande d'Ad, 05/12/2026)
   const ca = b.cout_api;
   if (ca && ca.modeles) {
     const eu = x => x.toFixed(2).replace(".", ",") + " €";
-    h += `<div class="case"><h3>💶 Coût avec une clé API Claude</h3><p class="vide" style="margin-bottom:8px">Pour 2 mises à jour complètes par semaine (≈ ${String(ca.maj_par_mois).replace(".", ",")} par mois), d'après les <b>${ca.pages_lues} pages</b> lues par cette mise à jour.</p>
+    h += `<div class="case"><h3>💶 Coût avec une clé API Claude</h3><p class="vide" style="margin-bottom:8px">Pour <b>1 synchronisation complète par semaine, le vendredi à 5h</b> (≈ ${String(ca.maj_par_mois).replace(".", ",")} par mois), d'après les <b>${ca.pages_lues} pages</b> lues par cette mise à jour.</p>
       <table><thead><tr><th>Modèle</th><th>Par mise à jour</th><th>Par mois</th></tr></thead><tbody>` +
       ca.modeles.map(m => `<tr><td>${esc(m.modele)} <small>(${esc(m.note)})</small></td><td>≈ ${eu(m.par_maj)}</td><td><b>≈ ${eu(m.par_mois)}</b></td></tr>`).join("") +
       `</tbody></table><small style="display:block;margin-top:8px;font-weight:700">Estimation sans vraie clé, sur la base du test complet du 05/12 (14h56). Haiku conseillé : prévoir le double par prudence, soit ≈ ${eu(ca.prudence_haiku_mois)} par mois au maximum. Le kit API tel quel (non réglé) coûterait ≈ ${eu(ca.kit_tel_quel_haiku_maj)} par mise à jour avec Haiku.</small></div>`;
