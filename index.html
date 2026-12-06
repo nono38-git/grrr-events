@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><head><meta charset=utf-8><meta name="color-scheme" content="only light"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:only light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="fr"><head><meta charset=utf-8><meta name="color-scheme" content="light dark"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Grrr Events</title>
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -93,7 +93,7 @@ footer { color: var(--muted); font-size: 12px; padding-block: 0 32px }
 
 :root:root:root{--bg:#86e8c8;--surface:#ffffff;--fg:#111;--muted:#3a3a3a;--line:#111;--accent:#111;--accent-soft:#ff5a4e;
 --c-concert:#ff5a4e;--c-sport:#14b86e;--c-expo:#8a4dff;--c-cinema:#2f6bff;--c-spectacle:#ff3fa4;--c-autre:#ffb000;--c-salon:#00a6c2;
---display:"Bangers",Impact,sans-serif;--body:"Nunito",sans-serif;color-scheme:only light}
+--display:"Bangers",Impact,sans-serif;--body:"Nunito",sans-serif;color-scheme:light dark}
 body{background:#86e8c8 radial-gradient(#5fd3ad 24%,transparent 25%) 0 0/13px 13px}
 .mast svg{color:#ff5a4e;opacity:1;height:56px;filter:drop-shadow(3px 3px 0 #111)}
 h1{font-weight:400;font-size:clamp(46px,12vw,72px);line-height:.95;letter-spacing:.03em;color:#ffffff;-webkit-text-stroke:2.5px #111;paint-order:stroke fill;text-shadow:5px 5px 0 #ff5a4e,7px 7px 0 #111;transform:rotate(-2deg);margin:54px 0 52px}
@@ -234,7 +234,7 @@ html.pc .bar .wrap>.row{max-width:760px}
 /* ===== Maquette BD : Comics américain, fond menthe (choix d'Ad) ===== */
 :root:root:root:root{--bg:#86e8c8;--surface:#fff;--fg:#111;--muted:#111;--line:#111;--accent:#111;--accent-soft:#ff2b2b;
 --c-concert:#111111;/* Concerts en noir (choix d'Ad, 05/12/2026) */--c-autre:#ff8a00;--c-sport:#14a44d;--c-expo:#7a3cff;--c-cinema:#1f5fe0;--c-spectacle:#ff2e88;--c-salon:#00a6c2;
---display:"Bangers",Impact,sans-serif;--body:"Nunito",sans-serif;color-scheme:only light}
+--display:"Bangers",Impact,sans-serif;--body:"Nunito",sans-serif;color-scheme:light dark}
 body{background:#86e8c8 radial-gradient(#5fd3ad 24%,transparent 25%) 0 0/13px 13px;color:#111}
 /* Titre façon couverture d'album + onomatopée en éclat */
 .mast h1{font-family:var(--display);color:#fff;-webkit-text-stroke:3px #111;paint-order:stroke fill;text-shadow:6px 6px 0 #e8231f,9px 9px 0 #111;letter-spacing:.04em}
@@ -447,6 +447,10 @@ a[href]{text-decoration:underline!important;text-decoration-thickness:2px;text-u
 .lieu-panel .lieu-list li{padding:11px 12px;font-size:15px}
 html.lieu-ouvert,html.lieu-ouvert body{overflow:hidden}
 html.pc .lieu-panel{max-width:760px;margin:0 auto}
+
+/* Mode nuit (06/12) : la page se déclare compatible sombre pour que le navigateur (Chrome, Samsung Internet) ne l'assombrisse pas lui-même, mais garde exactement les mêmes couleurs pop art. */
+input,select,textarea,button,details,dialog{color-scheme:light}
+@media (prefers-color-scheme: dark){html{background-color:#86e8c8}body{color:#111}}
 </style>
 
 <header class="mast"><div class="wrap">
