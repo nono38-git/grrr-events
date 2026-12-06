@@ -1,5 +1,5 @@
 // Service worker minimal : réseau d'abord, copie locale si hors ligne.
-const CACHE = "grrr-v1";
+const CACHE = "grrr-v2";
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", e => {
