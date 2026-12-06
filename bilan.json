@@ -1,0 +1,447 @@
+{
+"updated": "2026-12-06T12:56:17Z",
+"jour": "2026-12-06",
+"avant": 929,
+"apres": 959,
+"categories": [
+{
+"cat": "concert",
+"avant": 275,
+"apres": 306,
+"plus": 32,
+"moins": 0
+},
+{
+"cat": "spectacle",
+"avant": 262,
+"apres": 262,
+"plus": 0,
+"moins": 0
+},
+{
+"cat": "autre",
+"avant": 171,
+"apres": 171,
+"plus": 0,
+"moins": 0
+},
+{
+"cat": "sport",
+"avant": 77,
+"apres": 77,
+"plus": 0,
+"moins": 0
+},
+{
+"cat": "exposition",
+"avant": 32,
+"apres": 31,
+"plus": 0,
+"moins": 0
+},
+{
+"cat": "salon",
+"avant": 16,
+"apres": 16,
+"plus": 0,
+"moins": 0
+},
+{
+"cat": "cinema",
+"avant": 96,
+"apres": 96,
+"plus": 0,
+"moins": 0
+}
+],
+"alerte": [],
+"ajouts": [
+{
+"category": "concert",
+"title": "Odys'Swing",
+"start": "2026-12-09",
+"time": "20h30",
+"venue": "L'Entracte",
+"town": "Eybens",
+"genre": "Swing",
+"url": "https://www.jazz-rhone-alpes.com/events/odysswing-5/"
+},
+{
+"category": "concert",
+"title": "Jam Jazz avec Jacques Lockwood",
+"start": "2026-12-13",
+"time": "16h30",
+"venue": "Salle des fêtes",
+"town": "Gières",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/jam-jazz-avec-jacques-lockwood/"
+},
+{
+"category": "concert",
+"title": "Leo Geller Quartet",
+"start": "2027-01-14",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "André Marques Trio",
+"start": "2027-01-21",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz brésilien",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Jam session du Jazz Club",
+"start": "2027-01-24",
+"time": "15h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "5 €",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Michael Cheret Octet",
+"start": "2027-01-28",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Mickaël Minotto & Ismaël Börner Duo « Caminando »",
+"start": "2027-02-04",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz flamenco",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Filip Verneert - Enrique Simon Quartet",
+"start": "2027-02-06",
+"time": "20h30",
+"venue": "MJC, salle Atmosphère",
+"town": "Voiron",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/filip-verneert-enrique-simon-quartet/"
+},
+{
+"category": "concert",
+"title": "Alfio Origlio Quintet",
+"start": "2027-02-18",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazz-rhone-alpes.com/events/alfio-origlio-quintet/"
+},
+{
+"category": "concert",
+"title": "Big band de Saint-Martin-d'Hères",
+"start": "2027-02-21",
+"time": "17h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz big band",
+"price": "12 € (réduit 10 €)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Duo Réflections",
+"start": "2027-02-25",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Alix Logiaco Trio « From sand to land »",
+"start": "2027-03-04",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Olivier Robin Quintet",
+"start": "2027-03-06",
+"time": "20h30",
+"venue": "MJC, salle Atmosphère",
+"town": "Voiron",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/olivier-robin-quintet/"
+},
+{
+"category": "concert",
+"title": "Alfio Origlio piano solo",
+"start": "2027-03-11",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "LéNo (Leonardo Montana & Arnaud Dolmen)",
+"start": "2027-03-18",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Jam session du Jazz Club",
+"start": "2027-03-21",
+"time": "15h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "5 €",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Herbin-Cheret Quartet",
+"start": "2027-03-22",
+"time": "20h30",
+"venue": "MJC, salle Atmosphère",
+"town": "Voiron",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/herbin-cheret-quartet/"
+},
+{
+"category": "concert",
+"title": "Itinera Trio",
+"start": "2027-03-25",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "La Bedoune",
+"start": "2027-04-01",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Blues",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Solène Cairoli Trio",
+"start": "2027-04-08",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Harlem Swing Orchestra « Dancing at the Savoy »",
+"start": "2027-04-15",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Swing",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "SO Quartet « C'era una volta »",
+"start": "2027-04-22",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Diva et Jazz",
+"start": "2027-04-29",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Come Together",
+"start": "2027-05-06",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Hommage pop",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "OSS (One Shot Septet)",
+"start": "2027-05-13",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Easy Swing",
+"start": "2027-05-16",
+"time": "17h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Swing",
+"price": "12 € (réduit 10 €)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Le Bulletin Météo de Weather Report",
+"start": "2027-05-20",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz fusion",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "In Touch",
+"start": "2027-05-27",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz funk",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Michèle Burkey Quartet « Hommage à Claude Nougaro »",
+"start": "2027-06-03",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Jam session du Jazz Club",
+"start": "2027-06-06",
+"time": "15h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "5 €",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Trio Improv'iste",
+"start": "2027-06-10",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Jazz",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+},
+{
+"category": "concert",
+"title": "Garzen Trio",
+"start": "2027-06-17",
+"time": "19h30",
+"venue": "Salle Stendhal",
+"town": "Grenoble",
+"genre": "Blues rock",
+"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
+"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
+}
+],
+"retires": [],
+"passes": [],
+"fusions": [],
+"notes": [
+"Complément du 06/12 (demande d'Ad) : saison entière du Jazz Club de Grenoble (salle Stendhal) lue sur la brochure PDF du club, 27 dates ajoutées jusqu'au 17/06/2027, + 5 concerts jazz de Jazz Rhône-Alpes (Eybens, Gières, Jazz Club Voironnais)."
+],
+"cout_api": {
+"pages_lues": 11,
+"maj_par_mois": 8.7,
+"modeles": [
+{
+"modele": "Haiku",
+"note": "conseillé",
+"par_maj": 0.04,
+"par_mois": 0.31
+},
+{
+"modele": "Sonnet",
+"note": "plus fort",
+"par_maj": 0.44,
+"par_mois": 3.82
+},
+{
+"modele": "Opus",
+"note": "le plus fort",
+"par_maj": 0.88,
+"par_mois": 7.64
+}
+],
+"prudence_haiku_mois": 0.62,
+"kit_tel_quel_haiku_maj": 0.42,
+"base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
+},
+"doublons_main": [
+"2027-01-15 · « La Face B : Edouard Bielle » (La Belle Électrique) retiré : même concert que « Edouard Bielle » (La Belle Électrique, La Face B)",
+"2026-07-27 · « De la Terre à l'Univers + salle immersive » (Cosmocité) en double : une copie retirée"
+],
+"doublons_possibles": [
+"2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » et « Cinéma écran mobile \"le corset\" » (Salle des fêtes) : vérifié, ce sont 2 films différents, gardés"
+]
+}

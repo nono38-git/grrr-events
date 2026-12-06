@@ -1,0 +1,1049 @@
+<!doctype html><html lang="fr"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Grrr Events</title>
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#86e8c8">
+<meta name="apple-mobile-web-app-title" content="Grrr Events">
+<meta name="application-name" content="Grrr Events">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@500;700;800;900&display=swap">
+<style>
+/* Layout: masthead with mountain silhouette, sticky filter bar, then a day-by-day list of events */
+:root {
+  --bg: #f3f5f7;
+  --surface: #ffffff;
+  --fg: #17212b;
+  --muted: #5b6875;
+  --line: #dbe1e7;
+  --accent: #1f5f8b;
+  --accent-soft: #e2edf5;
+  --c-expo: #8a4f9e;
+  --c-concert: #c2562b;
+  --c-sport: #1d8a55;
+  --c-classique: #1f6f5c;
+  --c-chorale: #9a7a14;
+  --c-cinema: #2b4fa8;
+  --c-autre: #5b6875;
+  --c-salon: #0b7f8f;
+  --c-spectacle: #b0306a;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f151b; --surface: #17202a; --fg: #e8edf2; --muted: #9aa8b5; --line: #2a3643;
+  --accent: #7fb6dd; --accent-soft: #1d3142;
+  --c-expo: #c99ad8; --c-concert: #ef8f66; --c-classique: #6fc7ad; --c-chorale: #dcbf5a; --c-cinema: #8ea9ef; --c-autre: #9aa8b5; --c-spectacle: #f07fb0; --c-salon: #5fc8d6;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f151b; --surface: #17202a; --fg: #e8edf2; --muted: #9aa8b5; --line: #2a3643;
+  --accent: #7fb6dd; --accent-soft: #1d3142;
+  --c-expo: #c99ad8; --c-concert: #ef8f66; --c-classique: #6fc7ad; --c-chorale: #dcbf5a; --c-cinema: #8ea9ef; --c-autre: #9aa8b5; --c-spectacle: #f07fb0; --c-salon: #5fc8d6;
+  color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5 }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+header.mast { padding-block: 28px 8px }
+.mast svg { display: block; width: 100%; height: 48px; color: var(--accent); opacity: .5 }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(30px, 6vw, 44px); line-height: 1.05; margin: 10px 0 6px; text-wrap: balance }
+.sub { color: var(--muted); margin: 0 }
+.updated { font-size: 13px; color: var(--muted); margin-top: 6px; font-variant-numeric: tabular-nums }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding-block: 12px }
+.bar .wrap { display: flex; flex-direction: column; gap: 10px }
+.chips { display: flex; flex-wrap: wrap; gap: 6px }
+.chip { font: 500 13px var(--body); border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 6px 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px }
+.chip .dot { width: 8px; height: 8px; border-radius: 50% }
+.chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--fg) }
+.chip:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.row { display: flex; gap: 8px; flex-wrap: wrap }
+.row input, .row select { font: 14px var(--body); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg) }
+.row input { flex: 1 1 200px; min-width: 0 }
+main { padding-block: 8px 48px }
+.day { margin-top: 22px }
+.day h2 { font-family: var(--display); font-weight: 500; font-size: 20px; margin: 0 0 8px }
+.day h2::first-letter { text-transform: uppercase }
+.day h2 small { font-family: var(--body); font-size: 12px; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; margin-left: 8px }
+.ev { display: grid; grid-template-columns: 4px 1fr; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px 12px 0; margin-bottom: 8px; overflow: hidden }
+.ev .stripe { border-radius: 0 3px 3px 0 }
+.ev > div { min-width: 0 }
+.ev h3 { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.3 }
+.ev h3 a { color: inherit; text-decoration: none }
+.ev h3 a:hover { text-decoration: underline }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--muted); margin-top: 3px }
+.tag { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase }
+.desc { margin: 6px 0 0; font-size: 14px }
+.facts { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: 13px; align-items: center }
+.price { font-weight: 600; font-variant-numeric: tabular-nums; background: var(--accent-soft); color: var(--fg); border-radius: 6px; padding: 2px 8px }
+.price.unknown { font-weight: 400; background: transparent; color: var(--muted); padding: 0 }
+.src { color: var(--muted) }
+.src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px }
+.dist { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 14px }
+.dist label { font-weight: 600 }
+.dist input[type=range] { flex: 1 1 120px; min-width: 0; accent-color: var(--accent) }
+.dist output { font-variant-numeric: tabular-nums; min-width: 4.5em; font-weight: 600; color: var(--accent) }
+.mast .wrap { position: relative }
+.help { position: absolute; top: 10px; right: max(16px, env(safe-area-inset-right, 0px)); z-index: 6; display: flex; flex-direction: column; align-items: flex-end }
+.help summary { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; list-style: none; font: 600 14px var(--body); color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 6px 14px; background: var(--surface) }
+.help summary::-webkit-details-marker { display: none }
+.help summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.help[open] summary { background: var(--accent-soft) }
+.help-body { margin-top: 8px; width: min(420px, calc(100vw - 32px)); box-shadow: 0 8px 24px rgb(0 0 0 / .18); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 14px; font-size: 14px }
+.help-body h3 { margin: 0 0 4px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+.help-body ul { margin: 0; padding-left: 18px; display: grid; gap: 3px }
+.help-body .no li::marker { content: "✕  "; color: #e8231f }
+.help-body .yes li::marker { content: "✓  "; color: var(--c-classique) }
+.empty { color: var(--muted); padding: 32px 0; text-align: center }
+footer { color: var(--muted); font-size: 12px; padding-block: 0 32px }
+@media (prefers-reduced-motion: no-preference) { .chip { transition: background .15s, border-color .15s } }
+
+:root:root:root{--bg:#86e8c8;--surface:#ffffff;--fg:#111;--muted:#3a3a3a;--line:#111;--accent:#111;--accent-soft:#ff5a4e;
+--c-concert:#ff5a4e;--c-sport:#14b86e;--c-expo:#8a4dff;--c-cinema:#2f6bff;--c-spectacle:#ff3fa4;--c-autre:#ffb000;--c-salon:#00a6c2;
+--display:"Bangers",Impact,sans-serif;--body:"Nunito",sans-serif;color-scheme:light}
+body{background:#86e8c8 radial-gradient(#5fd3ad 24%,transparent 25%) 0 0/13px 13px}
+.mast svg{color:#ff5a4e;opacity:1;height:56px;filter:drop-shadow(3px 3px 0 #111)}
+h1{font-weight:400;font-size:clamp(46px,12vw,72px);line-height:.95;letter-spacing:.03em;color:#ffffff;-webkit-text-stroke:2.5px #111;paint-order:stroke fill;text-shadow:5px 5px 0 #ff5a4e,7px 7px 0 #111;transform:rotate(-2deg);margin:54px 0 52px}
+.sub,.updated{color:#111;font-weight:800}
+.sub{display:inline-block;background:#fff;border:3px solid #111;padding:6px 10px;box-shadow:4px 4px 0 #111;color:#111;font-size:14px}
+.updated{margin-top:12px}
+.bar{background:#86e8c8;border-bottom:4px solid #111}
+.day h2{font-family:var(--display);font-weight:400;font-size:28px;letter-spacing:.05em;display:inline-block;background:#ffd23f;color:#111;border:3px solid #111;padding:0 12px;transform:rotate(-1.5deg);box-shadow:4px 4px 0 #111;margin-bottom:14px}
+.day h2 small{color:#111;display:block;margin:0 0 4px;font-size:11px}
+.ev{position:relative;border:3px solid #111;border-radius:4px;box-shadow:6px 6px 0 #111;margin-bottom:16px;grid-template-columns:10px 1fr;
+  background:#fff linear-gradient(135deg,transparent 82%,rgb(0 0 0/.0) 82%)}
+.ev::after{content:"";position:absolute;right:0;bottom:0;width:70px;height:70px;background:radial-gradient(#5fd3ad 30%,transparent 32%) 0 0/9px 9px;
+  -webkit-mask:linear-gradient(135deg,transparent 50%,#000 50%);mask:linear-gradient(135deg,transparent 50%,#000 50%);opacity:.9}
+.ev .stripe{border-radius:0;border-right:3px solid #111}
+.ev h3{font-family:var(--display);font-weight:400;font-size:23px;letter-spacing:.03em;line-height:1.1}
+.tag{font-family:var(--display);font-weight:400;font-size:15px;letter-spacing:.08em}
+.meta,.desc{font-weight:700}
+.chip,.row input,.row select{border:3px solid #111;font-weight:800;border-radius:6px;box-shadow:3px 3px 0 #111}
+.chip .dot{border:2px solid #111;width:11px;height:11px}
+.chip[aria-pressed="true"]{background:#ff5a4e;color:#fff}
+.chip[aria-pressed="true"] span{color:#fff!important}
+.dist label,.dist output{color:#111;font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.05em}
+.dist input[type=range]{accent-color:#111}
+.price{background:#ff5a4e;color:#fff;border:2px solid #111;font-weight:900;border-radius:999px;padding:2px 10px;transform:rotate(-3deg);display:inline-block}
+.src a{color:#111;font-weight:800}
+.help summary{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.05em;border:3px solid #111;border-radius:22px 22px 22px 4px;background:#fff;color:#111;box-shadow:3px 3px 0 #111;position:relative}
+.price.unknown{background:transparent;border:none;transform:none;padding:0;color:#3a3a3a;font-weight:700}
+.when{display:inline-block;margin:6px 0 2px;font:900 14px var(--body);background:#fff;color:#111;border:2px solid #111;border-radius:4px;padding:2px 8px;box-shadow:2px 2px 0 #111}
+.when.none{font-weight:700;font-size:13px;box-shadow:none;border-style:dashed;color:#3a3a3a}
+.labels{margin-left:auto;display:inline-flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;position:relative;z-index:1}
+.genre.ciné{background:#fff;transform:rotate(2deg);position:absolute;top:10px;right:12px;z-index:2;max-width:45%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cineday .chip[aria-pressed="true"]{background:#ffd23f;color:#111}
+.from-h{display:inline-flex;align-items:center;gap:6px;font:800 13px var(--body)}
+.from-h select{font:700 13px var(--body);padding:3px 6px;border:2px solid #111;border-radius:6px;box-shadow:2px 2px 0 #111;background:#fff;color:#111}
+.cineday .chip[aria-pressed="true"] span{color:#111!important}
+.genre{display:inline-block;font:800 13px var(--body);letter-spacing:.02em;background:#ffd23f;color:#111;border:2px solid #111;border-radius:3px;padding:0 6px;transform:rotate(-2deg);box-shadow:2px 2px 0 #111}
+/* Mémo au-dessus des montagnes, en haut à droite */
+header.mast{padding-top:60px}
+.help{top:-48px}
+.mast .updated{position:absolute;top:-46px;left:max(16px, env(safe-area-inset-left, 0px));right:130px;margin:0;font-size:12px;line-height:1.3}
+/* Barre de recherche et filtres compacte, qui défile avec la page (une seule zone de défilement) */
+.bar{padding-block:8px;position:static;background:transparent;border-bottom:3px solid #111}
+.bar .wrap{gap:7px}
+.chips{gap:5px}
+.chip{font:700 12.5px var(--body);padding:3px 9px;border-width:2px;box-shadow:2px 2px 0 #111;gap:5px}
+.chip .dot{width:9px;height:9px;border-width:1.5px}
+.row{gap:6px;flex-wrap:nowrap}
+.row input,.row select{font:700 13px var(--body);padding:5px 8px;border-width:2px;box-shadow:2px 2px 0 #111}
+html,body{overflow-x:hidden;overflow-x:clip}
+.row{position:relative;padding-top:20px;margin-top:7px}
+.row::before,.bar::after{content:"";position:absolute;left:50%;width:100vw;transform:translateX(-50%);height:6px;background:#111}
+.row::before{top:0}
+.bar{position:relative!important;border-bottom:none!important;padding-bottom:14px}
+.bar::after{bottom:0}
+.row select{flex:1 1 0;min-width:0}
+.dist{display:none}
+.row.dates{display:flex;gap:6px}
+.row.dates .chip{flex:1 1 0;justify-content:center;font-size:14px;padding:6px 6px}
+.lieu-row{padding-top:0!important;margin-top:0!important}
+.lieu-row::before{display:none}
+.dist{font-size:13px;gap:8px}
+.dist label,.dist output{font-size:16px}
+
+/* Filtres redessinés (28/11/2026) : stickers de catégorie, sélecteur de dates en barre segmentée, liste des lieux avec repère */
+.chips{gap:8px 7px;padding:2px 0 4px}
+.chip.cat{font:800 13.5px var(--body);padding:5px 11px 5px 9px;border:2.5px solid #111;border-radius:999px;background:#fff;color:#111;box-shadow:3px 3px 0 #111;gap:6px;transition:transform .12s,box-shadow .12s,background .12s}
+.chips .chip.cat:nth-child(odd){transform:rotate(-1.5deg)}
+.chips .chip.cat:nth-child(even){transform:rotate(1.2deg)}
+.chip.cat .dot{width:12px;height:12px;border:2px solid #111;background:var(--cc)}
+.chip.cat .n{background:#111;color:#fff!important;border-radius:999px;padding:0 6px;font-size:11px;line-height:17px;min-width:20px;text-align:center}
+.chips .chip.cat[aria-pressed="true"]{background:var(--cc);color:#fff;transform:translate(2px,2px) rotate(0);box-shadow:1px 1px 0 #111}
+.chip.cat[aria-pressed="true"] .dot{background:#fff}
+.chip.cat[aria-pressed="true"] .n{background:#fff;color:#111!important}
+.row.dates{display:block}
+.seg{display:flex;border:3px solid #111;border-radius:14px;overflow:hidden;box-shadow:4px 4px 0 #111;background:#fff}
+.seg .chip{flex:1 1 0;justify-content:center;border:none;border-radius:0;box-shadow:none;background:#fff;color:#111;font:400 19px var(--display);letter-spacing:.06em;padding:7px 4px 5px;transform:none}
+.seg .chip+.chip{border-left:3px solid #111}
+.seg .chip.mini{flex:.5 1 0;font-size:15px;letter-spacing:0;padding-inline:2px;line-height:1.05}
+@media (max-width:420px){.seg .chip{font-size:16px;letter-spacing:.02em;padding-inline:2px}.seg .chip.mini{font-size:12.5px}}
+.seg .chip[aria-pressed="true"]{background:#ffd23f;color:#111;box-shadow:inset 0 -4px 0 #ff5a4e}
+.lieu-row select{appearance:none;-webkit-appearance:none;font:800 14px var(--body);color:#111;border:3px solid #111;border-radius:14px;box-shadow:4px 4px 0 #111;padding:9px 38px 9px 38px;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff5a4e' stroke='%23111' stroke-width='2' d='M12 22s7-7.2 7-12.5A7 7 0 0 0 5 9.5C5 14.8 12 22 12 22z'/%3E%3Ccircle cx='12' cy='9.5' r='2.6' fill='%23fff' stroke='%23111' stroke-width='2'/%3E%3C/svg%3E") no-repeat 10px center/20px 20px}
+.lieu-row{position:relative}
+.lieu-row::after{content:"";position:absolute;right:16px;top:50%;width:9px;height:9px;border-right:3px solid #111;border-bottom:3px solid #111;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.bar .wrap{gap:12px}
+/* Liste « Tous les lieux » sur mesure (04/12/2026, demande d'Ad) : un lieu par ligne, texte tronqué si trop long, une ligne sur deux colorée */
+.lieu-row select{display:none}
+.lieu-row .lieu-btn{display:block;width:100%;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;font:800 14px var(--body);color:#111;border:3px solid #111;border-radius:14px;box-shadow:3px 3px 0 #111;padding:9px 38px 9px 38px;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff5a4e' stroke='%23111' stroke-width='2' d='M12 22s7-7.2 7-12.5A7 7 0 0 0 5 9.5C5 14.8 12 22 12 22z'/%3E%3Ccircle cx='12' cy='9.5' r='2.6' fill='%23fff' stroke='%23111' stroke-width='2'/%3E%3C/svg%3E") no-repeat 10px center/20px 20px}
+.lieu-list{position:absolute;left:0;right:0;top:100%;margin:6px 0 0;padding:0;list-style:none;z-index:50;max-height:60vh;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#fff;border:3px solid #111;border-radius:14px;box-shadow:4px 4px 0 #111}
+.lieu-list[hidden]{display:none}
+.lieu-list li{display:flex;gap:8px;align-items:center;padding:8px 12px;font:700 14px var(--body);color:#111;cursor:pointer;white-space:nowrap}
+.lieu-list li:nth-child(even){background:#fff27a}
+.lieu-list li .nom{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.lieu-list li .n{flex:0 0 auto;background:#111;color:#fff;border-radius:999px;padding:0 7px;font-size:11px;line-height:18px}
+.lieu-list li[aria-selected="true"]{background:#ff5a4e;color:#fff}
+.lieu-list li[aria-selected="true"] .n{background:#fff;color:#111}
+@media (hover:hover){.lieu-list li:hover:not([aria-selected="true"]){background:#86e8c8}}
+@media (hover:hover){.chip.cat:hover{box-shadow:4px 4px 0 #111}.seg .chip:hover:not([aria-pressed="true"]){background:#fff6c9}}
+
+/* Catégories : grille de 2 colonnes ; Concerts en premier, pleine largeur et plus grand (demande d'Ad), puis 3 rangées de 2 */
+.chips{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 10px}
+.chip.cat{justify-content:flex-start;min-width:0;white-space:nowrap}
+.chip.cat .n{margin-left:auto}
+.chips .chip.cat:first-child{grid-column:1/-1;font-size:1.12em;padding-top:9px;padding-bottom:9px}
+@media (max-width:420px){.chips{gap:8px 7px}.chip.cat{font-size:12.5px;padding:5px 7px 5px 7px;gap:5px}.chip.cat .n{padding:0 5px;min-width:18px}}
+@media (max-width:360px){.chip.cat{font-size:11px;padding:4px 5px;gap:3px}.chip.cat .dot{width:10px;height:10px}}
+
+/* Titre centré + bulles du téléphérique (28/11/2026) */
+.mast h1{text-align:center;margin:22px auto 52px;transform:rotate(-2deg)}
+.mast svg.bulles{display:block;width:min(330px,86%);height:auto;opacity:1;filter:none;margin:40px auto 0;overflow:visible}
+/* Titre rapproché (demande d'Ad, 02/12/2026) : les bulles remontent de 5 mm vers les montagnes */
+.mast svg.bulles{margin-top:calc(40px - 5mm)}
+
+/* Bouton vue téléphone / PC, à gauche du Mémo */
+.vue{position:absolute;top:-48px;right:calc(max(16px, env(safe-area-inset-right, 0px)) + 98px);z-index:6;font:400 18px var(--display);letter-spacing:.05em;border:3px solid #111;border-radius:22px 22px 4px 22px;background:#ffd23f;color:#111;box-shadow:3px 3px 0 #111;padding:5px 12px 3px;cursor:pointer;line-height:1.2}
+.vue:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+.vue:focus-visible{outline:3px solid #ff5a4e;outline-offset:2px}
+.mast .updated{right:210px}
+html.tel .wrap{max-width:480px}
+html.pc .wrap{max-width:1280px}
+html.pc .day{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 20px;align-items:start}
+html.pc .day h2{grid-column:1/-1;justify-self:start}
+html.pc .chips{grid-template-columns:repeat(3,minmax(0,1fr));max-width:760px}
+html.pc .chips .chip.cat{transform:none}
+html.pc .chips .chip.cat[aria-pressed="true"]{transform:translate(2px,2px)}
+html.pc .bar .wrap>.row{max-width:760px}
+
+/* Vignettes arrondies (demande d'Ad) */
+.ev{border-radius:26px;box-shadow:6px 7px 0 #111;overflow:hidden}
+.ev::after{border-bottom-right-radius:23px}
+.ev .genre.ciné{border-radius:999px;padding:1px 10px;top:12px;right:16px}
+.ev .when{border-radius:14px;padding:2px 11px}
+.ev .genre{border-radius:999px;padding:0 9px}
+.ev .price{border-radius:999px}
+.day h2{border-radius:18px}
+
+/* ===== Maquette BD : Comics américain, fond menthe (choix d'Ad) ===== */
+:root:root:root:root{--bg:#86e8c8;--surface:#fff;--fg:#111;--muted:#111;--line:#111;--accent:#111;--accent-soft:#ff2b2b;
+--c-concert:#111111;/* Concerts en noir (choix d'Ad, 05/12/2026) */--c-autre:#ff8a00;--c-sport:#14a44d;--c-expo:#7a3cff;--c-cinema:#1f5fe0;--c-spectacle:#ff2e88;--c-salon:#00a6c2;
+--display:"Bangers",Impact,sans-serif;--body:"Nunito",sans-serif;color-scheme:light}
+body{background:#86e8c8 radial-gradient(#5fd3ad 24%,transparent 25%) 0 0/13px 13px;color:#111}
+/* Titre façon couverture d'album + onomatopée en éclat */
+.mast h1{font-family:var(--display);color:#fff;-webkit-text-stroke:3px #111;paint-order:stroke fill;text-shadow:6px 6px 0 #e8231f,9px 9px 0 #111;letter-spacing:.04em}
+.mast .wrap::after{content:"POW !";position:absolute;left:max(10px,4%);top:150px;z-index:3;font:400 30px var(--display);letter-spacing:.06em;color:#111;
+  background:#ff2b2b;padding:26px 22px;transform:rotate(-12deg);
+  clip-path:polygon(50% 0,61% 22%,85% 8%,78% 33%,100% 38%,80% 55%,96% 78%,70% 72%,64% 100%,50% 80%,34% 100%,30% 74%,4% 82%,20% 56%,0 40%,22% 32%,14% 8%,38% 22%)}
+/* Mémo et bouton vue en bulles de dialogue */
+.help summary,.vue{font-family:var(--display);background:#fff;color:#111;border:3px solid #111;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;box-shadow:none;padding:8px 16px 6px}
+.help summary::after,.vue::after{content:"";position:absolute;left:18px;bottom:-11px;width:16px;height:14px;background:#fff;border-left:3px solid #111;border-bottom:3px solid #111;transform:skewX(-35deg);z-index:-1}
+.vue{background:#fff}.vue::after{background:#fff} /* Vue PC / téléphone en blanc (05/12/2026, demande d'Ad) */
+/* Jours = cartouches de récitatif */
+.day h2{font-family:var(--display);background:#fff27a;color:#111;border:3px solid #111;border-radius:0;box-shadow:4px 4px 0 #111;transform:none;padding:2px 14px}
+.day h2 small{color:#111}
+/* Vignettes = cases de BD */
+.ev{background:#fff;border:4px solid #111;border-radius:3px;box-shadow:none;outline:3px solid #fff;outline-offset:-10px}
+.ev::after{background:radial-gradient(#ff2b2b 32%,transparent 34%) 0 0/8px 8px;opacity:.55}
+.ev .stripe{border-right:3px solid #111}
+.ev h3{font-family:var(--display);color:#111}
+.ev .tag{font-family:var(--display)}
+.ev .genre,.ev .when,.ev .genre.ciné{border-color:#111;box-shadow:2px 2px 0 #111;color:#111}
+.ev .genre{background:#fff27a}
+/* Prix dans une explosion */
+.ev .price:not(.unknown){background:#e8231f;color:#fff;border:none;border-radius:0;padding:9px 16px;transform:rotate(-4deg);font-weight:900;
+  clip-path:polygon(0 18%,12% 22%,8% 0,26% 14%,38% 0,48% 16%,62% 2%,70% 18%,88% 4%,86% 26%,100% 30%,90% 50%,100% 72%,84% 74%,90% 100%,68% 84%,54% 100%,44% 84%,26% 98%,24% 78%,4% 88%,10% 64%,0 50%,10% 36%)}
+/* Filtres */
+.chip.cat,.seg,.lieu-row select,.row select{border-color:#111!important;box-shadow:3px 3px 0 #111}
+.chip.cat{background:#fff;color:#111}
+.chips .chip.cat[aria-pressed="true"]{background:var(--cc);color:#fff}
+.seg .chip{font-family:var(--display);background:#fff;color:#111}
+.seg .chip+.chip{border-left-color:#111}
+.seg .chip[aria-pressed="true"]{background:#fff27a;box-shadow:inset 0 -4px 0 #e8231f}
+.bar{border-bottom-color:#111}
+.mast svg:not(.bulles){color:#e8231f}
+.mast .updated{right:230px}
+.mast .wrap::after{color:#fff}
+
+/* Vignettes en cases de BD arrondies + 2 POW de part et d'autre de « Agenda culturel » (demande d'Ad) */
+.mast .wrap::after{content:none}
+.mast h1{margin:calc(22px - 6mm) auto calc(52px - 11mm);text-align:center;font-size:clamp(56px,14vw,92px)}
+.mast h1 .l1,.mast h1 .l2{position:relative;display:inline-block;white-space:nowrap}
+.mast h1 .l1::before,.mast h1 .l2::after{content:"POW !";position:absolute;top:50%;z-index:3;font:400 22px/1 var(--display);letter-spacing:.06em;color:#fff;
+  -webkit-text-stroke:0;text-shadow:none;background:#ff2b2b;padding:20px 17px;white-space:nowrap;
+  clip-path:polygon(50% 0,61% 22%,85% 8%,78% 33%,100% 38%,80% 55%,96% 78%,70% 72%,64% 100%,50% 80%,34% 100%,30% 74%,4% 82%,20% 56%,0 40%,22% 32%,14% 8%,38% 22%)}
+.mast h1 .l1::before{right:100%;margin-right:calc(8px - 3mm);transform:translateY(calc(-50% - 1cm)) rotate(-12deg)}
+.mast h1 .l2::after{left:100%;margin-left:calc(26px - 5mm);transform:translateY(calc(-50% + 1.5cm)) rotate(10deg)}
+.ev{border-radius:22px;overflow:visible;outline:none;box-shadow:6px 6px 0 #111;margin-bottom:22px}
+.ev .stripe{visibility:hidden}
+.ev::after{border-bottom-right-radius:19px;overflow:hidden}
+@media (max-width:600px){.mast h1{font-size:50px}.mast h1 .l1::before,.mast h1 .l2::after{font-size:15px;padding:15px 12px}.mast h1 .l1::before{margin-right:calc(5px - 3mm)}.mast h1 .l2::after{margin-left:calc(18px - 5mm)}
+/* Téléphone : les POW restent dans l'écran (demande d'Ad, 29/11) */
+.mast h1 .l1::before,.mast h1 .l2::after{font-size:13px;padding:13px 10px}.mast h1 .l1::before{margin-right:-10px;transform:translateY(calc(-50% - 34px)) rotate(-12deg)}.mast h1 .l2::after{margin-left:-10px;transform:translateY(calc(-50% + 34px + 3mm)) rotate(10deg)}}
+.ev .mail{margin:2px 0 8px;font-weight:800;font-size:.92em;overflow-wrap:anywhere}.ev .mail a{color:#111;text-decoration:underline;text-underline-offset:2px}
+
+/* Recherche générale sous le titre, aussi large que le bouton Concerts (demande d'Ad, 02/12/2026) */
+.search{position:relative;display:block;width:100%}
+.search input{width:100%;appearance:none;-webkit-appearance:none;font:800 15px var(--body);color:#111;border:3px solid #111;border-radius:14px;box-shadow:4px 4px 0 #111;padding:10px 42px 10px 42px;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='10' cy='10' r='6.5' fill='none' stroke='%23111' stroke-width='2.5'/%3E%3Cpath d='M15 15l6 6' stroke='%23111' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 11px center/21px 21px}
+.search input::placeholder{color:#555;font-weight:700}
+.search input::-webkit-search-cancel-button{display:none}
+.search input:focus-visible{outline:3px solid #ff5a4e;outline-offset:2px}
+.search button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:28px;height:28px;border:2px solid #111;border-radius:50%;background:#ff5a4e;color:#fff;font:900 16px/1 var(--body);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+/* Bulles « Vue PC » et « Mémo » plus petites, texte de mise à jour raccourci (demande d'Ad, 02/12/2026) */
+.help summary,.vue{font-size:14px;padding:5px 11px 3px;border-width:2.5px}
+.help summary::after,.vue::after{left:13px;bottom:-9px;width:12px;height:11px;border-left-width:2.5px;border-bottom-width:2.5px}
+.help,.vue{top:-42px}
+.vue{right:calc(max(16px, env(safe-area-inset-right, 0px)) + 74px)}
+.mast .updated{right:170px;top:-40px;white-space:pre-line}
+/* Montagnes plus grandes, titre à la même place (demande d'Ad, 02/12/2026) : +28 px de hauteur, compensés par le haut (-14 px) et par l'écart avec les bulles (-14 px) */
+.mast svg:not(.bulles){height:84px;margin-top:-14px}
+.mast svg.bulles{margin-top:calc(40px - 5mm - 14px)}
+.mast svg.bulles{position:relative;top:-2mm} /* bulles remontées de 2 mm sans bouger le titre (demande d'Ad, 03/12/2026) */
+/* Catégorie en éclat coloré en haut à gauche de chaque vignette, NEW juste à côté (demande d'Ad, 03/12/2026) */
+.ev .bursts{position:absolute;top:-26px;left:-14px;z-index:4;display:flex;align-items:center;gap:0;pointer-events:none}
+.ev .bursts .burst{position:static;filter:drop-shadow(2px 2px 0 #111);transform:rotate(-8deg)}
+.ev .bursts .burst.new{transform:rotate(6deg);margin-left:-8px}
+.ev .bursts .burst.cat span{display:block;font:400 16px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;color:#fff;-webkit-text-stroke:.8px #111;paint-order:stroke fill;background:var(--cc);padding:15px 21px 13px;
+  clip-path:polygon(50% 0,61% 22%,85% 8%,78% 33%,100% 38%,80% 55%,96% 78%,70% 72%,64% 100%,50% 80%,34% 100%,30% 74%,4% 82%,20% 56%,0 40%,22% 32%,14% 8%,38% 22%)}
+.ev .tag{visibility:hidden}
+.ev{margin-bottom:34px}
+.day h2{margin-bottom:34px}
+.search button[hidden]{display:none}
+.chips .chip.newf{justify-self:stretch;justify-content:center;gap:8px;font:400 18px var(--display);letter-spacing:.06em;color:#111;paint-order:stroke fill;background:#fff;border:2.5px solid #111;border-radius:999px;box-shadow:3px 3px 0 #111;padding:5px 14px 3px;cursor:pointer;transform:rotate(1deg)}
+.chips .chip.newf .n{-webkit-text-stroke:0;background:#111;color:#fff!important;border-radius:999px;padding:0 7px;font:800 11px/17px var(--body);letter-spacing:0}
+.chips .chip.newf[aria-pressed="true"]{background:#fff27a;color:#111;-webkit-text-stroke:0;transform:translate(2px,2px);box-shadow:1px 1px 0 #111;outline:3px solid #fff;outline-offset:-6px}
+.chips .chip.newf[aria-pressed="true"] span:not(.n){color:#111!important}
+.chips .chip.all{justify-self:stretch;justify-content:center;white-space:nowrap;font:400 15px var(--display);letter-spacing:.06em;color:#111;background:#fff27a;border:2.5px solid #111;border-radius:999px;box-shadow:3px 3px 0 #111;padding:5px 8px 3px;cursor:pointer;transform:rotate(-1deg)}
+.chips .chip.all:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+.search-info{margin:-4px 2px 0;font:800 13px var(--body);color:#111}
+/* Coups de cœur (demande d'Ad, 05/12/2026) : cœur sur chaque vignette, filtre entre NEW et Tout sélectionner, les 3 sur une seule ligne */
+.chips .trio{grid-column:1/-1;display:flex;gap:7px;align-items:stretch;min-width:0;max-width:100%}
+.chips .trio .chip{flex:1 1 0;min-width:0;padding-left:5px;padding-right:5px;white-space:nowrap}
+.chips .trio .chip.newf{flex:.85 1 0;font-size:16px;gap:5px}
+.chips .trio .chip.favf{flex:1.15 1 0}
+.chips .trio .chip.all{flex:1.15 1 0;font-size:13px;overflow:hidden}
+.chips .chip.favf{display:inline-flex;align-items:center;justify-content:center;gap:5px;font:400 14px var(--display);letter-spacing:.04em;color:#111;background:#fff;border:2.5px solid #111;border-radius:999px;box-shadow:3px 3px 0 #111;padding:5px 5px 3px;cursor:pointer;transform:rotate(-.6deg)}
+.chips .chip.favf .h{color:#e8231f;font-size:1.15em;line-height:1}
+.chips .chip.favf .n{background:#111;color:#fff!important;border-radius:999px;padding:0 6px;font:800 11px/17px var(--body);letter-spacing:0}
+.chips .chip.favf[aria-pressed="true"]{background:#ffb3c4;transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+@media (max-width:400px){.chips .trio{gap:5px}.chips .trio .chip.newf{font-size:14px;gap:3px}.chips .trio .chip.favf{font-size:12px;gap:3px}.chips .trio .chip.all{font-size:11px;padding-left:3px;padding-right:3px}.chips .trio .chip .n{padding:0 4px;font-size:10px}}
+@media (max-width:350px){.chips .trio .chip.newf{font-size:12.5px}.chips .trio .chip.favf{font-size:11px}.chips .trio .chip.all{font-size:10px}}
+.ev .fav{position:absolute;top:44px;right:16px;z-index:3;width:40px;height:37px;padding:0;border:0;background:none;cursor:pointer;line-height:0}
+.ev .fav svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(2px 2px 0 #111)}
+.ev .fav path{fill:#fff;stroke:#111;stroke-width:2.6;stroke-linejoin:round;transition:fill .15s}
+.ev .fav[aria-pressed="true"] path{fill:#e8231f}
+.ev .fav:active svg{transform:scale(.88)}
+@media (hover:hover){.ev .fav:hover path{fill:#ffb3c4}.ev .fav[aria-pressed="true"]:hover path{fill:#c81d19}}
+.ev h3{padding-right:46px}
+.ev .when{max-width:calc(100% - 50px)}
+html.pc .search,html.pc .search-info{max-width:760px}
+/* Vue PC centrée (demande d'Ad, 05/12/2026) : recherche + filtres centrés, les deux traits noirs font toute la largeur */
+html.pc .search,html.pc .search-info,html.pc .chips,html.pc .bar .wrap>.row{width:100%;max-width:760px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+
+/* Date d'ajout + badge NEW (demande d'Ad, 02/12/2026) */
+.ev .new{position:absolute;top:-30px;left:-16px;z-index:4;filter:drop-shadow(2px 2px 0 #111);transform:rotate(-12deg);pointer-events:none}
+.ev .new span{display:block;font:400 19px/1 var(--display);letter-spacing:.06em;color:#111;background:#fff27a;padding:15px 14px 13px;
+  clip-path:polygon(50% 0,61% 22%,85% 8%,78% 33%,100% 38%,80% 55%,96% 78%,70% 72%,64% 100%,50% 80%,34% 100%,30% 74%,4% 82%,20% 56%,0 40%,22% 32%,14% 8%,38% 22%)}
+.ev .added{font:800 12.5px var(--body);color:#111}
+/* « Ajouté le … » toujours en texte simple, sans pastille (demande d'Ad, 05/12/2026) */
+.ev .added,.ev .added.is-new{background:none;border:0;border-radius:0;padding:0;box-shadow:none}
+
+/* Bilan de la dernière mise à jour : page ouverte en touchant la date de MAJ (demande d'Ad, 04/12/2026) */
+button.updated{appearance:none;-webkit-appearance:none;background:none;border:none;padding:0;text-align:left;cursor:pointer;font-family:var(--body);color:#111}
+button.updated .lien{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}
+button.updated:focus-visible{outline:3px solid #ff5a4e;outline-offset:2px}
+.bilan{position:fixed;inset:0;z-index:50;overflow-y:auto;background:#86e8c8 radial-gradient(#5fd3ad 24%,transparent 25%) 0 0/13px 13px;padding:calc(env(safe-area-inset-top,0px) + 14px) 0 calc(env(safe-area-inset-bottom,0px) + 40px)}
+.bilan .wrap{max-width:760px}
+.bilan .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.bilan h2{font:400 30px/1.05 var(--display);letter-spacing:.04em;margin:0;color:#fff;-webkit-text-stroke:1.5px #111;paint-order:stroke fill;text-shadow:3px 3px 0 #e8231f,5px 5px 0 #111}
+.bilan .fermer{flex:none;font:400 17px var(--display);letter-spacing:.05em;background:#fff27a;color:#111;border:2.5px solid #111;border-radius:999px;box-shadow:3px 3px 0 #111;padding:6px 14px 4px;cursor:pointer}
+.bilan .fermer:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+.bilan .case{background:#fff;border:3px solid #111;border-radius:18px;box-shadow:5px 5px 0 #111;padding:12px 14px;margin-bottom:18px}
+.bilan .case h3{font:400 21px var(--display);letter-spacing:.05em;margin:0 0 6px}
+.bilan .alerte{background:#ffe1df;border-color:#e8231f;box-shadow:5px 5px 0 #e8231f}
+.bilan .alerte h3{color:#c4140f}
+.bilan .ok{font-weight:800;margin:0}
+.bilan .chiffres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 10px}
+.bilan .chiffres div{border:2.5px solid #111;border-radius:12px;padding:6px 4px;text-align:center;font-weight:800;font-size:12.5px;background:#fff}
+.bilan .chiffres b{display:block;font:400 28px/1 var(--display);letter-spacing:.03em}
+.bilan .chiffres .p b{color:#0a7a3e}.bilan .chiffres .m b{color:#c4140f}
+.bilan table{width:100%;border-collapse:collapse;font-size:13.5px;font-weight:700}
+.bilan th,.bilan td{padding:4px 6px;text-align:center;border-top:2px solid #111}
+.bilan th:first-child,.bilan td:first-child{text-align:left}
+.bilan thead th{border-top:none;font-size:12px}
+.bilan td.p{color:#0a7a3e}.bilan td.m{color:#c4140f}
+.bilan .dot{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid #111;margin-right:6px;vertical-align:-1px}
+.bilan ul{margin:0;padding-left:0;list-style:none;display:grid;gap:7px}
+.bilan li{font-size:14px;font-weight:700;line-height:1.35;border-left:5px solid var(--cc,#111);padding-left:8px}
+.bilan li a{color:#111;font-weight:900}
+.bilan li .d{font-weight:900}
+.bilan li small{display:block;color:#3a3a3a;font-weight:700;font-size:12.5px}
+.bilan details>summary{cursor:pointer;list-style:none;font:400 21px var(--display);letter-spacing:.05em}
+.bilan details>summary::-webkit-details-marker{display:none}
+.bilan details>summary::before{content:"▸ ";display:inline-block}
+.bilan details[open]>summary::before{content:"▾ "}
+.bilan details[open]>summary{margin-bottom:8px}
+.bilan .sous{font:800 13px var(--body);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.05em}
+.bilan .vide{color:#3a3a3a;font-weight:700;margin:0}
+html.bilan-ouvert{overflow:hidden}
+/* Tous les liens vers une autre page sont soulignés (05/12/2026, demande d'Ad) */
+a[href]{text-decoration:underline!important;text-decoration-thickness:2px;text-underline-offset:3px}
+/* Bloc de filtres (05/12/2026, demande d'Ad) : plus de traits noirs de séparation ; recherche descendue de 3 mm, catégories de 5 mm ; dates + lieux à 3 mm sous les catégories */
+.row::before,.bar::after{display:none!important}
+.bar .wrap>.search{margin-top:11px}
+.bar .wrap>.chips{margin-top:19px}
+.bar .wrap>.row.dates{padding-top:0!important;margin-top:calc(5mm - 1px)!important} /* remonté de 2 mm puis redescendu de 5 mm (05/12/2026, demandes d'Ad) */
+/* Fond blanc (05/12/2026, choix final d'Ad après crème puis jaune) pour la recherche, les dates et « Tous les lieux » (05/12/2026, demande d'Ad) ; date choisie toujours en jaune */
+.search input,.lieu-row .lieu-btn{background-color:#fff!important}
+.seg,.seg .chip:not([aria-pressed="true"]){background:#fff!important}
+/* Cases à cocher de la liste des lieux (sélection multiple, 05/12/2026) */
+.lieu-list li .box{flex:0 0 auto;width:16px;height:16px;border:2.5px solid #111;border-radius:4px;background:#fff;position:relative}
+.lieu-list li[aria-selected="true"] .box{background:#111}
+.lieu-list li[aria-selected="true"] .box::after{content:"";position:absolute;left:4px;top:0;width:4px;height:9px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.lieu-list li.tous{font-weight:900}
+/* Étoile des salles favorites dans la liste des lieux (05/12/2026) */
+.lieu-list li .star{flex:0 0 auto;appearance:none;border:none;background:none;padding:0 2px;margin-left:2px;font:400 22px/1 sans-serif;color:#111;cursor:pointer}
+.lieu-list li.fav .star{color:#e8231f;-webkit-text-stroke:1px #111}
+.lieu-list li[aria-selected="true"] .star{color:#fff}
+.lieu-list li.fav[aria-selected="true"] .star{color:#ffd23f}
+.lieu-list li[data-apres-fav]{border-top:3px solid #111}
+/* Mémo regroupé par familles, tout affiché (05/12/2026, demande d'Ad : pas de rubriques repliables) */
+.help-body{gap:10px!important}
+.help-body .fam{border:2.5px solid #111;border-radius:12px;background:#fff;box-shadow:2px 2px 0 #111;overflow:hidden}
+.help .help-body .fam>.fam-t{margin:0;padding:8px 12px;font:800 15px var(--body);letter-spacing:0;text-transform:none;color:#111;background:#fff27a;border-bottom:2.5px solid #111} /* titres des familles en jaune, comme le bouton Vue PC (05/12/2026) */
+.help-body .fam>ul{padding:10px 12px 12px 30px;gap:6px;line-height:1.45}
+.help-body .fam h4{margin:0;padding:0 12px;font:800 13px var(--body);text-transform:uppercase;letter-spacing:.05em;color:#555}
+.help-body .fam h4+ul{padding-top:6px}
+/* Date choisie en rouge, texte blanc : le fond jaune des boutons ne suffit plus à la distinguer (05/12/2026) */
+.seg .chip[aria-pressed="true"]{background:#e8231f!important;color:#fff!important;box-shadow:inset 0 -4px 0 #111!important}
+/* Bouton Tout sélectionner / désélectionner en rouge comme le reste de l'appli (05/12/2026, demande d'Ad) */
+.chips .chip.all{background:#e8231f!important;color:#fff!important}
+/* Boutons NEW ! et Coup de cœur : blancs au repos, rouges quand ils sont activés (05/12/2026, demande d'Ad) */
+.chips .chip.newf,.chips .chip.favf{background:#fff!important;color:#111!important}
+.chips .chip.newf span:not(.n){color:#111!important}
+.chips .chip.favf .h{color:#e8231f!important}
+.chips .chip.newf[aria-pressed="true"],.chips .chip.favf[aria-pressed="true"]{background:#e8231f!important;color:#fff!important;transform:translate(2px,2px);box-shadow:1px 1px 0 #111!important;outline:none}
+.chips .chip.newf[aria-pressed="true"] span:not(.n),.chips .chip.favf[aria-pressed="true"] .h{color:#fff!important}
+.chips .chip.newf[aria-pressed="true"] .n,.chips .chip.favf[aria-pressed="true"] .n{background:#fff!important;color:#111!important}
+/* Bouton Mémo : blanc fermé, jaune ouvert (05/12/2026, demande d'Ad) */
+.help>summary{background:#fff!important}.help>summary::after{background:#fff!important}
+.help[open]>summary{background:#fff27a!important}.help[open]>summary::after{background:#fff27a!important}
+/* Bouton « Fermer le mémo » en haut et en bas du Mémo (05/12/2026, demande d'Ad) */
+.help-body .memo-close{justify-self:stretch;appearance:none;cursor:pointer;font:400 17px var(--display);letter-spacing:.05em;color:#fff;background:#e8231f;border:2.5px solid #111;border-radius:999px;box-shadow:3px 3px 0 #111;padding:7px 12px 5px}
+.help-body .memo-close:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+/* « Tous les lieux » en plein écran (06/12/2026, demande d'Ad) */
+.lieu-panel{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:#86e8c8;padding:max(10px,env(safe-area-inset-top)) 10px max(10px,env(safe-area-inset-bottom))}
+.lieu-panel[hidden]{display:none!important}
+.lieu-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;font:400 22px var(--display);letter-spacing:.05em;color:#111}
+.lieu-ok{appearance:none;cursor:pointer;font:400 17px var(--display);letter-spacing:.05em;color:#fff;background:#e8231f;border:2.5px solid #111;border-radius:999px;box-shadow:3px 3px 0 #111;padding:7px 16px 5px}
+.lieu-panel .lieu-list{position:static!important;flex:1 1 auto;max-height:none!important;margin:0!important;overflow-y:auto}
+.lieu-panel .lieu-list li{padding:11px 12px;font-size:15px}
+html.lieu-ouvert,html.lieu-ouvert body{overflow:hidden}
+html.pc .lieu-panel{max-width:760px;margin:0 auto}
+</style>
+
+<header class="mast"><div class="wrap">
+  <button class="vue" id="vue" type="button"></button>
+  <details class="help" id="help">
+    <summary>Mémo</summary>
+    <div class="help-body">
+      <button type="button" class="memo-close">✕ Fermer le mémo</button>
+      <section class="fam">
+        <h3 class="fam-t">📍 Ce qu'on trouve dans l'agenda</h3>
+        <ul class="yes">
+          <li><b>Zone</b> : 40 km autour de Grenoble.</li>
+          <li><b>Concerts</b> : tous genres (rock, pop, chanson, jazz, blues, soul, électro, metal, reggae, rap et hip-hop, folk, musiques du monde, classique, opéra, soirées DJ).</li>
+          <li><b>Spectacles</b> : théâtre, humour, stand-up, impro, café-théâtre, danse, cirque.</li>
+          <li><b>Expositions</b> des musées et lieux d'exposition.</li>
+          <li><b>Sport</b> : matchs à domicile (GF38, FC Grenoble, Brûleurs de Loups…), courses et compétitions ouvertes au public.</li>
+          <li><b>Cinéma</b> : le programme des salles autour de Grenoble.</li>
+          <li><b>Salons</b> : tous les salons et foires, grand public, professionnels et étudiants.</li>
+          <li><b>Activités diverses</b> : tout le reste (conférences, ateliers et visites pour adultes, marchés, brocantes, fêtes, festivals, soirées jeux, dégustations, balades, bals, lectures…).</li>
+        </ul>
+        <h4>Jamais dans l'agenda</h4>
+        <ul class="no">
+          <li>Chorales et concerts de chœurs, gospel compris.</li>
+          <li>Spectacles, ateliers et animations pour enfants ou en famille.</li>
+          <li>Lyon, Chambéry, Annecy et leurs agglomérations.</li>
+        </ul>
+      </section>
+      <section class="fam">
+        <h3 class="fam-t">🔎 Recherche et filtres</h3>
+        <ul>
+          <li><b>Recherche</b> : un artiste, une salle, une ville, un style… dans tous les événements (accents et majuscules inutiles).</li>
+          <li><b>Catégories</b> : touchez une ou plusieurs pastilles. Les nombres tiennent compte des autres filtres.</li>
+          <li><b>NEW !</b> : seulement les nouveautés des 7 derniers jours.</li>
+          <li><b>♥ Coup de cœur</b> : seulement les événements mis de côté avec le cœur.</li>
+          <li><b>Tout sélectionner / désélectionner</b> : toutes les catégories d'un coup.</li>
+          <li><b>Dates</b> : « Aujourd'hui », « Ce week-end » (vendredi au dimanche soir), « À venir » (jusqu'à 3 mois), « +3 mois ». Touchez de nouveau pour revenir à toutes les dates.</li>
+          <li><b>Vue téléphone / vue PC</b> : le bouton à gauche du Mémo (choix retenu sur cet appareil).</li>
+          <li>Tous les filtres se combinent.</li>
+        </ul>
+      </section>
+      <section class="fam">
+        <h3 class="fam-t">🏛️ Salles (« Tous les lieux »)</h3>
+        <ul>
+          <li>Un lieu par ligne, avec son nombre d'événements ; une ligne sur deux en jaune.</li>
+          <li><b>Plein écran</b> : la liste s'ouvre sur tout l'écran ; « ✓ Valider » en haut la referme.</li>
+          <li><b>Plusieurs salles</b> : cochez-en autant que vous voulez, la liste reste ouverte. Salles cochées en rouge ; le bouton indique combien sont choisies.</li>
+          <li><b>« Tous les lieux »</b> en haut de la liste décoche tout.</li>
+          <li><b>Favoris</b> : l'étoile ☆ à droite met une salle en favori (★). Les favoris restent en tête de liste, séparés par un trait, et sont gardés sur cet appareil.</li>
+          <li>Chaque salle n'apparaît qu'une fois, sous un seul nom (Alpexpo et ses salles, La Belle Électrique et La Face B sont groupées).</li>
+        </ul>
+      </section>
+      <section class="fam">
+        <h3 class="fam-t">🎟️ Lire une vignette</h3>
+        <ul>
+          <li>En haut à droite : le <b>lieu</b> et le <b>cœur</b> pour mettre de côté (rouge = coup de cœur, gardé sur cet appareil : il reste après fermeture de l'appli).</li>
+          <li>L'<b>heure</b>, le <b>prix</b> (ou « Prix non communiqué ») et la <b>source</b>.</li>
+          <li>En jaune en bas à droite : le style de musique, le genre du film ou le sport.</li>
+          <li><b>Texte souligné = lien</b> vers une autre page (titre, source, site de la salle).</li>
+          <li>« Ajouté le … » : date d'arrivée dans l'agenda ; badge <b>NEW !</b> pendant 7 jours.</li>
+          <li>Les événements terminés disparaissent d'eux-mêmes.</li>
+        </ul>
+      </section>
+      <section class="fam">
+        <h3 class="fam-t">🔄 Mise à jour et horizon</h3>
+        <ul>
+          <li><b>Chaque matin à 5h</b> : événements passés retirés, nouveaux ajoutés, horaires de cinéma du jour.</li>
+          <li><b>Bilan</b> : touchez « MAJ … » en haut à gauche (annulations des 7 prochains jours en tête, puis <b>temps de synchro</b> : début, fin, durée et pages lues, chiffres, coût estimé en euros d'une clé API Claude pour 2 mises à jour par semaine, <b>détail des ajouts et des suppressions</b>, et <b>doublons</b> fusionnés, retirés ou à vérifier).</li>
+          <li><b>Horizon</b> : 3 mois pour toutes les activités, 1 an pour les concerts.</li>
+          <li><b>Exceptions</b> : le <b>Summum</b> et son Auditorium en entier (toutes les dates annoncées) ; <b>La Belle Électrique</b>, <b>Alpexpo</b>, le <b>Palais des Sports</b> et <b>Le Grand Angle</b> (Voiron) sur 1 an pour toutes les activités.</li>
+        </ul>
+      </section>
+      <section class="fam">
+        <h3 class="fam-t">📚 Sources lues chaque matin</h3>
+        <ul>
+          <li><b>Salles</b> : La Belle Électrique, L'Ampérage, Summum (site officiel), MC2, Le Ciel, Titi Twister, Le Prunier Sauvage, L'Ilyade, Hexagone, L'Heure Bleue, Café des Arts, Austra Rocks, La Source, Le Prisme, Le Grand Angle, Comédie de Grenoble, <b>Jazz Club de Grenoble</b> (salle Stendhal, toute la saison, ajouté le 6 déc.)…</li>
+          <li><b>Cinéma</b> : AlloCiné (Méliès, Le Club, La Nef, Pathé Grenoble et Échirolles, Espace Aragon, les 2 cinémas de Voiron <b>PASSr'L Les Écrans</b> et <b>PASSr'L Le Mail</b> (ajoutés le 5 déc.), et le <b>Mégarama Neyrpic</b> à Saint-Martin-d'Hères, ajouté le 5 déc. : ouverture annoncée en février 2027, ses films apparaîtront dès les premières séances).</li>
+          <li><b>Offices de tourisme</b> : DATAtourisme (Vercors, Chartreuse, Matheysine, Grésivaudan…) et l'<b>Office de tourisme du Pays voironnais</b> (Voiron, Voreppe, Moirans, Tullins, lac de Paladru…), ajouté le 5 déc.</li>
+          <li><b>Agendas</b> : Grenoble Alpes Métropole, Alpes Isère Tourisme, Fest.fr (dont Voiron), JDS, eVous, Alti-Mag, Brocabrac, Jazz Rhône-Alpes.</li>
+          <li><b>Salons</b> : Alpexpo, eVous, EventsEye, L'Étudiant, JDS.</li>
+          <li><b>Billetteries</b> : Songkick, Shotgun, Fnac Spectacles, Fever.</li>
+          <li><b>Réseaux sociaux</b> : Facebook via AllEvents, et Eventbrite.</li>
+          <li><b>Sport</b> : JDS, Maxifoot, TheSports.org, RugbyPass.</li>
+          <li>L'agenda open data de la Ville de Grenoble n'est pas lisible automatiquement pour l'instant.</li>
+        </ul>
+      </section>
+      <section class="fam">
+        <h3 class="fam-t">📱 Installer sur le téléphone</h3>
+        <ul>
+          <li><b>iPhone</b> : dans Safari, bouton Partager, puis « Sur l'écran d'accueil ».</li>
+          <li><b>Android</b> : menu ⋮, puis « Ajouter à l'écran d'accueil ».</li>
+          <li><b>Icône</b> : l'explosion « GRRR! » jaune et rouge sur fond menthe (depuis le 6 déc.). Si l'ancienne icône reste affichée, supprimez le raccourci et ajoutez-le de nouveau.</li>
+        </ul>
+      </section>
+      <button type="button" class="memo-close">✕ Fermer le mémo</button>
+    </div>
+  </details>
+  <svg viewBox="0 0 400 48" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 48 L40 30 L62 36 L95 12 L120 28 L150 20 L178 34 L210 6 L236 26 L262 18 L292 32 L322 14 L352 30 L380 22 L400 30 L400 48 Z"/><!-- Neige sur les sommets (choix d'Ad, 02/12/2026) --><path class="neige" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke" d="M40.0 30.0 L8.0 44.4 L20.4 38.0 L32.8 41.6 L45.2 33.2 L57.6 34.8 Z M95.0 12.0 L67.0 32.4 L75.2 27.3 L83.4 32.1 L91.6 25.0 L99.8 29.9 L108.0 22.7 L116.2 25.6 Z M150.0 20.0 L126.0 26.4 L137.6 23.6 L149.2 30.8 L160.8 26.0 L172.4 31.2 Z M210.0 6.0 L181.2 31.2 L189.9 26.0 L198.6 30.8 L207.3 23.6 L216.0 28.4 L224.7 21.2 L233.4 24.0 Z M262.0 18.0 L241.2 24.4 L252.4 21.6 L263.6 28.8 L274.8 24.0 L286.0 29.2 Z M322.0 14.0 L296.5 29.3 L305.0 25.0 L313.5 30.7 L322.0 24.4 L330.5 30.2 L339.0 23.9 L347.5 27.6 Z M380.0 22.0 L357.6 28.4 L367.2 24.4 L376.8 30.4 L386.4 24.4 L396.0 28.4 Z"/></svg>
+  <svg class="bulles" viewBox="0 0 345 112" role="img" aria-label="Les bulles du téléphérique de Grenoble"><path d="M0 16 L345 50.5" stroke="#111" stroke-width="5" stroke-linecap="round"/><g><line x1="50" y1="21.0" x2="50" y2="41.0" stroke="#111" stroke-width="4"/><rect x="42" y="16.0" width="16" height="10" rx="3" fill="#111"/><circle cx="55" cy="68.0" r="23" fill="#111"/><circle cx="50" cy="63.0" r="23" fill="#ff5a4e" stroke="#111" stroke-width="4"/><path d="M36 59.0 a15 13 0 0 1 28 0 z" fill="#bfeee0" stroke="#111" stroke-width="3"/><path d="M28 64.0 h44" stroke="#111" stroke-width="3"/><circle cx="41" cy="50.0" r="3.5" fill="#fff"/></g><g><line x1="110" y1="27.0" x2="110" y2="47.0" stroke="#111" stroke-width="4"/><rect x="102" y="22.0" width="16" height="10" rx="3" fill="#111"/><circle cx="115" cy="74.0" r="23" fill="#111"/><circle cx="110" cy="69.0" r="23" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M96 65.0 a15 13 0 0 1 28 0 z" fill="#bfeee0" stroke="#111" stroke-width="3"/><path d="M88 70.0 h44" stroke="#111" stroke-width="3"/><circle cx="101" cy="56.0" r="3.5" fill="#fff"/></g><g><line x1="170" y1="33.0" x2="170" y2="53.0" stroke="#111" stroke-width="4"/><rect x="162" y="28.0" width="16" height="10" rx="3" fill="#111"/><circle cx="175" cy="80.0" r="23" fill="#111"/><circle cx="170" cy="75.0" r="23" fill="#ffffff" stroke="#111" stroke-width="4"/><path d="M156 71.0 a15 13 0 0 1 28 0 z" fill="#bfeee0" stroke="#111" stroke-width="3"/><path d="M148 76.0 h44" stroke="#111" stroke-width="3"/><circle cx="161" cy="62.0" r="3.5" fill="#fff"/></g><g><line x1="230" y1="39.0" x2="230" y2="59.0" stroke="#111" stroke-width="4"/><rect x="222" y="34.0" width="16" height="10" rx="3" fill="#111"/><circle cx="235" cy="86.0" r="23" fill="#111"/><circle cx="230" cy="81.0" r="23" fill="#ff5a4e" stroke="#111" stroke-width="4"/><path d="M216 77.0 a15 13 0 0 1 28 0 z" fill="#bfeee0" stroke="#111" stroke-width="3"/><path d="M208 82.0 h44" stroke="#111" stroke-width="3"/><circle cx="221" cy="68.0" r="3.5" fill="#fff"/></g><g><line x1="290" y1="45.0" x2="290" y2="65.0" stroke="#111" stroke-width="4"/><rect x="282" y="40.0" width="16" height="10" rx="3" fill="#111"/><circle cx="295" cy="92.0" r="23" fill="#111"/><circle cx="290" cy="87.0" r="23" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M276 83.0 a15 13 0 0 1 28 0 z" fill="#bfeee0" stroke="#111" stroke-width="3"/><path d="M268 88.0 h44" stroke="#111" stroke-width="3"/><circle cx="281" cy="74.0" r="3.5" fill="#fff"/></g></svg>
+  <h1><span class="l1 l2">Grrr Events</span></h1>
+  <button type="button" class="updated" id="updated" aria-haspopup="dialog" aria-controls="bilan">Chargement…</button>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="search" role="search">
+    <input type="search" id="q" placeholder="Rechercher : artiste, salle, ville…" aria-label="Rechercher dans tous les événements" autocomplete="off" enterkeyhint="search">
+    <button type="button" id="q-clear" aria-label="Effacer la recherche" hidden>✕</button>
+  </div>
+  <p class="search-info" id="q-info" hidden></p>
+  <div class="chips" id="chips" role="group" aria-label="Catégories"></div>
+  <div class="row dates"><div class="seg" id="dates" role="group" aria-label="Dates">
+    <button class="chip" data-w="today" aria-pressed="false">Aujourd'hui</button>
+    <button class="chip" data-w="weekend" aria-pressed="false">Ce week-end</button>
+    <button class="chip" data-w="later" aria-pressed="false">À venir</button>
+    <button class="chip mini" data-w="far" aria-pressed="false" aria-label="Dans plus de 3 mois">+3 mois</button>
+  </div></div>
+  <div class="row lieu-row">
+    <select id="lieu" aria-label="Lieu"><option value="">Tous les lieux</option></select>
+    <button type="button" class="lieu-btn" id="lieu-btn" aria-haspopup="listbox" aria-expanded="false">Tous les lieux</button>
+    <div class="lieu-panel" id="lieu-panel" role="dialog" aria-label="Choisir des salles" hidden>
+      <div class="lieu-head"><span>Choisir des salles</span><button type="button" class="lieu-ok" id="lieu-ok">✓ Valider</button></div>
+      <ul class="lieu-list" id="lieu-list" role="listbox" aria-label="Lieu" aria-multiselectable="true"></ul>
+    </div>
+  </div>
+</div></div>
+
+<main class="wrap" id="list"><p class="empty">Chargement des événements…</p></main>
+<footer class="wrap" id="foot"></footer>
+<section class="bilan" id="bilan" role="dialog" aria-modal="true" aria-labelledby="bilan-titre" hidden><div class="wrap">
+  <div class="top"><h2 id="bilan-titre">Bilan de la mise à jour</h2><button type="button" class="fermer" id="bilan-fermer">✕ Fermer</button></div>
+  <div id="bilan-corps"><p class="vide">Chargement du bilan…</p></div>
+</div></section>
+
+<script>
+const CATS = {
+  concert:    { label: "Concerts", color: "--c-concert" },
+  autre:      { label: "Activités diverses", tag: "Activité", color: "--c-autre" },
+  sport:      { label: "Sport", tag: "Sport", color: "--c-sport" },
+  exposition: { label: "Expositions", color: "--c-expo" },
+  cinema:     { label: "Cinéma", color: "--c-cinema" },
+  spectacle:  { label: "Spectacles", tag: "Spectacle", color: "--c-spectacle" },
+  salon:      { label: "Salons", tag: "Salon", color: "--c-salon" }
+};
+let data = { updated: null, events: [] };
+let newOnly = false;
+// Coups de cœur : gardés sur l'appareil (localStorage) ET dans le compte Claude (voir « Réglages gardés » plus bas), demandes d'Ad du 05 et 06/12/2026
+let favOnly = false, favs = new Set();
+try { favs = new Set(JSON.parse(localStorage.getItem("agenda-favs") || "[]")); } catch (e) {}
+const favKey = e => [e.category, e.category === "cinema" ? "" : e.start, e.title, e.venue || e.town || ""].join("|");
+const HEART = `<svg viewBox="0 0 32 29" aria-hidden="true"><path d="M16 27.5C9 22.2 2 16.6 2 9.6 2 5.4 5.2 2 9.2 2c2.9 0 5.3 1.7 6.8 4.2C17.5 3.7 19.9 2 22.8 2 26.8 2 30 5.4 30 9.6c0 7-7 12.6-14 17.9z"/></svg>`;
+const saveFavs = () => { try { localStorage.setItem("agenda-favs", JSON.stringify([...favs])); } catch (e) {} syncSave(); };
+let active = new Set();
+let cineD = 0, cineH = 0;
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+// Aucune catégorie cochée = liste vide (demande d'Ad, 03/12/2026). Au premier passage (ou ancien réglage où « rien » voulait dire « tout »), tout est coché.
+try { const raw = localStorage.getItem("agenda-cats-v2"); const s = raw == null ? Object.keys(CATS) : JSON.parse(raw); s.forEach(c => CATS[c] && active.add(c)); } catch (e) { Object.keys(CATS).forEach(c => active.add(c)); }
+const KM = 40;  // rayon fixe autour de Grenoble (demande d'Ad du 28/11/2026)
+const lieuKey = e => e.venue && e.venue !== e.town ? `${e.venue} — ${e.town || ""}`.replace(/ — $/, "") : (e.town || "Autre");
+const inScope = e => !(e.distance_km != null && e.distance_km > KM) && !isPast(e);
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const today = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const fmtDay = d => d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+// Sites officiels des salles de concert (relevés sur les fiches Alpes Isère Tourisme / Grenoble Tourisme, 28/11/2026). Ne jamais en inventer.
+const VENUE_SITE = [
+  [/belle [ée]lectrique/i, "https://www.la-belle-electrique.com"],
+  [/summum/i, "http://www.summum-grenoble.com"],
+  [/auditorium \(alpexpo\)/i, "http://www.summum-grenoble.com"],
+  [/^alpexpo \(auditorium\)/i, "http://www.summum-grenoble.com"],
+  [/amp[ée]rage/i, "http://www.amperage.fr"],
+  [/^la source/i, "http://www.lasource-fontaine.fr"],
+  [/auditorium du mus[ée]e/i, "http://www.musee-en-musique.com"],
+  [/^mc2/i, "https://www.mc2grenoble.fr"],
+  [/^le ciel$/i, "https://le-ciel.fr/"],
+  [/palais des sports/i, "https://www.grenoble.fr/179-palais-des-sports.htm"],
+  [/rockypop/i, "https://www.rockypop.com/grenoble/"],
+  [/caf[ée] des arts/i, "http://www.lecafedesarts38.fr"],
+  [/^la rampe/i, "http://www.larampe-echirolles.fr"],
+  [/^l'atrium/i, "http://www.fontanil.fr"],
+  [/grand angle/i, "https://www.le-grand-angle.fr/"],
+];
+const venueSite = e => { if (e.category !== "concert" || !e.venue) return ""; const m = VENUE_SITE.find(([r]) => r.test(e.venue)); return m ? m[1] : ""; };
+const siteLabel = u => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+const SOURCES = { "fest.fr": "Fest.fr", "jds.fr": "JDS", "songkick.com": "Songkick", "shotgun.live": "Shotgun", "fnacspectacles.com": "Fnac Spectacles", "jazz-rhone-alpes.com": "Jazz Rhône-Alpes", "jazzclubdegrenoble.fr": "Jazz Club de Grenoble", "alpes-isere.com": "Alpes Isère Tourisme", "evous.fr": "Evous", "agenda-des-sorties.com": "Agenda des sorties", "feverup.com": "Fever", "titi-twister.fr": "Titi Twister", "allocine.fr": "AlloCiné", "pathe.fr": "Pathé", "onivapp.com": "Onivapp" };
+function sourceName(e) {
+  if (e.source) return e.source;
+  try { const h = new URL(e.url).hostname.replace(/^www\./, ""); for (const k in SOURCES) if (h === k || h.endsWith("." + k)) return SOURCES[k]; return h; } catch (x) { return ""; }
+}
+// Date d'ajout (champ "added" posé par outils/dates_ajout.py) : NEW si moins de 7 jours avant la dernière mise à jour.
+// Les événements présents au lancement de l'appli (28/11/2026 ou avant) ne sont jamais NEW.
+const LANCEMENT = "2026-11-28";
+let majDay = "";
+const parisDay = iso8601 => { try { return new Date(iso8601).toLocaleDateString("en-CA", { timeZone: "Europe/Paris" }); } catch (x) { return ""; } };
+const isNew = e => !!(e.added && majDay && e.added > LANCEMENT && (parse(majDay) - parse(e.added)) / 864e5 < 7);
+const fmtShort = d => d.toLocaleDateString("fr-FR", d.getFullYear() === new Date().getFullYear() ? { day: "numeric", month: "short" } : { day: "numeric", month: "short", year: "numeric" });
+// Événement terminé : date de fin passée, ou événement d'un seul jour aujourd'hui dont l'heure de début est passée depuis plus de 3 h
+function isPast(e) {
+  const t = today(), en = parse(e.end || e.start);
+  if (en < t) return true;
+  if (e.category === "cinema" || e.category === "exposition") return false;
+  if (parse(e.start).getTime() !== t.getTime() || (e.end && e.end !== e.start) || !e.time) return false;
+  const m = e.time.match(/(\d{1,2})h(\d{2})?/);
+  if (!m || /minuit/.test(e.time)) return false;
+  const h = Number(m[1]); if (h < 6) return false;
+  const now = new Date(); return now.getHours() + now.getMinutes() / 60 >= h + (Number(m[2]) || 0) / 60 + 3;
+}
+
+const allOn = () => !newOnly && !favOnly && Object.keys(CATS).every(k => active.has(k));
+function renderChips() {
+  $("chips").innerHTML = Object.entries(CATS).map(([k, c]) => {
+    return `<button class="chip cat" id="chip-${k}" data-k="${k}" aria-pressed="${active.has(k)}" style="--cc:var(${c.color})"><span class="dot"></span>${c.label} <span class="n" id="n-${k}"></span></button>`;
+  }).join("") + (() => {
+    // Bouton unique Tout sélectionner / Tout désélectionner (demande d'Ad, 02/12/2026)
+    const all = allOn();
+    // Filtre NEW : seulement les nouveautés (badge NEW) (demande d'Ad, 03/12/2026)
+    // NEW ! | Coup de cœur | Tout sélectionner sur une seule ligne (demande d'Ad, 05/12/2026)
+    return `<div class="trio"><button class="chip newf" id="chip-new" type="button" aria-pressed="${newOnly}">NEW ! <span class="n" id="n-new"></span></button><button class="chip favf" id="chip-fav" type="button" aria-pressed="${favOnly}" aria-label="Coups de cœur seulement"><span class="h" aria-hidden="true">♥</span>Coup de cœur <span class="n" id="n-fav"></span></button><button class="chip all" id="chip-all" type="button">${all ? "✕ Tout désélectionner" : "✓ Tout sélectionner"}</button></div>`;
+  })();
+  $("chip-new").onclick = () => { newOnly = !newOnly; renderChips(); render(); };
+  $("chip-fav").onclick = () => { favOnly = !favOnly; renderChips(); render(); };
+  // Logique revue le 05/12/2026 (demande d'Ad) : NEW ! et ♥ sont des filtres « seulement… ».
+  // « Tout sélectionner » = tout afficher : toutes les catégories, NEW et ♥ éteints (les allumer réduirait la liste).
+  // « Tout désélectionner » = tout éteindre. NEW ou ♥ seul (aucune catégorie) = nouveautés / coups de cœur de toutes les catégories.
+  $("chip-all").onclick = () => {
+    const all = allOn();
+    active = all ? new Set() : new Set(Object.keys(CATS));
+    newOnly = false; favOnly = false;
+    try { localStorage.setItem("agenda-cats-v2", JSON.stringify([...active])); } catch (e) {}
+    syncSave();
+    renderChips(); render();
+  };
+  $("chips").querySelectorAll(".chip.cat").forEach(b => b.onclick = () => {
+    const k = b.dataset.k; active.has(k) ? active.delete(k) : active.add(k);
+    try { localStorage.setItem("agenda-cats-v2", JSON.stringify([...active])); } catch (e) {}
+    syncSave();
+    renderChips(); render();
+  });
+}
+// Les nombres des pastilles tiennent compte de tous les autres filtres actifs (dates, lieu, recherche, NEW / catégories)
+function updateCounts() {
+  if (!$("n-new")) return;
+  const ctx = filterCtx(), byCat = {}; let nn = 0, nf = 0;
+  for (const e of data.events) {
+    if (passes(e, "cat", ctx)) byCat[e.category] = (byCat[e.category] || 0) + 1;
+    if (isNew(e) && passes(e, "new", ctx)) nn++;
+    if (favs.has(favKey(e)) && passes(e, "fav", ctx)) nf++;
+  }
+  for (const k in CATS) $("n-" + k).textContent = byCat[k] || 0;
+  $("n-new").textContent = nn;
+  if ($("n-fav")) $("n-fav").textContent = nf;
+}
+function cineOnly() { return active.size === 1 && active.has("cinema"); }
+// Garde seulement les séances à partir de l'heure h : "VF 13h45, 20h ; VOST 18h" -> "VF 20h ; VOST 18h" (h = 18)
+function timesFrom(str, h) {
+  if (!h || !str) return str;
+  return str.split(";").map(g => {
+    const kept = [...g.matchAll(/(\d{1,2})h(\d{2})?/g)].filter(m => Number(m[1]) >= h).map(m => m[0]);
+    if (!kept.length) return "";
+    const label = g.replace(/[\d]{1,2}h(\d{2})?/g, "").replace(/[,\s]+$/, "").replace(/,\s*/g, " ").trim();
+    return (label ? label + " " : "") + kept.join(", ");
+  }).filter(Boolean).join(" ; ");
+}
+
+// Boutons de dates : "" = tout, "today" = aujourd'hui, "weekend" = ven.-dim., "later" = le reste jusqu'à J+3 mois, "far" = au-delà de 3 mois
+let when = "";
+function weekendDays() {
+  const t = today(), dow = t.getDay();
+  const sun = addDays(t, (7 - dow) % 7);
+  const start = dow >= 1 && dow <= 4 ? addDays(t, 5 - dow) : t;
+  const set = new Set(); for (let d = new Date(start); d <= sun; d = addDays(d, 1)) set.add(iso(d));
+  return set;
+}
+function dayAllowed(d, we) {
+  const k = iso(d), isT = k === iso(today());
+  if (when === "today") return isT;
+  if (when === "weekend") return we.has(k);
+  const lim = new Date(today()); lim.setMonth(lim.getMonth() + 3); const kl = iso(lim);
+  if (when === "later") return !isT && !we.has(k) && k <= kl;
+  if (when === "far") return k > kl;
+  return true;
+}
+
+// Tous les filtres se combinent (catégories, NEW, dates, lieu, recherche) ; corrigé le 03/12/2026 à la demande d'Ad.
+// passes(e, skip) renvoie l'affichage de l'événement s'il passe tous les filtres sauf « skip » (pour compter les pastilles), sinon null.
+const lieuxSel = new Set();
+// Salles favorites (05/12/2026, demande d'Ad) : étoile dans la liste des lieux, gardées sur l'appareil, affichées en premier
+let lieuxFav = new Set();
+try { lieuxFav = new Set(JSON.parse(localStorage.getItem("agenda-lieux-favs") || "[]")); } catch (e) {}
+const saveLieuxFav = () => { try { localStorage.setItem("agenda-lieux-favs", JSON.stringify([...lieuxFav])); } catch (e) {} syncSave(); };
+function filterCtx() { return { t0: today(), we: weekendDays(), qw: qWords(), lieux: lieuxSel }; }
+function passes(e, skip, ctx) {
+  if (isPast(e) || (e.distance_km != null && e.distance_km > KM)) return null;
+  const catsOpen = active.size === 0 && (newOnly || favOnly || skip === "new" || skip === "fav");
+  if (skip !== "cat" && !catsOpen && !active.has(e.category)) return null;
+  if (skip !== "new" && newOnly && !isNew(e)) return null;
+  if (skip !== "fav" && favOnly && !favs.has(favKey(e))) return null;
+  if (skip !== "lieu" && ctx.lieux.size && !ctx.lieux.has(lieuKey(e))) return null;
+  if (ctx.qw.length && !matchQ(e, ctx.qw)) return null;
+  const t0 = ctx.t0, s = parse(e.start), en = e.end ? parse(e.end) : s;
+  // premier jour autorisé par le bouton de dates, entre le début de l'événement et sa fin
+  let shown = null;
+  for (let d = s < t0 ? new Date(t0) : new Date(s), n = 0; d <= en && n < 400; d = addDays(d, 1), n++) if (dayAllowed(d, ctx.we)) { shown = d; break; }
+  if (!shown) return null;
+  let shownTime = e.time;
+  if (e.category === "cinema" && e.seances) {
+    const key = iso(shown), isToday = key === iso(t0);
+    shownTime = timesFrom(e.seances[key], isToday ? new Date().getHours() : 0);
+    if (isToday && e.seances[key] && !shownTime) {
+      // toutes les séances du jour sont passées
+      if (when === "today") return null;
+      shownTime = "séances du jour terminées, voir le lien pour les prochains jours";
+    }
+    if (!shownTime) shownTime = "horaires pas encore connus, voir le lien";
+  }
+  return { e, s, en, shown, ongoing: s < t0 && e.category !== "cinema", time: shownTime };
+}
+function render() {
+  renderLieux();
+  updateCounts();
+  const ctx = filterCtx(), items = [], searching = ctx.qw.length > 0;
+  for (const e of data.events) { const it = passes(e, null, ctx); if (it) items.push(it); }
+  // Plus de rubrique « En ce moment » (demande d'Ad, 02/12/2026) : les événements déjà commencés sont rangés au jour affiché, après ceux qui commencent ce jour-là
+  items.sort((a, b) => a.shown - b.shown || (a.ongoing - b.ongoing) || a.e.title.localeCompare(b.e.title));
+  $("q-info").hidden = !searching;
+  if (searching) {
+    const tot = data.events.filter(e => !isPast(e) && !(e.distance_km != null && e.distance_km > KM) && matchQ(e, ctx.qw)).length;
+    $("q-info").textContent = `${items.length} résultat${items.length > 1 ? "s" : ""}` + (tot > items.length ? ` avec vos filtres (${tot} sans les filtres)` : "");
+  }
+  if (!items.length) { $("list").innerHTML = `<p class="empty">${searching ? `Aucun événement ne contient « ${esc($("q").value.trim())} » avec ces filtres.` : (favOnly && !favs.size ? "Aucun coup de cœur pour l'instant : touchez le cœur en haut à droite d'une vignette." : active.size ? "Aucun événement ne correspond à ces filtres." : "Aucune catégorie sélectionnée : touchez une catégorie ou « Tout sélectionner ».")}</p>`; return; }
+  const groups = new Map();
+  for (const it of items) {
+    const key = it.shown.toDateString();
+    if (!groups.has(key)) groups.set(key, { label: fmtDay(it.shown), items: [] });
+    groups.get(key).items.push(it);
+  }
+  $("list").innerHTML = [...groups.values()].map(g => `
+    <section class="day"><h2>${esc(g.label)}</h2>
+    ${g.items.map(({ e, s, en, time }) => {
+      const c = CATS[e.category] || CATS.autre;
+      const range = e.end && e.end !== e.start ? `du ${fmtShort(s)} au ${fmtShort(en)}` : "";
+      const where = [e.venue, e.town].filter((v, i, a) => v && a.indexOf(v) === i).join(", ");
+      const title = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
+      const nw = isNew(e), fv = favs.has(favKey(e));
+      return `<article class="ev"><span class="bursts"><span class="burst cat" style="--cc:var(${c.color})"><span>${esc(c.tag || c.label.replace(/s$/, ""))}</span></span>${nw ? `<span class="burst new" aria-label="Nouveau"><span>NEW !</span></span>` : ""}</span>${e.venue || e.town ? `<span class="genre ciné">${esc(e.venue && e.venue !== "inconnu" ? e.venue : e.town)}</span>` : ""}<button class="fav" type="button" data-fav="${esc(favKey(e))}" aria-pressed="${fv}" aria-label="Coup de cœur" title="Coup de cœur">${HEART}</button><div class="stripe" style="background:var(${c.color})"></div><div>
+        <span class="tag" style="color:var(${c.color})">${esc(c.tag || c.label.replace(/s$/, ""))}</span>
+        <h3>${title}</h3>
+        <div class="when${time ? "" : " none"}">${time ? `<span aria-hidden="true">🕗</span> ${esc(time)}` : (e.category === "exposition" ? "Horaires d'ouverture non communiqués" : "Horaire non communiqué")}</div>
+        <div class="meta">${where ? `<span>${esc(where)}</span>` : ""}${range && e.category !== "cinema" ? `<span>${range}</span>` : ""}${e.category === "cinema" && e.end ? `<span>à l'affiche jusqu'au ${fmtShort(en)}</span>` : ""}${e.distance_km ? `<span>à ${e.distance_km} km</span>` : ""}</div>
+        ${e.description ? `<p class="desc">${esc(e.description)}</p>` : ""}
+        ${venueSite(e) ? `<div class="mail"><span aria-hidden="true">🌐</span> <a href="${esc(venueSite(e))}" target="_blank" rel="noopener">Site de la salle : ${esc(siteLabel(venueSite(e)))}</a></div>` : ""}
+        <div class="facts">${(e.price && e.price !== "inconnu" ? `<span class="price">${esc(e.price)}</span>` : `<span class="price unknown">Prix non communiqué</span>`)}${e.url ? `<span class="src">Source : <a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(sourceName(e))}</a></span>` : ""}${e.added ? `<span class="added${nw ? " is-new" : ""}">Ajouté le ${fmtShort(parse(e.added))}</span>` : ""}<span class="labels">${e.genre ? `<span class="genre">${esc(e.genre)}</span>` : ""}</span></div>
+      </div></article>`;
+    }).join("")}</section>`).join("");
+}
+
+// Cœur d'une vignette : ajoute ou retire le coup de cœur (gardé sur l'appareil)
+document.addEventListener("click", ev => {
+  const b = ev.target.closest && ev.target.closest(".ev .fav"); if (!b) return;
+  const k = b.dataset.fav, on = !favs.has(k);
+  on ? favs.add(k) : favs.delete(k); saveFavs();
+  if (favOnly && !on) { render(); return; }
+  b.setAttribute("aria-pressed", on);
+  updateCounts();
+});
+
+async function load() {
+  try {
+    const r = await fetch("events.json", { cache: "no-store" });
+    data = await r.json();
+  } catch (e) {
+    $("list").innerHTML = `<p class="empty">Impossible de charger les événements. Rechargez la page dans un instant.</p>`; return;
+  }
+  const u = data.updated ? new Date(data.updated) : null;
+  majDay = data.updated ? parisDay(data.updated) : "";
+  $("updated").innerHTML = u ? `<span class="lien">MAJ ${esc(fmtMaj(u))}</span>\n${data.events.length} événements · bilan ▸` : "";
+  $("foot").textContent = "Mise à jour automatique chaque matin à 5h. Vérifiez horaires et billetterie sur le site de chaque lieu avant de vous déplacer.";
+  renderChips(); render();
+}
+function renderLieux() {
+  // Sélection multiple de salles (05/12/2026, demande d'Ad) : lieuxSel = lieux cochés ; aucun coché = tous les lieux
+  const n = new Map();
+  const ctx = filterCtx();
+  for (const e of data.events) if (passes(e, "lieu", ctx)) n.set(lieuKey(e), (n.get(lieuKey(e)) || 0) + 1);
+  for (const k of lieuxSel) if (!n.has(k)) n.set(k, 0);  // garder les lieux cochés même s'ils n'ont rien avec les autres filtres
+  for (const k of lieuxFav) if (!n.has(k)) n.set(k, 0);   // les favoris restent toujours en tête de liste
+  const byName = (a, b) => a.localeCompare(b, "fr");
+  const favKeys = [...n.keys()].filter(k => lieuxFav.has(k)).sort(byName);
+  const keys = [...favKeys, ...[...n.keys()].filter(k => !lieuxFav.has(k)).sort(byName)];
+  const sel = [...lieuxSel];
+  $("lieu-btn").textContent = !sel.length ? "Tous les lieux" : sel.length === 1 ? `${sel[0]} (${n.get(sel[0])})` : `${sel.length} lieux choisis (${sel.reduce((t, k) => t + n.get(k), 0)})`;
+  const list = $("lieu-list"), top = list.scrollTop;
+  list.innerHTML = `<li role="option" data-v="" aria-selected="${!sel.length}" class="tous"><span class="box" aria-hidden="true"></span><span class="nom">Tous les lieux</span></li>` +
+    keys.map((k, i) => `<li role="option" data-v="${esc(k)}" aria-selected="${lieuxSel.has(k)}" title="${esc(k)}"${lieuxFav.has(k) ? ' class="fav"' : ""}${i === favKeys.length && favKeys.length ? ' data-apres-fav=""' : ""}><span class="box" aria-hidden="true"></span><span class="nom">${esc(k)}</span><span class="n">${n.get(k)}</span><button type="button" class="star" aria-pressed="${lieuxFav.has(k)}" aria-label="${lieuxFav.has(k) ? "Retirer des favoris" : "Mettre en favori"}">${lieuxFav.has(k) ? "★" : "☆"}</button></li>`).join("");
+  list.scrollTop = top;
+}
+function lieuOpen(open) {   // plein écran (06/12/2026, demande d'Ad)
+  $("lieu-panel").hidden = !open; $("lieu-btn").setAttribute("aria-expanded", open);
+  document.documentElement.classList.toggle("lieu-ouvert", open);
+}
+$("lieu-ok").addEventListener("click", ev => { ev.stopPropagation(); lieuOpen(false); });
+$("lieu-btn").addEventListener("click", () => lieuOpen($("lieu-panel").hidden));
+$("lieu-list").addEventListener("click", ev => {
+  ev.stopPropagation();   // la ligne cliquée est redessinée : ne pas laisser le clic fermer la liste
+  const li = ev.target.closest("li"); if (!li) return;
+  const v = li.dataset.v;
+  if (ev.target.closest(".star")) {   // étoile : favori, sans cocher la salle
+    if (lieuxFav.has(v)) lieuxFav.delete(v); else lieuxFav.add(v);
+    saveLieuxFav(); renderLieux(); return;
+  }
+  if (!v) { lieuxSel.clear(); lieuOpen(false); }   // « Tous les lieux » : tout décocher et fermer
+  else if (lieuxSel.has(v)) lieuxSel.delete(v); else lieuxSel.add(v);   // la liste reste ouverte pour cocher d'autres salles
+  render();
+});
+document.body.appendChild($("lieu-panel"));   // panneau plein écran au-dessus de tout (même du Mémo et de Vue PC)
+document.addEventListener("click", ev => { if (!ev.target.closest(".lieu-row, .lieu-panel")) lieuOpen(false); });
+document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !$("lieu-panel").hidden) lieuOpen(false); });
+// Recherche générale : titre, artiste, lieu, ville, description, genre, prix, source, catégorie ; sans accents ni majuscules, tous les mots doivent être présents
+const fold = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’']/g, " ");
+const qWords = () => fold($("q").value).split(/[^a-z0-9€]+/).filter(Boolean);
+const hayCache = new WeakMap();
+function matchQ(e, words) {
+  let h = hayCache.get(e);
+  if (h == null) {
+    const c = CATS[e.category] || CATS.autre;
+    h = " " + fold([e.title, e.venue, e.town, e.description, e.genre, e.price, e.source, sourceName(e), c.label, c.tag, e.time].join(" ")).replace(/[^a-z0-9€]+/g, " ") + " ";
+    hayCache.set(e, h);
+  }
+  return words.every(w => h.includes(w));
+}
+let qTimer = 0;
+$("q").addEventListener("input", () => { $("q-clear").hidden = !$("q").value; clearTimeout(qTimer); qTimer = setTimeout(render, 120); });
+$("q").addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); $("q").blur(); } if (ev.key === "Escape") { $("q").value = ""; $("q-clear").hidden = true; render(); } });
+$("q-clear").addEventListener("click", () => { $("q").value = ""; $("q-clear").hidden = true; render(); $("q").focus(); });
+$("dates").querySelectorAll(".chip").forEach(b => b.onclick = () => {
+  when = when === b.dataset.w ? "" : b.dataset.w;
+  $("dates").querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.w === when));
+  render();
+});
+
+// ===== Bilan de la dernière mise à jour (demande d'Ad, 04/12/2026) =====
+// bilan.json est écrit chaque matin par outils/bilan.py et publié à côté d'events.json.
+// Il s'ouvre en touchant « MAJ … » en haut à gauche, et commence par l'alerte des événements annulés ou retirés des 7 prochains jours.
+const fmtMaj = u => `${u.toLocaleDateString("fr-FR", { day: "numeric", month: "numeric", timeZone: "Europe/Paris" })} à ${u.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).replace(":", "h")}`;
+let bilanData = null;
+function bilanItem(e) {
+  const c = CATS[e.category] || CATS.autre;
+  const quand = fmtDay(parse(e.start)) + (e.end && e.end !== e.start ? ` au ${fmtShort(parse(e.end))}` : "");
+  const lieu = [e.venue, e.town].filter((v, i, a) => v && a.indexOf(v) === i).join(", ");
+  const plus = [e.time, e.genre, e.price].filter(Boolean).join(" · ");
+  const t = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
+  return `<li style="--cc:var(${c.color})"><span class="d">${esc(quand)}</span> · ${t}<small>${esc(c.tag || c.label.replace(/s$/, ""))}${lieu ? " · " + esc(lieu) : ""}${plus ? " · " + esc(plus) : ""}</small></li>`;
+}
+function bilanListe(l) {
+  if (!l || !l.length) return `<p class="vide">Aucun</p>`;
+  let out = "", cur = null;
+  for (const e of l) {
+    if (e.category !== cur) { if (cur !== null) out += "</ul>"; cur = e.category; out += `<p class="sous">${esc((CATS[cur] || CATS.autre).label)}</p><ul>`; }
+    out += bilanItem(e);
+  }
+  return out + "</ul>";
+}
+function renderBilan() {
+  const b = bilanData, el = $("bilan-corps");
+  if (!b) { el.innerHTML = `<div class="case"><p class="ok">Le bilan sera disponible après la prochaine mise à jour automatique (chaque matin à 5h).</p></div>`; return; }
+  const u = b.updated ? new Date(b.updated) : null;
+  $("bilan-titre").textContent = u ? `Bilan de la MAJ du ${fmtMaj(u)}` : "Bilan de la mise à jour";
+  const al = b.alerte || [];
+  // Temps de synchronisation : début, fin, durée, pages lues (demande d'Ad, 06/12/2026, à chaque mise à jour)
+  const sy = b.synchro, hm = x => new Date(x).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).replace(":", "h");
+  const duree = m => m >= 60 ? `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}` : `${m} min`;
+  let hs = `<div class="case"><h3>⏱️ Temps de synchro</h3>`;
+  if (sy && sy.debut) {
+    hs += `<div class="chiffres"><div><b>${hm(sy.debut)}</b>début</div><div><b>${hm(sy.fin)}</b>fin</div><div><b>${duree(sy.duree_min)}</b>durée</div></div>` +
+      (sy.pages_lues ? `<p class="vide"><b>${sy.pages_lues} pages lues</b>${sy.refus ? ` · ${sy.refus} lectures refusées` : ""}</p>` : "") +
+      (sy.pages_par_type && sy.pages_par_type.length ? `<table style="margin-top:6px"><thead><tr><th>Pages lues par type</th><th>Pages</th></tr></thead><tbody>${sy.pages_par_type.map(t => `<tr><td>${esc(t.type)}</td><td>${t.pages}</td></tr>`).join("")}</tbody></table>` : "");
+  } else hs += `<p class="vide">Temps de synchro non noté pour cette mise à jour (noté à chaque mise à jour du matin à partir du 7 décembre).</p>`;
+  hs += `</div>`;
+  let h = `<div class="case alerte"><h3>⚠️ Annulés ou retirés dans les 7 prochains jours (${al.length})</h3>` +
+    (al.length ? `<ul>${al.map(bilanItem).join("")}</ul><small style="display:block;margin-top:8px;font-weight:700">Ces événements ont disparu de leur source (annulation, report ou erreur corrigée). Vérifiez auprès du lieu.</small>` : `<p class="ok">Aucune annulation repérée : tout ce qui était prévu cette semaine est toujours là.</p>`) + `</div>`;
+  h += hs;
+  if (b.notes && b.notes.length) h += `<div class="case"><h3>📝 Remarques</h3><ul>${b.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul></div>`;
+  const nSup = (b.retires || []).length + (b.passes || []).length;
+  const dm = b.doublons_main || [], dp = b.doublons_possibles || [], nDbl = (b.fusions || []).length + dm.length;
+  h += `<div class="case"><h3>En chiffres</h3><div class="chiffres"><div class="p"><b>+${(b.ajouts || []).length}</b>ajoutés</div><div class="m"><b>−${nSup}</b>supprimés</div><div><b>${nDbl}</b>doublons traités</div></div>
+    <table><thead><tr><th>Catégorie</th><th>Avant</th><th>Après</th><th>+</th><th>−</th></tr></thead><tbody>` +
+    (b.categories || []).map(r => { const c = CATS[r.cat] || CATS.autre; return `<tr><td><span class="dot" style="background:var(${c.color})"></span>${esc(c.label)}</td><td>${r.avant}</td><td><b>${r.apres}</b></td><td class="p">${r.plus ? "+" + r.plus : ""}</td><td class="m">${r.moins ? "−" + r.moins : ""}</td></tr>`; }).join("") +
+    `<tr><td><b>Total</b></td><td>${b.avant}</td><td><b>${b.apres}</b></td><td></td><td></td></tr></tbody></table></div>`;
+  // Coût d'une clé API Claude pour 2 mises à jour par semaine, estimé sur les pages lues ce matin (demande d'Ad, 05/12/2026)
+  const ca = b.cout_api;
+  if (ca && ca.modeles) {
+    const eu = x => x.toFixed(2).replace(".", ",") + " €";
+    h += `<div class="case"><h3>💶 Coût avec une clé API Claude</h3><p class="vide" style="margin-bottom:8px">Pour 2 mises à jour complètes par semaine (≈ ${String(ca.maj_par_mois).replace(".", ",")} par mois), d'après les <b>${ca.pages_lues} pages</b> lues par cette mise à jour.</p>
+      <table><thead><tr><th>Modèle</th><th>Par mise à jour</th><th>Par mois</th></tr></thead><tbody>` +
+      ca.modeles.map(m => `<tr><td>${esc(m.modele)} <small>(${esc(m.note)})</small></td><td>≈ ${eu(m.par_maj)}</td><td><b>≈ ${eu(m.par_mois)}</b></td></tr>`).join("") +
+      `</tbody></table><small style="display:block;margin-top:8px;font-weight:700">Estimation sans vraie clé, sur la base du test complet du 05/12 (14h56). Haiku conseillé : prévoir le double par prudence, soit ≈ ${eu(ca.prudence_haiku_mois)} par mois au maximum. Le kit API tel quel (non réglé) coûterait ≈ ${eu(ca.kit_tel_quel_haiku_maj)} par mise à jour avec Haiku.</small></div>`;
+  } else h += `<div class="case"><h3>💶 Coût avec une clé API Claude</h3><p class="vide">Coût non calculé pour cette mise à jour (nombre de pages lues non noté).</p></div>`;
+
+  h += `<div class="case"><details open><summary>✅ Ajoutés (${(b.ajouts || []).length})</summary>${bilanListe(b.ajouts)}</details></div>`;
+  h += `<div class="case"><details${(b.retires || []).length && (b.retires || []).length <= 15 ? " open" : ""}><summary>🗑️ Retirés des sources (${(b.retires || []).length})</summary><p class="vide" style="margin-bottom:6px">Annulés, reportés, ou retirés parce qu'ils ne respectaient plus les règles de l'appli.</p>${bilanListe(b.retires)}</details></div>`;
+  h += `<div class="case"><details${(b.passes || []).length && (b.passes || []).length <= 15 ? " open" : ""}><summary>⌛ Passés, retirés automatiquement (${(b.passes || []).length})</summary>${bilanListe(b.passes)}</details></div>`;
+  const lst = l => l.length ? `<ul>${l.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : `<p class="vide">Aucun</p>`;
+  h += `<div class="case"><details${nDbl + dp.length ? " open" : ""}><summary>🔀 Doublons (${nDbl + dp.length})</summary>` +
+    `<p class="sous">Fusionnés automatiquement (${(b.fusions || []).length})</p>${lst(b.fusions || [])}` +
+    `<p class="sous">Retirés à la main (${dm.length})</p>${lst(dm)}` +
+    `<p class="sous">Doublons possibles à vérifier (${dp.length})</p>${lst(dp)}</details></div>`;
+  el.innerHTML = h;
+}
+async function openBilan() {
+  $("bilan").hidden = false; document.documentElement.classList.add("bilan-ouvert"); $("bilan").scrollTop = 0; $("bilan-fermer").focus();
+  if (!bilanData) { try { const r = await fetch("bilan.json", { cache: "no-store" }); if (r.ok) bilanData = await r.json(); } catch (x) {} }
+  renderBilan();
+}
+function closeBilan() { $("bilan").hidden = true; document.documentElement.classList.remove("bilan-ouvert"); $("updated").focus(); }
+$("updated").addEventListener("click", openBilan);
+$("bilan-fermer").addEventListener("click", closeBilan);
+document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !$("bilan").hidden) closeBilan(); });
+load();
+
+// Vue téléphone / PC (choix mémorisé sur cet appareil)
+(function () {
+  let v = null; try { v = localStorage.getItem("agenda-vue"); } catch (e) {}
+  if (v !== "pc" && v !== "tel") v = window.innerWidth >= 900 ? "pc" : "tel";
+  const btn = document.getElementById("vue");
+  const apply = () => {
+    document.documentElement.classList.toggle("pc", v === "pc");
+    document.documentElement.classList.toggle("tel", v === "tel");
+    btn.textContent = v === "pc" ? "📱 Vue tél." : "🖥️ Vue PC";
+    btn.setAttribute("aria-label", v === "pc" ? "Passer en vue téléphone" : "Passer en vue PC");
+  };
+  btn.addEventListener("click", () => { v = v === "pc" ? "tel" : "pc"; try { localStorage.setItem("agenda-vue", v); } catch (e) {} apply(); syncSave(); });
+  apply();
+  window.setVue = x => { if (x === "pc" || x === "tel") { v = x; try { localStorage.setItem("agenda-vue", v); } catch (e) {} apply(); } };
+})();
+
+// Réglages gardés (06/12/2026, demande d'Ad : les coups de cœur disparaissaient en fermant l'appli sur le téléphone).
+// Le stockage de l'appareil (localStorage) n'est pas fiable dans l'appli Claude : coups de cœur, salles favorites,
+// catégories et vue sont aussi enregistrés dans le compte Claude d'Ad (db, document privé data/users/<id>/reglages).
+// Hors de Claude (GitHub, Cloudflare), claude.use n'existe pas : seul le localStorage sert, comme avant.
+let syncDoc = null, syncTimer = null, syncBusy = false, syncAgain = false, syncDirty = false;
+function syncBody() {
+  let vue = null; try { vue = localStorage.getItem("agenda-vue"); } catch (e) {}
+  return { favs: [...favs], lieuxFav: [...lieuxFav], cats: [...active], vue: vue || "", maj: Date.now() };
+}
+function syncSave() {
+  syncDirty = true;
+  if (!syncDoc) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(syncWrite, 600);
+}
+async function syncWrite() {
+  if (syncBusy) { syncAgain = true; return; }   // une seule écriture à la fois
+  syncBusy = true;
+  try { await syncDoc.set(syncBody()); }
+  catch (e) { if (e && e.code === "unavailable") { syncBusy = false; setTimeout(syncWrite, 1500 + Math.random() * 1500); return; } }
+  syncBusy = false;
+  if (syncAgain) { syncAgain = false; syncWrite(); }
+}
+(async function syncStart() {
+  if (!window.claude || typeof window.claude.use !== "function") return;
+  try {
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    if (!db || !user) return;
+    const id = await user.id(); if (!id) return;
+    const doc = db.collection("data/users/" + id).doc("reglages");
+    const snap = await Promise.race([doc.get(), new Promise((_, ko) => setTimeout(() => ko(new Error("délai")), 10000))]);
+    const d = snap && snap.exists ? snap.data() : null;
+    syncDoc = doc;
+    if (d && !syncDirty) {   // le compte fait foi, sauf si Ad a déjà touché un réglage pendant le chargement
+      const arr = x => Array.isArray(x) ? x.filter(y => typeof y === "string") : null;
+      const f = arr(d.favs), l = arr(d.lieuxFav), c = arr(d.cats);
+      if (f) { favs = new Set(f); try { localStorage.setItem("agenda-favs", JSON.stringify(f)); } catch (e) {} }
+      if (l) { lieuxFav = new Set(l); try { localStorage.setItem("agenda-lieux-favs", JSON.stringify(l)); } catch (e) {} }
+      if (c) { active = new Set(c.filter(k => CATS[k])); try { localStorage.setItem("agenda-cats-v2", JSON.stringify([...active])); } catch (e) {} }
+      if (d.vue) window.setVue(d.vue);
+      try { renderChips(); render(); } catch (e) {}
+    } else {
+      syncWrite();   // premier passage, ou réglage changé entre-temps : le compte reçoit les réglages de l'appareil
+    }
+  } catch (e) {}
+})();
+document.querySelectorAll(".memo-close").forEach(b => b.addEventListener("click", () => { $("help").open = false; $("help").scrollIntoView({ block: "nearest" }); }));
+</script>
+
+<script>
+// Version GitHub Pages : appli installable (hors ligne) et réglages du téléphone protégés contre le nettoyage automatique.
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+</script>
+</body></html>
