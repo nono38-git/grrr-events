@@ -1,0 +1,65 @@
+# OPTION POUR PLUS TARD (non activée) : mise à jour de Grrr Events avec une clé API Claude, sans abonnement.
+# Pour l'activer : suivre option-cle-api/LISEZMOI.md (créer le fichier .github/workflows/mise-a-jour.yml avec ce contenu).
+# Tant que ce fichier reste ici, rien ne se lance et rien n'est facturé.
+name: Mise à jour Grrr Events
+
+on:
+  schedule:
+    # Mardi et samedi à 4h00 UTC = 5h00 à Paris en hiver (6h00 en été).
+    - cron: "0 4 * * 2,6"
+  workflow_dispatch:
+    inputs:
+      themes:
+        description: "Thèmes à lancer, séparés par des virgules (vide = tous). Ex. : salons"
+        required: false
+        default: ""
+      mois:
+        description: "Période cherchée, en mois"
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grrr-events
+  cancel-in-progress: false
+
+env:
+  MODELE: claude-haiku-5-5   # ou claude-sonnet-5-5 (plus fiable, beaucoup plus cher)
+  BUDGET_DOLLARS: "3.0"      # plafond estimé par lancement : les thèmes suivants sont sautés au-delà
+  EFFORT: medium             # low, medium ou high
+
+jobs:
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r option-cle-api/requirements.txt
+      - name: Copie avant mise à jour (pour le bilan)
+        run: cp events.json /tmp/avant.json && TZ=Europe/Paris date -Iseconds > /tmp/debut.txt
+      - name: Chercher les événements avec Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          THEMES: ${{ github.event.inputs.themes }}
+          MOIS: ${{ github.event.inputs.mois || '3' }}
+          TZ: Europe/Paris
+        run: python3 option-cle-api/mise_a_jour.py
+      - name: Noms de salles, dates d'ajout (NEW) et bilan
+        env:
+          TZ: Europe/Paris
+        run: |
+          python3 -I outils/lieux.py events.json
+          python3 -I outils/dates_ajout.py events.json
+          python3 -I outils/bilan.py /tmp/avant.json events.json bilan.json --debut "$(cat /tmp/debut.txt)" --note "Mise à jour faite avec la clé API ($MODELE)"
+      - name: Enregistrer (GitHub Pages republie tout seul)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events.json bilan.json bilans outils/ajouts.json option-cle-api/rapport.md
+          git diff --cached --quiet || git commit -m "Mise à jour des événements (clé API)"
+          git push
