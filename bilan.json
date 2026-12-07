@@ -1,447 +1,1695 @@
 {
-"updated": "2026-12-06T12:56:17Z",
-"jour": "2026-12-06",
-"avant": 929,
-"apres": 959,
-"categories": [
-{
-"cat": "concert",
-"avant": 275,
-"apres": 306,
-"plus": 32,
-"moins": 0
-},
-{
-"cat": "spectacle",
-"avant": 262,
-"apres": 262,
-"plus": 0,
-"moins": 0
-},
-{
-"cat": "autre",
-"avant": 171,
-"apres": 171,
-"plus": 0,
-"moins": 0
-},
-{
-"cat": "sport",
-"avant": 77,
-"apres": 77,
-"plus": 0,
-"moins": 0
-},
-{
-"cat": "exposition",
-"avant": 32,
-"apres": 31,
-"plus": 0,
-"moins": 0
-},
-{
-"cat": "salon",
-"avant": 16,
-"apres": 16,
-"plus": 0,
-"moins": 0
-},
-{
-"cat": "cinema",
-"avant": 96,
-"apres": 96,
-"plus": 0,
-"moins": 0
-}
-],
-"alerte": [],
-"ajouts": [
-{
-"category": "concert",
-"title": "Odys'Swing",
-"start": "2026-12-09",
-"time": "20h30",
-"venue": "L'Entracte",
-"town": "Eybens",
-"genre": "Swing",
-"url": "https://www.jazz-rhone-alpes.com/events/odysswing-5/"
-},
-{
-"category": "concert",
-"title": "Jam Jazz avec Jacques Lockwood",
-"start": "2026-12-13",
-"time": "16h30",
-"venue": "Salle des fêtes",
-"town": "Gières",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/jam-jazz-avec-jacques-lockwood/"
-},
-{
-"category": "concert",
-"title": "Leo Geller Quartet",
-"start": "2027-01-14",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "André Marques Trio",
-"start": "2027-01-21",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz brésilien",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Jam session du Jazz Club",
-"start": "2027-01-24",
-"time": "15h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "5 €",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Michael Cheret Octet",
-"start": "2027-01-28",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Mickaël Minotto & Ismaël Börner Duo « Caminando »",
-"start": "2027-02-04",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz flamenco",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Filip Verneert - Enrique Simon Quartet",
-"start": "2027-02-06",
-"time": "20h30",
-"venue": "MJC, salle Atmosphère",
-"town": "Voiron",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/filip-verneert-enrique-simon-quartet/"
-},
-{
-"category": "concert",
-"title": "Alfio Origlio Quintet",
-"start": "2027-02-18",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazz-rhone-alpes.com/events/alfio-origlio-quintet/"
-},
-{
-"category": "concert",
-"title": "Big band de Saint-Martin-d'Hères",
-"start": "2027-02-21",
-"time": "17h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz big band",
-"price": "12 € (réduit 10 €)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Duo Réflections",
-"start": "2027-02-25",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Alix Logiaco Trio « From sand to land »",
-"start": "2027-03-04",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Olivier Robin Quintet",
-"start": "2027-03-06",
-"time": "20h30",
-"venue": "MJC, salle Atmosphère",
-"town": "Voiron",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/olivier-robin-quintet/"
-},
-{
-"category": "concert",
-"title": "Alfio Origlio piano solo",
-"start": "2027-03-11",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "LéNo (Leonardo Montana & Arnaud Dolmen)",
-"start": "2027-03-18",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Jam session du Jazz Club",
-"start": "2027-03-21",
-"time": "15h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "5 €",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Herbin-Cheret Quartet",
-"start": "2027-03-22",
-"time": "20h30",
-"venue": "MJC, salle Atmosphère",
-"town": "Voiron",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/herbin-cheret-quartet/"
-},
-{
-"category": "concert",
-"title": "Itinera Trio",
-"start": "2027-03-25",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "La Bedoune",
-"start": "2027-04-01",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Blues",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Solène Cairoli Trio",
-"start": "2027-04-08",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Harlem Swing Orchestra « Dancing at the Savoy »",
-"start": "2027-04-15",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Swing",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "SO Quartet « C'era una volta »",
-"start": "2027-04-22",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Diva et Jazz",
-"start": "2027-04-29",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Come Together",
-"start": "2027-05-06",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Hommage pop",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "OSS (One Shot Septet)",
-"start": "2027-05-13",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Easy Swing",
-"start": "2027-05-16",
-"time": "17h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Swing",
-"price": "12 € (réduit 10 €)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Le Bulletin Météo de Weather Report",
-"start": "2027-05-20",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz fusion",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "In Touch",
-"start": "2027-05-27",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz funk",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Michèle Burkey Quartet « Hommage à Claude Nougaro »",
-"start": "2027-06-03",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Jam session du Jazz Club",
-"start": "2027-06-06",
-"time": "15h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "5 €",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Trio Improv'iste",
-"start": "2027-06-10",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-},
-{
-"category": "concert",
-"title": "Garzen Trio",
-"start": "2027-06-17",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Blues rock",
-"price": "18 € (réduit 12 €, gratuit pour les adhérents)",
-"url": "https://www.jazzclubdegrenoble.fr/wp-content/uploads/2026/11/Jazz-Club-de-Grenoble_Saison-2026-2027.pdf"
-}
-],
-"retires": [],
-"passes": [],
-"fusions": [],
-"notes": [
-"Complément du 06/12 (demande d'Ad) : saison entière du Jazz Club de Grenoble (salle Stendhal) lue sur la brochure PDF du club, 27 dates ajoutées jusqu'au 17/06/2027, + 5 concerts jazz de Jazz Rhône-Alpes (Eybens, Gières, Jazz Club Voironnais)."
-],
-"cout_api": {
-"pages_lues": 11,
-"maj_par_mois": 4.33,
-"modeles": [
-{
-"modele": "Haiku",
-"note": "conseillé",
-"par_maj": 0.04,
-"par_mois": 0.17
-},
-{
-"modele": "Sonnet",
-"note": "plus fort",
-"par_maj": 0.44,
-"par_mois": 1.91
-},
-{
-"modele": "Opus",
-"note": "le plus fort",
-"par_maj": 0.88,
-"par_mois": 3.81
-}
-],
-"prudence_haiku_mois": 0.34,
-"kit_tel_quel_haiku_maj": 0.42,
-"base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
-},
-"doublons_main": [
-"2027-01-15 · « La Face B : Edouard Bielle » (La Belle Électrique) retiré : même concert que « Edouard Bielle » (La Belle Électrique, La Face B)",
-"2026-07-27 · « De la Terre à l'Univers + salle immersive » (Cosmocité) en double : une copie retirée"
-],
-"doublons_possibles": [
-"2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » et « Cinéma écran mobile \"le corset\" » (Salle des fêtes) : vérifié, ce sont 2 films différents, gardés"
-]
+ "updated": "2026-12-07T04:59:13Z",
+ "jour": "2026-12-07",
+ "avant": 959,
+ "apres": 915,
+ "categories": [
+  {
+   "cat": "concert",
+   "avant": 306,
+   "apres": 300,
+   "plus": 6,
+   "moins": 12
+  },
+  {
+   "cat": "spectacle",
+   "avant": 262,
+   "apres": 261,
+   "plus": 4,
+   "moins": 5
+  },
+  {
+   "cat": "autre",
+   "avant": 171,
+   "apres": 151,
+   "plus": 10,
+   "moins": 30
+  },
+  {
+   "cat": "sport",
+   "avant": 77,
+   "apres": 74,
+   "plus": 0,
+   "moins": 3
+  },
+  {
+   "cat": "exposition",
+   "avant": 31,
+   "apres": 28,
+   "plus": 0,
+   "moins": 3
+  },
+  {
+   "cat": "salon",
+   "avant": 16,
+   "apres": 13,
+   "plus": 0,
+   "moins": 3
+  },
+  {
+   "cat": "cinema",
+   "avant": 96,
+   "apres": 88,
+   "plus": 33,
+   "moins": 41
+  }
+ ],
+ "alerte": [
+  {
+   "category": "concert",
+   "title": "Alfio Origlio solo",
+   "start": "2026-12-13",
+   "time": "17h30",
+   "venue": "Salle Stendhal",
+   "town": "Grenoble",
+   "genre": "Jazz",
+   "url": "https://www.jazz-rhone-alpes.com/events/alfio-origlio-solo/"
+  }
+ ],
+ "ajouts": [
+  {
+   "category": "concert",
+   "title": "Le Noël fantastique",
+   "start": "2026-12-10",
+   "time": "19h30",
+   "venue": "L'Ilyade",
+   "town": "Seyssinet-Pariset",
+   "price": "Gratuit",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/le-noel-fantastique-8060294/"
+  },
+  {
+   "category": "concert",
+   "title": "Climatique Songs - Chien Lune",
+   "start": "2026-12-11",
+   "time": "20h",
+   "venue": "Théâtre Sainte-Marie-d'en-Bas",
+   "town": "Grenoble",
+   "genre": "Jazz",
+   "url": "https://www.jazz-rhone-alpes.com/events/chien-lune-climatique-songs-2/"
+  },
+  {
+   "category": "concert",
+   "title": "Velvet Vibes",
+   "start": "2026-12-13",
+   "time": "17h30",
+   "venue": "Salle Stendhal",
+   "town": "Grenoble",
+   "genre": "Jazz",
+   "price": "12 € (réduit 10 €)",
+   "url": "http://www.jazzclubdegrenoble.fr/"
+  },
+  {
+   "category": "concert",
+   "title": "DMM x Jam'Fest : Trempl'In",
+   "start": "2026-12-16",
+   "time": "20h",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "genre": "Rock",
+   "price": "5 €",
+   "url": "https://www.amperage.fr/evenements/dmm-x-jamfest-tremplin/"
+  },
+  {
+   "category": "concert",
+   "title": "Balade musicale avec Verdée",
+   "start": "2027-05-23",
+   "time": "10h30",
+   "venue": "Centre de Loisirs Jean-Moulin",
+   "town": "Seyssinet-Pariset",
+   "genre": "Chanson",
+   "price": "10 €",
+   "url": "https://www.lilyade.fr/evenements/balade-musicale/"
+  },
+  {
+   "category": "concert",
+   "title": "Bernard Minet Metal Band",
+   "start": "2027-05-29",
+   "time": "19h30",
+   "venue": "L'Ilyade",
+   "town": "Seyssinet-Pariset",
+   "genre": "Metal",
+   "price": "29 €",
+   "url": "https://www.lilyade.fr/evenements/bernard-minet-metal-band/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Fallait pas le dire !",
+   "start": "2026-12-13",
+   "time": "18h",
+   "venue": "La Guinguette",
+   "town": "Fontaine",
+   "price": "10 à 12 €",
+   "url": "https://www.fest.fr/fallait-pas-le-dire-une-comedie-de-salome-lelouch-2765472.html"
+  },
+  {
+   "category": "spectacle",
+   "title": "Stand Up Alpes Festival",
+   "start": "2027-02-19",
+   "end": "2027-02-20",
+   "time": "19h",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "price": "29,90 à 44,90 €",
+   "url": "https://www.jds.fr/grenoble/spectacles/stand-up-alpes-festival-auditorium-de-l-alpexpo-grenoble-1864901_A"
+  },
+  {
+   "category": "spectacle",
+   "title": "Aymeric Lompret & Pierre-Emmanuel Barré : Une heure trente",
+   "start": "2027-04-09",
+   "time": "20h",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "price": "43 €",
+   "url": "https://www.summum-grenoble.com/evenements/aymeric-lompret-pierre-emmanuel-barre/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Aymeric Lompret & Pierre-Emmanuel Barré : Une heure trente",
+   "start": "2027-04-10",
+   "time": "20h",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "price": "43 €",
+   "url": "https://www.summum-grenoble.com/evenements/aymeric-lompret-pierre-emmanuel-barre/"
+  },
+  {
+   "category": "autre",
+   "title": "Ice Core Adventure – escape game numérique",
+   "start": "2026-07-27",
+   "end": "2027-01-03",
+   "venue": "Cosmocité",
+   "town": "Le Pont-de-Claix",
+   "price": "Payant (montant non indiqué)",
+   "url": "https://www.echosciences-grenoble.fr/evenements/ice-core-adventure-2"
+  },
+  {
+   "category": "autre",
+   "title": "Voyager – le voyage sans fin, film de planétarium",
+   "start": "2026-07-29",
+   "end": "2027-01-03",
+   "venue": "Cosmocité",
+   "town": "Le Pont-de-Claix",
+   "price": "5 à 11 €",
+   "url": "https://www.echosciences-grenoble.fr/evenements/voyager-le-voyage-sans-fin-film-de-planetarium-a-cosmocite"
+  },
+  {
+   "category": "autre",
+   "title": "Fête des illuminations de Montferrat",
+   "start": "2026-12-08",
+   "time": "16h30",
+   "venue": "Salle des fêtes de Montferrat",
+   "town": "Montferrat",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/fete-des-illuminations-de-montferrat/"
+  },
+  {
+   "category": "autre",
+   "title": "Fête des illuminations du Pin et bûche géante",
+   "start": "2026-12-08",
+   "time": "17h30",
+   "venue": "Salle du Carré d'Ars",
+   "town": "Villages du Lac de Paladru",
+   "price": "3 €",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/fete-des-illuminations-du-pin-et-buche-geante/"
+  },
+  {
+   "category": "autre",
+   "title": "Woman Up Rhône-Alpes : réseau de femmes entrepreneures",
+   "start": "2026-12-08",
+   "time": "19h",
+   "venue": "L'Atelier Mamacramé",
+   "town": "Saint-Étienne-de-Saint-Geoirs",
+   "url": "https://www.eventbrite.fr/e/billets-woman-up-rhone-alpes-le-retour-reseau-de-femmes-entrepreneures-2005081815686"
+  },
+  {
+   "category": "autre",
+   "title": "Conférence « Projet Prôtis : construire un navire antique »",
+   "start": "2026-12-09",
+   "time": "19h",
+   "venue": "Musée archéologique du lac de Paladru",
+   "town": "Villages du Lac de Paladru",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/conference-projet-protis-construire-un-navire-antique/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de l'EHPAD Les Edelweiss",
+   "start": "2026-12-09",
+   "time": "14h",
+   "venue": "EHPAD ORSAC Les Edelweiss",
+   "town": "Voiron",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/marche-de-noel-de-lehpad-orsac-les-edelweiss/"
+  },
+  {
+   "category": "autre",
+   "title": "Réveillon de la Saint-Sylvestre au Zebra",
+   "start": "2026-12-31",
+   "venue": "Le Zebra",
+   "town": "Sassenage",
+   "price": "149 à 170 €",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/reveillon-de-la-saint-sylvestre-au-restaurant-le-zebra-5992504/"
+  },
+  {
+   "category": "autre",
+   "title": "Réveillon de la Saint-Sylvestre aux Arcades",
+   "start": "2026-12-31",
+   "time": "19h",
+   "venue": "Brasserie Les Arcades",
+   "town": "Grenoble",
+   "price": "135 à 155 €",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/reveillon-de-la-saint-sylvestre-les-arcades-5685203/"
+  },
+  {
+   "category": "autre",
+   "title": "Loto du Judo Club de Crolles",
+   "start": "2027-03-06",
+   "time": "19h30 (portes 18h)",
+   "venue": "La Marelle",
+   "town": "Crolles",
+   "price": "Entrée libre",
+   "url": "https://www.jds.fr/grenoble/manifestations/lotos/loto-du-judo-club-de-crolles-1882765_A"
+  },
+  {
+   "category": "cinema",
+   "title": "15/18",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Astérix - Le Royaume de Nubie",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Animation",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Behemoth!",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Billie, à la croisée des mondes",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Animation",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Billie, à la croisée des mondes",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Camembert",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Club Kid",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Comédie dramatique",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Hunger Games : Lever de soleil sur la moisson",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Action",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Il faut brûler Maman",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Jupiter",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "L'Affaire Marie-Claire",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "genre": "Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+  },
+  {
+   "category": "cinema",
+   "title": "L'Odyssée",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Action",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "La Bola Negra",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "La Gradiva",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Chat chapeauté",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Merveilleux hiver de Tom le chat",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Les Braves (Coward)",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Les Misérables",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Mon beau-père, ma belle-fille et moi",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Moulin",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Notre salut",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Papa où t'es ?",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Documentaire",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Paper Tiger",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Pride",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Quand la mer monte",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Rocky",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Scrooge",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Fantastique",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Scrooge",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "genre": "Fantastique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Spider-Man: Brand New Day",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "genre": "Action",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Un bon petit soldat",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "price": "16,10 €",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Une femme disparaît",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Policier",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Wild Horse Nine",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "genre": "Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+  },
+  {
+   "category": "cinema",
+   "title": "À la poursuite de l'Affreunard",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  }
+ ],
+ "retires": [
+  {
+   "category": "concert",
+   "title": "MADAM(FR)",
+   "start": "2026-12-09",
+   "venue": "Austra Rocks",
+   "town": "Saint-Martin-d'Hères",
+   "genre": "Rock",
+   "url": "https://www.songkick.com/concerts/43349044-madamfr-at-austra-rocks-grenoble"
+  },
+  {
+   "category": "concert",
+   "title": "Alfio Origlio solo",
+   "start": "2026-12-13",
+   "time": "17h30",
+   "venue": "Salle Stendhal",
+   "town": "Grenoble",
+   "genre": "Jazz",
+   "url": "https://www.jazz-rhone-alpes.com/events/alfio-origlio-solo/"
+  },
+  {
+   "category": "concert",
+   "title": "Angélique Kidjo",
+   "start": "2026-12-19",
+   "venue": "MC2",
+   "town": "Grenoble",
+   "genre": "Musiques du monde",
+   "url": "https://www.mc2grenoble.fr/spectacle/symphonie-africaine/"
+  },
+  {
+   "category": "concert",
+   "title": "Sounds of Soul",
+   "start": "2026-12-27",
+   "venue": "Église Saint-Jean",
+   "town": "Grenoble",
+   "genre": "Soul",
+   "url": "https://www.songkick.com/concerts/43496377-sounds-of-soul-at-eglise-saint-jean"
+  },
+  {
+   "category": "concert",
+   "title": "Zélie et Lisa Pariente",
+   "start": "2027-01-22",
+   "time": "20h",
+   "venue": "La Belle Électrique",
+   "town": "Grenoble",
+   "url": "https://www.songkick.com/concerts/43226760-zelie-at-la-belle-electrique"
+  },
+  {
+   "category": "concert",
+   "title": "La Face B : Gilla Band",
+   "start": "2027-02-07",
+   "time": "19h",
+   "venue": "La Belle Électrique",
+   "town": "Grenoble",
+   "genre": "Punk / Rock",
+   "url": "https://www.la-belle-electrique.com/fr/agenda/face-b-gilla-band"
+  },
+  {
+   "category": "concert",
+   "title": "Tournée du Cur 3 : Cachemire + La Phaze + Bob's Not Dead",
+   "start": "2027-02-27",
+   "time": "20h",
+   "venue": "La Belle Électrique",
+   "town": "Grenoble",
+   "genre": "Rock",
+   "url": "https://www.fest.fr/tournee-du-cur-3-cachemire-la-phaze-bob-s-not-dead-2540997.html"
+  },
+  {
+   "category": "concert",
+   "title": "Programme Beethoven, Dvořák",
+   "start": "2027-05-12",
+   "venue": "MC2",
+   "town": "Grenoble",
+   "genre": "Musique classique",
+   "url": "https://www.mc2grenoble.fr/spectacle/programme-beethoven-dvorak-test/2027-05-12/"
+  },
+  {
+   "category": "concert",
+   "title": "Krystal Zealot + Lou ! + Julien Neel",
+   "start": "2027-05-14",
+   "venue": "La Belle Électrique",
+   "town": "Grenoble",
+   "url": "https://www.songkick.com/concerts/43430310-krystal-zealot-at-la-belle-electrique"
+  },
+  {
+   "category": "spectacle",
+   "title": "Battle Breaking - Hip-Hop Never Stop",
+   "start": "2027-02-20",
+   "time": "20h",
+   "venue": "L'Heure Bleue",
+   "town": "Saint-Martin-d'Hères",
+   "url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-battle-breaking-cie-citadanse%f0%9f%93%8dlheure-bleue/"
+  },
+  {
+   "category": "cinema",
+   "title": "15/18",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "15/18",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "15/18",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+  },
+  {
+   "category": "cinema",
+   "title": "15/18",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Astérix - Le Royaume de Nubie",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Behemoth!",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Billie, à la croisée des mondes",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Camembert",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Camembert",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Ce qui nous mène à toi",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Ce qui nous mène à toi",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Club Kid",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Club Kid",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Congo Boy",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Gruffalo, de père en fils",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Hunger Games : Lever de soleil sur la moisson",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Action, Aventure, Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Il faut brûler Maman",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Jupiter",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Drame, Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Jupiter",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "genre": "Drame, Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+  },
+  {
+   "category": "cinema",
+   "title": "L'Odyssée",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Action, Fantastique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "La Bola Negra",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+  },
+  {
+   "category": "cinema",
+   "title": "La Gradiva",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Comédie, Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "La libertad doble",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Corset",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "genre": "Animation, Famille",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Merveilleux hiver de Tom le chat",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Merveilleux hiver de Tom le chat",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Mystère Lucy Lost",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Animation, Aventure, Famille",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Noël d'Ernest et Célestine",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Noël d'Ernest et Célestine",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Seigneur des anneaux : le retour du roi (version longue)",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Aventure, Fantastique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Les Banshees d'Inisherin",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Comédie, Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Louve, une vie dans les Alpes",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Documentaire",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Malika",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Biopic",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Malika",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Biopic",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Mon beau-père, ma belle-fille et moi",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Paper Tiger",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Drame, Policier, Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Scrooge",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Aventure, Drame, Fantastique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Scrooge",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "La Nef",
+   "town": "Grenoble",
+   "genre": "Aventure, Drame, Fantastique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Shaun le Mouton : La Bêêête d'Halloween",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Un bon petit soldat",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Pathé Grenoble - IMAX",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Un bon petit soldat",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  }
+ ],
+ "passes": [
+  {
+   "category": "concert",
+   "title": "David Hallyday : Requiem pour un fou",
+   "start": "2026-12-06",
+   "time": "18h",
+   "venue": "Summum",
+   "town": "Grenoble",
+   "genre": "Hommage rock",
+   "url": "https://www.summum-grenoble.com/evenements/requiem-pour-un-fou/"
+  },
+  {
+   "category": "concert",
+   "title": "Jess and West chante Noël",
+   "start": "2026-12-06",
+   "time": "15h30",
+   "venue": "Voiron",
+   "town": "Voiron",
+   "genre": "Pop",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-jess-and-west-chante-noel/"
+  },
+  {
+   "category": "concert",
+   "title": "Sieste sonore #2",
+   "start": "2026-12-06",
+   "time": "14h",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "genre": "Électro",
+   "url": "https://www.amperage.fr/evenements/sieste-sonore-2-un-dimanche-apres-midi-decoute-allonge%c2%b7e/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Le Club des Complotistes",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "venue": "Comédie de Grenoble",
+   "town": "Grenoble",
+   "url": "https://www.jds.fr/grenoble/spectacles/humour/le-club-des-complotistes-1215710_A"
+  },
+  {
+   "category": "spectacle",
+   "title": "Le Club des Complotistes",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "venue": "Comédie de Grenoble",
+   "town": "Grenoble",
+   "genre": "Humour",
+   "url": "https://www.jds.fr/grenoble/spectacles/humour/le-club-des-complotistes-1215710_A"
+  },
+  {
+   "category": "spectacle",
+   "title": "Le Club des Complotistes",
+   "start": "2026-12-06",
+   "venue": "Comédie de Grenoble",
+   "town": "Grenoble",
+   "url": "https://www.jds.fr/grenoble/spectacles/humour/le-club-des-complotistes-1215710_A"
+  },
+  {
+   "category": "spectacle",
+   "title": "Musiques et danses grecques",
+   "start": "2026-12-06",
+   "time": "15h",
+   "venue": "Moirans",
+   "town": "Moirans",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-musiques-et-danses-grecques/"
+  },
+  {
+   "category": "autre",
+   "title": "Festival International d'Autrans - Montagne, Cinéma et Culture",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "venue": "Route de la Sure",
+   "town": "Autrans-Méaudre-en-Vercors",
+   "url": "https://www.alpes-isere.com/sit/festival-international-d-autrans-montagne-cinema-et-culture-5930032/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de Montbonnot",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "time": "ven. 16h30-21h, sam. 10h-22h, dim. 10h-18h",
+   "venue": "Maison des Arts",
+   "town": "Montbonnot-Saint-Martin",
+   "price": "Gratuit",
+   "url": "https://www.montbonnot.fr/actualite/4272/3831-marche-de-noel-de-montbonnot-saint-martin.htm"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël à Saint-Geoire-en-Valdaine",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "sam. 14h, dim. 10h",
+   "venue": "Saint-Geoire-en-Valdaine",
+   "town": "Saint-Geoire-en-Valdaine",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/marche-de-noel-a-saint-geoire-en-valdaine/"
+  },
+  {
+   "category": "autre",
+   "title": "Stage de chant, technique vocale (débutants et plus)",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "10h00",
+   "venue": "Espace Icare",
+   "town": "Lumbin",
+   "url": "https://allevents.in/grenoble/stage-de-chant-technique-vocale-débutants-et-plus/200031178115319"
+  },
+  {
+   "category": "autre",
+   "title": "Week-end huîtres et fruits de mer",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "sam. 10h-22h, dim. jusqu'à 18h",
+   "venue": "Place de la mairie",
+   "town": "Brié-et-Angonnes",
+   "url": "https://allevents.in/grenoble/week-end-huîtres-et-fruits-de-mer/200031146786040"
+  },
+  {
+   "category": "autre",
+   "title": "Brocante spéciale Noël : collection et artisanat",
+   "start": "2026-12-06",
+   "venue": "École Charles Mallerin",
+   "town": "Varces-Allières-et-Risset",
+   "genre": "Brocante",
+   "url": "https://brocabrac.fr/38/varces-allieres-et-risset/1417475-brocante-speciale-noel-collection-artisanat"
+  },
+  {
+   "category": "autre",
+   "title": "Cérémonie du thé - Franck ARMAND",
+   "start": "2026-12-06",
+   "time": "15h30",
+   "venue": "L'Artsolite",
+   "town": "Saint-Jean-en-Royans",
+   "price": "10 €",
+   "url": "http://lartsolite.com/"
+  },
+  {
+   "category": "autre",
+   "title": "Le ciné-club de Seyssinet fête Noël avant Noël",
+   "start": "2026-12-06",
+   "time": "15h30",
+   "venue": "L'Arche",
+   "town": "Seyssinet-Pariset",
+   "price": "3 à 5 €",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/le-cine-club-de-seyssinet-fete-noel-avant-noel-8080823/"
+  },
+  {
+   "category": "autre",
+   "title": "Maki market, marché de Noël de créateur·rices",
+   "start": "2026-12-06",
+   "venue": "Lieu à préciser",
+   "town": "Grenoble",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/maki-market-marche-de-noel-de-createur-rices-8071408/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de Lans-en-Vercors",
+   "start": "2026-12-06",
+   "venue": "Place du village",
+   "town": "Lans-en-Vercors",
+   "genre": "Marché de Noël",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-lans-en-vercors-683293/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de Noyarey",
+   "start": "2026-12-06",
+   "venue": "Lieu à préciser",
+   "town": "Noyarey",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-noyarey-5393976/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de Saint-Georges-de-Commiers",
+   "start": "2026-12-06",
+   "venue": "Lieu à préciser",
+   "town": "Saint-Georges-de-Commiers",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-st-georges-de-commiers-7172199/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de Saint-Laurent-du-Pont (école Notre-Dame)",
+   "start": "2026-12-06",
+   "time": "9h-17h",
+   "venue": "Salle des fêtes du Revol",
+   "town": "Saint-Laurent-du-Pont",
+   "genre": "Marché de Noël",
+   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de Saint-Étienne-de-Crossey",
+   "start": "2026-12-06",
+   "time": "09h00",
+   "venue": "Mairie",
+   "town": "Saint-Étienne-de-Crossey",
+   "price": "Gratuit",
+   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de Varces-Allières-et-Risset",
+   "start": "2026-12-06",
+   "venue": "Varces-Allières-et-Risset",
+   "town": "Varces-Allières-et-Risset",
+   "genre": "Marché de Noël",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-varces-allieres-et-risset-5113407/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de Veurey-Voroize",
+   "start": "2026-12-06",
+   "venue": "Salle des fêtes",
+   "town": "Veurey-Voroize",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-veurey-voroize-5975219/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël du Sappey-en-Chartreuse",
+   "start": "2026-12-06",
+   "venue": "Lieu à préciser",
+   "town": "Le Sappey-en-Chartreuse",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-du-sappey-en-chartreuse-398764/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de l'école Notre-Dame",
+   "start": "2026-12-06",
+   "time": "9h",
+   "venue": "Salle des fêtes du Revol",
+   "town": "Saint-Laurent-du-Pont",
+   "genre": "Marché de Noël",
+   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere"
+  },
+  {
+   "category": "autre",
+   "title": "Soirée karaoké et soirée dansante",
+   "start": "2026-12-06",
+   "time": "19h00",
+   "venue": "Salle des fêtes",
+   "town": "Saint-Pierre-de-Chartreuse",
+   "price": "Gratuit",
+   "url": "https://www.eventbrite.com/e/soiree-karaoke-et-soiree-dansante-tickets-2005393547083"
+  },
+  {
+   "category": "autre",
+   "title": "Un dimanche en poésie",
+   "start": "2026-12-06",
+   "time": "16h30",
+   "venue": "Voiron",
+   "town": "Voiron",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/un-dimanche-en-poesie/"
+  },
+  {
+   "category": "autre",
+   "title": "Vide-grenier de l'ASF football",
+   "start": "2026-12-06",
+   "venue": "Salle Edmond-Vigne",
+   "town": "Fontaine",
+   "genre": "Vide-grenier",
+   "url": "https://brocabrac.fr/38/fontaine/1416077-vide-grenier-asf-football"
+  },
+  {
+   "category": "autre",
+   "title": "Vide-grenier du Téléthon",
+   "start": "2026-12-06",
+   "venue": "Salle La Locomotive",
+   "town": "Vizille",
+   "genre": "Vide-grenier",
+   "url": "https://brocabrac.fr/38/vizille/1402817-vide-grenier-du-telethon"
+  },
+  {
+   "category": "autre",
+   "title": "Vide-grenier et brocante des serres",
+   "start": "2026-12-06",
+   "venue": "Anciennes serres",
+   "town": "Tullins",
+   "genre": "Vide-grenier",
+   "url": "https://brocabrac.fr/38/tullins/1350263-vide-grenier-et-brocante-des-serres"
+  },
+  {
+   "category": "autre",
+   "title": "Vide-grenier place du marché",
+   "start": "2026-12-06",
+   "venue": "Place du marché",
+   "town": "Voiron",
+   "genre": "Vide-grenier",
+   "url": "https://brocabrac.fr/38/voiron/1339216-vide-grenier"
+  },
+  {
+   "category": "autre",
+   "title": "Vide-maison",
+   "start": "2026-12-06",
+   "venue": "Route de la Forteresse",
+   "town": "Saint-Étienne-de-Saint-Geoirs",
+   "genre": "Vide-maison",
+   "url": "https://brocabrac.fr/38/saint-etienne-de-saint-geoirs/1419952-vide-maison"
+  },
+  {
+   "category": "autre",
+   "title": "Vide-maison",
+   "start": "2026-12-06",
+   "venue": "Rue des Pensées",
+   "town": "Coublevie",
+   "genre": "Vide-maison",
+   "url": "https://brocabrac.fr/38/coublevie/1419736-vide-maison"
+  },
+  {
+   "category": "autre",
+   "title": "Visite gratuite « De tous bois »",
+   "start": "2026-12-06",
+   "venue": "Musée dauphinois",
+   "town": "Grenoble",
+   "price": "Gratuit",
+   "url": "https://www.alpes-isere.com/patrimoine-culturel/musee-dauphinois"
+  },
+  {
+   "category": "autre",
+   "title": "Visite guidée de l'exposition Arcabas",
+   "start": "2026-12-06",
+   "time": "09h30",
+   "venue": "Musée Hébert",
+   "town": "La Tronche",
+   "price": "Gratuit",
+   "url": "https://www.eventbrite.com/e/visite-guidee-de-lexposition-arcabas-au-musee-hebert-tickets-2005299232987"
+  },
+  {
+   "category": "autre",
+   "title": "Visite guidée gratuite du Musée archéologique Saint-Laurent",
+   "start": "2026-12-06",
+   "venue": "Musée archéologique Saint-Laurent",
+   "town": "Grenoble",
+   "price": "Gratuit",
+   "url": "https://www.echosciences-grenoble.fr/evenements/visite-guidee-gratuite-au-musee-archeologique-saint-laurent"
+  },
+  {
+   "category": "autre",
+   "title": "We Are Stars – séance 100 % en anglais",
+   "start": "2026-12-06",
+   "venue": "Cosmocité",
+   "town": "Le Pont-de-Claix",
+   "url": "https://www.echosciences-grenoble.fr/evenements/we-are-stars-100-english-session"
+  },
+  {
+   "category": "sport",
+   "title": "One Day",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "venue": "Cholonge",
+   "town": "Cholonge",
+   "genre": "Trail",
+   "url": "https://gotrail.run/en/event/one-day-cholonge"
+  },
+  {
+   "category": "sport",
+   "title": "Cross d'Échirolles",
+   "start": "2026-12-06",
+   "venue": "Échirolles",
+   "town": "Échirolles",
+   "genre": "Cross",
+   "url": "https://trainetic.io/courses/cross-d-echirolles"
+  },
+  {
+   "category": "sport",
+   "title": "Tronche Meylan - ESB Villeneuve (LFB)",
+   "start": "2026-12-06",
+   "venue": "Meylan",
+   "town": "Meylan",
+   "genre": "Basket",
+   "url": "https://www.jds.fr/grenoble/sports/matchs/tronche-meylan-esb-villeneuve-basketball-lfb-w-1873457_A"
+  },
+  {
+   "category": "exposition",
+   "title": "Exposition Atelier Eugénie Fauny",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "venue": "Atelier Eugénie Fauny",
+   "town": "Fontaine",
+   "url": "https://www.jds.fr/grenoble/expos/exposition-atelier-eugenie-fauny-1842062_A"
+  },
+  {
+   "category": "exposition",
+   "title": "Le Cabinet des Merveilles",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "14h",
+   "venue": "Moirans",
+   "town": "Moirans",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-le-cabinet-des-merveilles/"
+  },
+  {
+   "category": "exposition",
+   "title": "Petits plaisirs",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "dim. 10h",
+   "venue": "Villages du Lac de Paladru",
+   "town": "Villages du Lac de Paladru",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-petits-plaisirs/"
+  },
+  {
+   "category": "salon",
+   "title": "Artisa : le salon des créateurs d'art",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "time": "10h",
+   "venue": "Alpexpo",
+   "town": "Grenoble",
+   "genre": "Artisanat d'art",
+   "price": "5 € en ligne jusqu'au 1er déc., puis 7 € (billet commun avec Naturissima)",
+   "url": "https://www.evous.fr/grenoble/salons/artisa-grenoble/"
+  },
+  {
+   "category": "salon",
+   "title": "Naturissima : le salon du vivre mieux",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "time": "10h",
+   "venue": "Alpexpo",
+   "town": "Grenoble",
+   "genre": "Salon",
+   "price": "5 € en ligne jusqu'au 1er déc., puis 7 € (billet commun avec Artisa)",
+   "url": "https://www.evous.fr/grenoble/salons/naturissima-grenoble/"
+  },
+  {
+   "category": "salon",
+   "title": "Salon 2tonnes50",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "venue": "Alpexpo",
+   "town": "Grenoble",
+   "genre": "Salon",
+   "url": "https://www.alpes-isere.com/sit/salon-2tonnes50-7579077/"
+  }
+ ],
+ "fusions": [
+  "2026-12-17 · « Zaoui + Nava » (La Belle Électrique) fusionné avec « Zaoui » (La Belle Électrique)",
+  "2027-02-26 · « JeanJass + Absolem » (La Belle Électrique) fusionné avec « JeanJass » (La Belle Électrique)",
+  "2027-03-22 · « Thylacine + Cécile Lacharme » (La Belle Électrique) fusionné avec « Thylacine » (La Belle Électrique)",
+  "2027-03-23 · « Thylacine + Cécile Lacharme » (La Belle Électrique) fusionné avec « Thylacine » (La Belle Électrique)",
+  "2027-03-26 · « Rover + Elliott Armen » (La Belle Électrique) fusionné avec « Rover » (La Belle Électrique)",
+  "2027-04-10 · « Dynamita's Night #38 : Mofak and the Mofeezy Band + Donna Gibson + An9els » (La Belle Électrique) fusionné avec « Dynamita's Night #38 Peace love unity & havin'funk ! • Mofak and the Mofeezy Band - Donna Gibson - An9els » (La Belle Électrique)",
+  "2027-04-23 · « Chinese Man Records : Independent Music Live » (La Belle Électrique) fusionné avec « Independent Music Live » (La Belle Électrique)",
+  "2027-02-24 · « Hiba Tawaji invite Ibrahim Maalouf » (Summum) fusionné avec « Hiba Tawaji » (Alpexpo (Auditorium))",
+  "2027-04-14 · « International Festival Ballet » (Summum) fusionné avec « Le Lac des Cygnes » (Summum)",
+  "2028-02-26 · « Piaf ! Le Spectacle (Nathalie Lermitte) » (Summum) fusionné avec « Nathalie Lermitte » (Summum)",
+  "2027-02-11 · « Portraits de famille » (L'Hexagone) fusionné avec « Portraits de famille – Hortense Belhôte » (Théâtre Prémol)",
+  "2026-12-19 · « Symphonie africaine » (MC2) fusionné avec « Angélique Kidjo – Symphonie africaine » (MC2)",
+  "2027-02-04 · « Mickaël Minotto & Ismaël Börner Duo « Caminando » » (Jazz Club de Grenoble) fusionné avec « Mickaël Minotto & Ismaël Börner Duo « Caminando » » (Salle Stendhal)",
+  "2027-03-04 · « Alix Logiaco Trio « From sand to land » » (Jazz Club de Grenoble) fusionné avec « Alix Logiaco Trio « From sand to land » » (Salle Stendhal)",
+  "2027-04-15 · « Harlem Swing Orchestra « Dancing at the Savoy » » (Jazz Club de Grenoble) fusionné avec « Harlem Swing Orchestra « Dancing at the Savoy » » (Salle Stendhal)",
+  "2027-04-22 · « SO Quartet « C'era una volta » » (Jazz Club de Grenoble) fusionné avec « SO Quartet « C'era una volta » » (Salle Stendhal)",
+  "2027-06-03 · « Michèle Burkey Quartet « Hommage à Claude Nougaro » » (Jazz Club de Grenoble) fusionné avec « Michèle Burkey Quartet « Hommage à Claude Nougaro » » (Salle Stendhal)",
+  "2026-12-19 · « Angélique Kidjo » (Songkick) fusionné avec « Angélique Kidjo – Symphonie africaine » (MC2)",
+  "2026-12-10 · « Lalou - Qui n'a pas de nom de spectacle » (fest.fr) fusionné avec « Lalou : Qui n'a pas de nom de spectacle » (L'Heure Bleue)",
+  "2026-12-11 · « Sofia Belabbes - Ketchup Mayo » (fest.fr) fusionné avec « Sofia Belabbes » (L'Ilyade)",
+  "2026-12-12 · « Houria les Yeux Verts - Enfin moi ! » (fest.fr) fusionné avec « Houria les Yeux Verts : Enfin moi ! » (Alpexpo (Auditorium))",
+  "2026-12-17 · « La Bajon - Zen » (fest.fr) fusionné avec « La Bajon : Zen » (Seyssins)",
+  "2027-01-16 · « Philippe Caverivière - Tu crois que c'est une bonne idée ? » (fest.fr) fusionné avec « Philippe Caverivière - Tu crois que c'est une bonne idée ? (tournée) » (Alpexpo (Auditorium))",
+  "2027-01-23 · « Michaël Hirsch - Y'a de la joie ! » (fest.fr) fusionné avec « Michaël Hirsch - Y'a de la joie ! (tournée) » (Sassenage)",
+  "2027-01-30 · « 8M² - Théâtre en Rond » (fest.fr) fusionné avec « 8M² - Théâtre en Rond (Sassenage) » (Théâtre en Rond)",
+  "2027-02-05 · « Thomas GT - Artichaut » (fest.fr) fusionné avec « Thomas GT - Artichaut (tournée) » (Comédie de Grenoble)",
+  "2027-02-05 · « Arnaud Demanche - Beaux tout nus » (fest.fr) fusionné avec « Arnaud Demanche - Beaux tout nus (tournée) » (L'Ilyade)",
+  "2026-09-29 · « Festival nomade « Les voyageuses – Histoires de migrations » » (Echosciences) fusionné avec « Festival nomade « Les voyageuses – Histoires de migrations » » (Lieu à préciser)",
+  "2026-12-12 · « Soirée cabaret « Rire, Strass & Paillettes » au Zebra » (Grenoble Tourisme) fusionné avec « Soirée cabaret : Rire, strass & paillettes » (Le Zèbra)",
+  "2026-12-18 · « Cinéma écran mobile \"le corset\" » (DATAtourisme) fusionné avec « Cinéma écran mobile \"il faut brûler maman\" » (Salle des fêtes)"
+ ],
+ "notes": [
+  "Annulés selon le site du Summum, retirés : Putain de Renaud (Auditorium, 11/03/2027) et Flashdance – The Musical (Auditorium, 15/04/2027). RFM Party 80 (08/01/2027) annulé aussi, n'était pas dans l'appli.",
+  "Retiré : « Sounds of Soul » (27/12, Église Saint-Jean) = tournée gospel (JDS, Fnac), exclu par les règles.",
+  "Jazz Club, dim. 13/12 : le site du club annonce Velvet Vibes à la place d'Alfio Origlio solo (brochure) ; date mise à jour.",
+  "GF38 – Sochaux (02/01/2027) : coup d'envoi 19h confirmé (JDS et site du club).",
+  "Audit Summum : Cyrano de Bergerac (13/03), Don Quichotte Pietragalla (25/03), Marine (20/11/2027) toujours absents du site officiel, gardés jusqu'au 31/12 ; Caruso (Auditorium, 11/04/2027) absent aussi, à surveiller.",
+  "Sources en échec : La Vence Scène (erreur 2 fois), Fnac théâtre et Fnac Voiron city (erreurs serveur/robots). Pages AlloCiné figées : Méliès, Pathé Grenoble, Pathé Échirolles, PASSr'L Le Mail (06/12), PASSr'L Les Écrans (25/11) : films gardés sans horaires ; Le Club, La Nef, Espace Aragon à jour. Mégarama vide.",
+  "DATAtourisme : 11 fiches, rien de neuf (acroyoga de Bilieu 12/12 annulé, non ajouté).",
+  "Dates contradictoires non modifiées : Cross des Sources (7 ou 14/03), Sacré Trail des Collines (7 ou 14/03), Trail du Grésivaudan (20 ou 21/02, non ajouté)."
+ ],
+ "doublons_main": [
+  "2026-12-09 · « MADAM(FR) » (Austra Rocks) retiré : même concert que « MADAM + Send Me Love Letters + Faith In Agony »",
+  "2026-12-19 · « Angélique Kidjo » (MC2) retiré : même concert que « Symphonie africaine » (même fiche MC2)",
+  "2027-01-22 · « Zélie et Lisa Pariente » (La Belle Électrique) retiré : le site annonce désormais « Zélie + Marie Jay »",
+  "2027-02-07 · « La Face B : Gilla Band » retiré : même concert que « Gilla Band + Makeshift Art Bar » (La Face B)",
+  "2027-02-20 · « Battle Breaking - Hip-Hop Never Stop » (L'Heure Bleue) retiré : même spectacle que « Hip Hop Never Stop : Battle Breaking (Cie Citadanse) »",
+  "2027-02-27 · « Tournée du Cur 3 » (La Belle Électrique) retiré : même concert que « Tournée du Cœur 3 »",
+  "2027-05-12 · « Programme Beethoven, Dvořák » (MC2) retiré : même concert que « Beethoven, Dvořák : Orchestre de Bâle »",
+  "2027-05-14 · « Krystal Zealot + Lou ! + Julien Neel » (La Belle Électrique) retiré : même concert que « Lou ! Sonata 3 - Concert dessiné »"
+ ],
+ "doublons_possibles": [
+  "2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » (Salle des fêtes) et « Cinéma écran mobile \"le corset\" » (Salle des fêtes)"
+ ],
+ "synchro": {
+  "debut": "2026-12-07T04:37:55+01:00",
+  "fin": "2026-12-07T05:00:00.597656+00:00",
+  "duree_min": 82,
+  "pages_lues": 212,
+  "refus": 58,
+  "pages_par_type": [
+   {
+    "type": "salles",
+    "pages": 43
+   },
+   {
+    "type": "fest.fr",
+    "pages": 27
+   },
+   {
+    "type": "JDS",
+    "pages": 24
+   },
+   {
+    "type": "activités",
+    "pages": 32
+   },
+   {
+    "type": "sport",
+    "pages": 13
+   },
+   {
+    "type": "agendas concerts",
+    "pages": 10
+   },
+   {
+    "type": "cinéma",
+    "pages": 9
+   },
+   {
+    "type": "Fnac",
+    "pages": 3
+   },
+   {
+    "type": "Voironnais",
+    "pages": 9
+   },
+   {
+    "type": "fiches",
+    "pages": 42
+   }
+  ]
+ },
+ "cout_api": {
+  "pages_lues": 212,
+  "maj_par_mois": 4.33,
+  "modeles": [
+   {
+    "modele": "Haiku",
+    "note": "conseillé",
+    "par_maj": 0.69,
+    "par_mois": 2.97
+   },
+   {
+    "modele": "Sonnet",
+    "note": "plus fort",
+    "par_maj": 8.46,
+    "par_mois": 36.65
+   },
+   {
+    "modele": "Opus",
+    "note": "le plus fort",
+    "par_maj": 16.93,
+    "par_mois": 73.3
+   }
+  ],
+  "prudence_haiku_mois": 5.94,
+  "kit_tel_quel_haiku_maj": 8.06,
+  "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
+ }
 }
