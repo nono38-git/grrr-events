@@ -27,6 +27,8 @@ TOWNS = {
 
 # Salles : (variante, commune ou "" pour toutes) -> nom retenu. Les salles d'un même site sont groupées (Alpexpo (…), La Belle Électrique (…)).
 VENUES = {
+    ("Bar 404", "Grenoble"): "Le 404",
+    ("Le Zebra", "Sassenage"): "Le Zèbra",
     ("L'Amphi", "Le Pont-de-Claix"): "L'Amphithéâtre",
     ("Lieu non précisé", ""): "Lieu à préciser",
     ("Summum (Auditorium)", ""): "Alpexpo (Auditorium)",
