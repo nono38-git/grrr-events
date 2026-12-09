@@ -1,685 +1,608 @@
 {
- "updated": "2026-12-08T04:39:07Z",
- "jour": "2026-12-08",
- "avant": 915,
- "apres": 937,
- "categories": [
-  {
-   "cat": "concert",
-   "avant": 300,
-   "apres": 305,
-   "plus": 5,
-   "moins": 0
-  },
-  {
-   "cat": "spectacle",
-   "avant": 261,
-   "apres": 270,
-   "plus": 9,
-   "moins": 0
-  },
-  {
-   "cat": "autre",
-   "avant": 151,
-   "apres": 156,
-   "plus": 7,
-   "moins": 2
-  },
-  {
-   "cat": "sport",
-   "avant": 74,
-   "apres": 75,
-   "plus": 1,
-   "moins": 0
-  },
-  {
-   "cat": "exposition",
-   "avant": 28,
-   "apres": 28,
-   "plus": 1,
-   "moins": 1
-  },
-  {
-   "cat": "salon",
-   "avant": 13,
-   "apres": 13,
-   "plus": 0,
-   "moins": 0
-  },
-  {
-   "cat": "cinema",
-   "avant": 88,
-   "apres": 90,
-   "plus": 14,
-   "moins": 12
-  }
- ],
- "alerte": [],
- "ajouts": [
-  {
-   "category": "concert",
-   "title": "Crazzia Giu Trio",
-   "start": "2026-12-12",
-   "time": "20h30",
-   "venue": "Café des Arts",
-   "town": "Grenoble",
-   "genre": "Jazz",
-   "url": "https://www.jazz-rhone-alpes.com/events/crazzia-giu-trio/"
-  },
-  {
-   "category": "concert",
-   "title": "Stephan Eicher : seul en scène",
-   "start": "2027-01-21",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "genre": "Chanson",
-   "url": "https://www.mc2grenoble.fr/spectacle/stephan-eicher-seul-en-scene/2027-01-20/"
-  },
-  {
-   "category": "concert",
-   "title": "Stephan Eicher : seul en scène",
-   "start": "2027-01-22",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "genre": "Chanson",
-   "url": "https://www.mc2grenoble.fr/spectacle/stephan-eicher-seul-en-scene/2027-01-20/"
-  },
-  {
-   "category": "concert",
-   "title": "Release Party : Holy Bones",
-   "start": "2027-03-05",
-   "time": "20h",
-   "venue": "La Belle Électrique (La Face B)",
-   "town": "Grenoble",
-   "genre": "Rock",
-   "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-holy-bones"
-  },
-  {
-   "category": "concert",
-   "title": "Keren Ann",
-   "start": "2027-03-11",
-   "time": "20h30",
-   "venue": "La Source",
-   "town": "Fontaine",
-   "genre": "Chanson",
-   "price": "27,25 €",
-   "url": "https://www.fest.fr/keren-ann---tournee-2766019.html"
-  },
-  {
-   "category": "spectacle",
-   "title": "Article 353 du code pénal",
-   "start": "2026-12-10",
-   "end": "2026-12-12",
-   "time": "20h",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "url": "https://www.mc2grenoble.fr/spectacle/article-353-du-code-penal/2026-12-09/"
-  },
-  {
-   "category": "spectacle",
-   "title": "Spectacle d'impro avec la troupe Azimut",
-   "start": "2026-12-11",
-   "time": "19h",
-   "venue": "Bilieu",
-   "town": "Bilieu",
-   "price": "Gratuit",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-dimpro-avec-la-troupe-grenobloise-azimut/"
-  },
-  {
-   "category": "spectacle",
-   "title": "Lullaby Shot",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "time": "20h",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "url": "https://www.mc2grenoble.fr/spectacle/lullaby-shot/2026-12-15/"
-  },
-  {
-   "category": "spectacle",
-   "title": "Point de bascule",
-   "start": "2026-12-17",
-   "venue": "L'Hexagone",
-   "town": "Meylan",
-   "url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/point-de-bascule"
-  },
-  {
-   "category": "spectacle",
-   "title": "Entre ses mains",
-   "start": "2027-01-08",
-   "time": "20h",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "url": "https://www.mc2grenoble.fr/spectacle/entre-ses-mains/2027-01-07/"
-  },
-  {
-   "category": "spectacle",
-   "title": "All Ears",
-   "start": "2027-01-14",
-   "time": "20h",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "url": "https://www.mc2grenoble.fr/spectacle/all-ears/2027-01-13/"
-  },
-  {
-   "category": "spectacle",
-   "title": "Les Tablées - Cie Ariadne",
-   "start": "2027-01-20",
-   "time": "20h",
-   "venue": "Maison du temps libre",
-   "town": "La Sure en Chartreuse",
-   "price": "à partir de 12 €",
-   "url": "https://billetterie-grandangle.mapado.com/event/752350-les-tablees-cie-ariadne"
-  },
-  {
-   "category": "spectacle",
-   "title": "Manon Bril : 300 000 ans",
-   "start": "2027-01-22",
-   "venue": "L'Hexagone",
-   "town": "Meylan",
-   "url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/manon-bril-300"
-  },
-  {
-   "category": "spectacle",
-   "title": "Hip Hop Never Stop : Frater (Cie Malka)",
-   "start": "2027-02-13",
-   "time": "20h",
-   "venue": "Espace culturel René Proby",
-   "town": "Saint-Martin-d'Hères",
-   "url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-frater-cie-malka%f0%9f%93%8despace-culturel-rene-proby/"
-  },
-  {
-   "category": "autre",
-   "title": "Moirans s'illumine",
-   "start": "2026-12-08",
-   "time": "16h30",
-   "venue": "Moirans",
-   "town": "Moirans",
-   "price": "Gratuit",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/moirans-sillumine/"
-  },
-  {
-   "category": "autre",
-   "title": "Le monde en musiques (2/3)",
-   "start": "2026-12-10",
-   "time": "18h30",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "price": "Entrée libre",
-   "url": "https://www.mc2grenoble.fr/spectacle/le-monde-en-musiques-2-3/"
-  },
-  {
-   "category": "autre",
-   "title": "Loto de Noël du PVBC",
-   "start": "2026-12-11",
-   "time": "19h30",
-   "venue": "Voiron",
-   "town": "Voiron",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/loto-de-noel-du-pvbc/"
-  },
-  {
-   "category": "autre",
-   "title": "Rencontre et visite musicale : Peindre est une musique",
-   "start": "2026-12-11",
-   "time": "18h30",
-   "venue": "Musée Mainssieux",
-   "town": "Voiron",
-   "price": "Gratuit",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/rencontre-et-visite-musicale/"
-  },
-  {
-   "category": "autre",
-   "title": "Village féerique de Noël",
-   "start": "2026-12-11",
-   "time": "17h30",
-   "venue": "Place de l'Assemblée départementale",
-   "town": "Moirans",
-   "price": "Gratuit",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/village-feerique-de-noel/"
-  },
-  {
-   "category": "autre",
-   "title": "Le Syndrome de Cassandre",
-   "start": "2027-01-28",
-   "end": "2027-01-29",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "url": "https://www.mc2grenoble.fr/spectacle/le-syndrome-de-cassandre/2027-01-27/"
-  },
-  {
-   "category": "autre",
-   "title": "Visite 1er dimanche du mois : « De tous bois, ébénistes Hache et création contemporaine »",
-   "start": "2027-02-07",
-   "venue": "Musée dauphinois",
-   "town": "Grenoble",
-   "price": "Gratuit",
-   "url": "https://www.alpes-isere.com/patrimoine-culturel/musee-dauphinois"
-  },
-  {
-   "category": "sport",
-   "title": "Quart de finale des Championnats de France de cross-country",
-   "start": "2027-01-24",
-   "time": "10h",
-   "venue": "Échirolles",
-   "town": "Échirolles",
-   "genre": "Cross-country",
-   "url": "https://trainetic.io/courses/1-4-finale-des-championnats-de-france-de-cross-country"
-  },
-  {
-   "category": "exposition",
-   "title": "Le Cabinet des Merveilles",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "time": "dès 14h",
-   "venue": "Moirans",
-   "town": "Moirans",
-   "price": "Gratuit",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-le-cabinet-des-merveilles/"
-  },
-  {
-   "category": "cinema",
-   "title": "15/18",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Camembert",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "genre": "Comédie",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Camembert",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Comédie",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Ce qui nous mène à toi",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Club Kid",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Comédie dramatique",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Congo Boy",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Coup de coeur surprise 1 AFCAE Décembre 2026",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "genre": "Divers",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Jupiter",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
-  },
-  {
-   "category": "cinema",
-   "title": "La Bola Negra (avant-première)",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
-  },
-  {
-   "category": "cinema",
-   "title": "La Gradiva",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "genre": "Comédie",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Merveilleux hiver de Tom le chat",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Malika",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "genre": "Biopic",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Malika",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Biopic",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Un bon petit soldat",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  }
- ],
- "retires": [
-  {
-   "category": "cinema",
-   "title": "Billie, à la croisée des mondes",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "L'Affaire Marie-Claire",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "genre": "Thriller",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
-  },
-  {
-   "category": "cinema",
-   "title": "La Bola Negra",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Chat chapeauté",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Noël d'Ernest et Célestine",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Sabre des gardiens",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "genre": "Action",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Les Braves (Coward)",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Les Misérables",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Papa où t'es ?",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Documentaire",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Scrooge",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "genre": "Fantastique",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Une femme disparaît",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "genre": "Policier",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-  },
-  {
-   "category": "cinema",
-   "title": "Wild Horse Nine",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "genre": "Thriller",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
-  }
- ],
- "passes": [
-  {
-   "category": "autre",
-   "title": "Festival des solidarités",
-   "start": "2026-11-17",
-   "end": "2026-12-07",
-   "venue": "Voiron",
-   "town": "Voiron",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/festival-des-solidarites/"
-  },
-  {
-   "category": "autre",
-   "title": "Le détox est-il bon pour la santé ? Enquêtons ensemble",
-   "start": "2026-12-07",
-   "time": "19h30",
-   "venue": "La Table Ronde",
-   "town": "Grenoble",
-   "genre": "Conférence",
-   "url": "https://allevents.in/grenoble/le-détox-est-il-bon-pour-la-santé-enquêtons-ensemble/200031137431837"
-  },
-  {
-   "category": "exposition",
-   "title": "Terres de luttes, combat de femmes en Afrique du Sud",
-   "start": "2026-11-23",
-   "end": "2026-12-07",
-   "time": "dès 9h30",
-   "venue": "Voiron",
-   "town": "Voiron",
-   "price": "Gratuit",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-terres-de-luttes-combat-de-femmes-en-afrique-du-sud/"
-  }
- ],
- "fusions": [
-  "2027-01-28 · « L'Amour de Roméo et Juliette » (Le Grand Angle) fusionné avec « L'Amour de Roméo et Juliette » (Théâtre L'Arbre en Scène)",
-  "2027-03-06 · « La Jeanne de Delteil » (Le Grand Angle) fusionné avec « La Jeanne de Delteil » (Salle polyvalente)",
-  "2027-03-26 · « La Jeanne de Delteil » (Le Grand Angle) fusionné avec « La Jeanne de Delteil » (Espace Maurice Berthet)",
-  "2027-05-19 · « Victoria Dauberville : Classique ? » (Le Grand Angle) fusionné avec « Victoria Dauberville : Classique ? » (Le Grand Angle)",
-  "2026-12-19 · « Mecanik Skankers » (Titi Twister) fusionné avec « Mecanik Skankers » (Titi Twister)",
-  "2026-12-12 · « Glissades incontrôlables » (Le Ciel) fusionné avec « Glissades incontrôlables » (Le Ciel)",
-  "2027-01-19 · « Le Telharmonium » (L'Hexagone) fusionné avec « Le Telharmonium » (L'Hexagone)",
-  "2027-02-11 · « Zone critique : Le Vivant » (L'Hexagone) fusionné avec « Zone critique - Le Vivant - Cie Le Gravillon » (Maison de la Musique)",
-  "2027-03-05 · « Faune » (L'Hexagone) fusionné avec « Faune » (Espace Paul Jargot)",
-  "2027-01-30 · « Felhur x Andro » (L'Ilyade) fusionné avec « Felhur x Andro » (L'Ilyade)",
-  "2026-12-10 · « Petit festin musical du Jazz Club de Grenoble » (Jazz Club de Grenoble) fusionné avec « Petit festin musical du Jazz Club de Grenoble » (Salle Stendhal)",
-  "2027-03-18 · « Migrations » (Jazz Rhône-Alpes) fusionné avec « Migrations » (Auditorium du Musée de Grenoble)",
-  "2026-12-19 · « Symphonie africaine » (Jazz Rhône-Alpes) fusionné avec « Symphonie africaine » (MC2)",
-  "2027-04-29 · « Sarah McCoy » (Jazz Rhône-Alpes) fusionné avec « Sarah McCoy » (MC2)",
-  "2026-12-11 · « Openmix 404 » (Shotgun) fusionné avec « Openmix 404 » (Bar 404)",
-  "2026-12-31 · « Les Cons c'est les Autres » (fest.fr) fusionné avec « Les cons, c'est les autres » (Seyssins)",
-  "2027-03-14 · « Sacré Trail des Collines » (Office de tourisme du Pays voironnais) fusionné avec « Sacré Trail des Collines » (Tullins)"
- ],
- "notes": [
-  "Quota de lecture (100 pages/heure) épuisé pendant la première passe : un 2e passage a relu les 46 pages manquées (JDS, Office de tourisme du Pays voironnais, fest.fr Voiron, Fnac classique…). Seule Fnac Voiron reste illisible (robots/erreur serveur).",
-  "Annulés selon le site du Summum (déjà absents de l'appli) : RFM Party 80 (08/01), Putain de Renaud (11/03), Flashdance (15/04) ; Putain de Renaud vu sur fest.fr/Songkick n'a pas été ajouté.",
-  "Audit Summum : Cyrano de Bergerac (13/03), Don Quichotte Pietragalla (25/03), Marine (20/11/2027) et Caruso (11/04/2027) toujours absents du site officiel ; gardés jusqu'au 31/12.",
-  "FC Grenoble rugby : JDS marque « annulé » les matchs contre Oyonnax (24/04) et Angoulême (15/05), the-sports.org les garde à 19h30 : laissés dans l'appli, à surveiller.",
-  "Dates contradictoires non modifiées : Cross des Sources (7 ou 14/03), Trail du Grésivaudan (20 ou 21/02, non ajouté), Trail Hivernal du Vercors à Lans (24/01, non ajouté). Sacré Trail des Collines confirmé au 14/03 par l'office de tourisme.",
-  "GF38 – Montpellier (22/01) : coup d'envoi 20h confirmé par JDS.",
-  "Non ajoutés faute de vérification : Fabrice Éboué « Solitudes » (date 01/04/2027 contradictoire sur la fiche JDS), « Same Same » (MC2, 9-12/12, cirque « dès 6 ans »).",
-  "Sources en échec ou figées : La Vence Scène (erreur), Fnac Voiron (robots), pages fest.fr par commune (copies anciennes), plusieurs pages JDS (copies d'octobre-novembre), AllEvents this-weekend (octobre).",
-  "Cinéma : Le Club et les 2 PASSr'L de Voiron à jour (08/12, horaires) ; Méliès, Pathé Grenoble, Pathé Échirolles (06/12), La Nef (07/12), Espace Aragon (28/11) figés : films gardés sans horaires. Mégarama vide.",
-  "DATAtourisme : 11 fiches, rien de neuf (acroyoga de Bilieu 12/12 annulé, non ajouté)."
- ],
- "doublons_main": [],
- "doublons_possibles": [
-  "2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » (Salle des fêtes) et « Cinéma écran mobile \"le corset\" » (Salle des fêtes)"
- ],
- "synchro": {
-  "debut": "2026-12-08T04:38:05+01:00",
-  "fin": "2026-12-08T04:39:03.174538+00:00",
-  "duree_min": 61,
-  "pages_lues": 195,
-  "refus": 49,
-  "pages_par_type": [
-   {
-    "type": "salles",
-    "pages": 46
-   },
-   {
-    "type": "fest.fr",
-    "pages": 28
-   },
-   {
-    "type": "JDS",
-    "pages": 25
-   },
-   {
-    "type": "activités",
-    "pages": 23
-   },
-   {
-    "type": "sport",
-    "pages": 11
-   },
-   {
-    "type": "agendas concerts",
-    "pages": 8
-   },
-   {
-    "type": "cinéma",
-    "pages": 9
-   },
-   {
-    "type": "Fnac",
-    "pages": 2
-   },
-   {
-    "type": "Voironnais",
-    "pages": 9
-   },
-   {
-    "type": "fiches",
-    "pages": 34
-   }
-  ]
- },
- "cout_api": {
-  "pages_lues": 195,
-  "maj_par_mois": 4.33,
-  "modeles": [
-   {
-    "modele": "Haiku",
-    "note": "conseillé",
-    "par_maj": 0.63,
-    "par_mois": 2.73
-   },
-   {
-    "modele": "Sonnet",
-    "note": "plus fort",
-    "par_maj": 7.79,
-    "par_mois": 33.71
-   },
-   {
-    "modele": "Opus",
-    "note": "le plus fort",
-    "par_maj": 15.57,
-    "par_mois": 67.42
-   }
-  ],
-  "prudence_haiku_mois": 5.46,
-  "kit_tel_quel_haiku_maj": 7.41,
-  "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
- }
+"updated": "2026-12-09T05:11:15Z",
+"jour": "2026-12-09",
+"avant": 937,
+"apres": 944,
+"categories": [
+{
+"cat": "concert",
+"avant": 305,
+"apres": 308,
+"plus": 4,
+"moins": 1
+},
+{
+"cat": "spectacle",
+"avant": 270,
+"apres": 271,
+"plus": 2,
+"moins": 1
+},
+{
+"cat": "autre",
+"avant": 156,
+"apres": 148,
+"plus": 0,
+"moins": 8
+},
+{
+"cat": "sport",
+"avant": 75,
+"apres": 82,
+"plus": 7,
+"moins": 0
+},
+{
+"cat": "exposition",
+"avant": 28,
+"apres": 29,
+"plus": 1,
+"moins": 0
+},
+{
+"cat": "salon",
+"avant": 13,
+"apres": 13,
+"plus": 0,
+"moins": 0
+},
+{
+"cat": "cinema",
+"avant": 90,
+"apres": 93,
+"plus": 12,
+"moins": 9
+}
+],
+"alerte": [],
+"ajouts": [
+{
+"category": "concert",
+"title": "Apéromix : La Draille",
+"start": "2026-12-15",
+"time": "19h30",
+"venue": "La Belle Électrique (La Face B)",
+"town": "Grenoble",
+"genre": "Électro",
+"price": "Gratuit",
+"url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-la-draille"
+},
+{
+"category": "concert",
+"title": "Xtra Vision #2",
+"start": "2027-01-16",
+"time": "minuit",
+"venue": "L'Ampérage",
+"town": "Grenoble",
+"genre": "Électro",
+"price": "10 à 14 €",
+"url": "https://www.amperage.fr/evenements/xtra-vision-2/"
+},
+{
+"category": "concert",
+"title": "On Eddy's Road – hommage à Eddy Mitchell",
+"start": "2027-02-05",
+"time": "20h",
+"venue": "Salle des fêtes",
+"town": "Voiron",
+"genre": "Rock",
+"price": "15 à 25 €",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/sur-la-route-deddy/"
+},
+{
+"category": "concert",
+"title": "Elvett",
+"start": "2027-03-04",
+"time": "20h30",
+"venue": "La Source",
+"town": "Fontaine",
+"genre": "Soul",
+"price": "à partir de 22 €",
+"url": "https://www.jds.fr/grenoble/concerts/reggae/elvett-1884814_A"
+},
+{
+"category": "spectacle",
+"title": "L'hôtel des deux mondes",
+"start": "2026-12-11",
+"time": "20h30",
+"venue": "Rives",
+"town": "Rives",
+"price": "à partir de 10 €",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/theatre-lhotel-des-deux-mondes/"
+},
+{
+"category": "spectacle",
+"title": "Les Originales Rencontres Théâtrales de la Fure",
+"start": "2026-12-11",
+"end": "2026-12-13",
+"time": "20h30",
+"venue": "Rives",
+"town": "Rives",
+"price": "à partir de 10 €",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-originales-rencontres-theatrales-de-la-fure/"
+},
+{
+"category": "sport",
+"title": "Ours de Villard-de-Lans – Valenciennes (hockey D1)",
+"start": "2026-12-22",
+"venue": "Patinoire de Villard-de-Lans",
+"town": "Villard-de-Lans",
+"genre": "Hockey sur glace",
+"url": "https://www.jds.fr/grenoble/sports/matchs/villard-valenciennes-hockey-d1-1884196_A"
+},
+{
+"category": "sport",
+"title": "Ours de Villard-de-Lans – Chambéry (hockey D1)",
+"start": "2027-01-09",
+"venue": "Patinoire de Villard-de-Lans",
+"town": "Villard-de-Lans",
+"genre": "Hockey sur glace",
+"url": "https://www.jds.fr/grenoble/sports/matchs/villard-chambery-hockey-d1-1884199_A"
+},
+{
+"category": "sport",
+"title": "Ours de Villard-de-Lans – Mont-Blanc (hockey D1)",
+"start": "2027-01-16",
+"venue": "Patinoire de Villard-de-Lans",
+"town": "Villard-de-Lans",
+"genre": "Hockey sur glace",
+"url": "https://www.jds.fr/grenoble/sports/matchs/villard-mont-blanc-hockey-d1-1884216_A"
+},
+{
+"category": "sport",
+"title": "Ours de Villard-de-Lans – Épinal (hockey D1)",
+"start": "2027-01-26",
+"venue": "Patinoire de Villard-de-Lans",
+"town": "Villard-de-Lans",
+"genre": "Hockey sur glace",
+"url": "https://www.jds.fr/grenoble/sports/matchs/villard-epinal-hockey-d1-1884232_A"
+},
+{
+"category": "sport",
+"title": "Ours de Villard-de-Lans – Lyon (hockey D1)",
+"start": "2027-02-02",
+"venue": "Patinoire de Villard-de-Lans",
+"town": "Villard-de-Lans",
+"genre": "Hockey sur glace",
+"url": "https://www.jds.fr/grenoble/sports/matchs/villard-lyon-hockey-d1-1884250_A"
+},
+{
+"category": "sport",
+"title": "Ours de Villard-de-Lans – Nantes (hockey D1)",
+"start": "2027-02-13",
+"venue": "Patinoire de Villard-de-Lans",
+"town": "Villard-de-Lans",
+"genre": "Hockey sur glace",
+"url": "https://www.jds.fr/grenoble/sports/matchs/villard-nantes-hockey-d1-1884269_A"
+},
+{
+"category": "sport",
+"title": "Ours de Villard-de-Lans – Valence (hockey D1)",
+"start": "2027-02-16",
+"venue": "Patinoire de Villard-de-Lans",
+"town": "Villard-de-Lans",
+"genre": "Hockey sur glace",
+"url": "https://www.jds.fr/grenoble/sports/matchs/villard-valence-hockey-d1-1884271_A"
+},
+{
+"category": "exposition",
+"title": "Les monts figés – exposition photographique",
+"start": "2026-12-16",
+"end": "2027-11-14",
+"venue": "Musée GALTA",
+"town": "Grenoble",
+"url": "https://www.echosciences-grenoble.fr/evenements/exposition-photographique-les-monts-figes"
+},
+{
+"category": "cinema",
+"title": "Changer l'eau des fleurs",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+},
+{
+"category": "cinema",
+"title": "Changer l'eau des fleurs (avant-première)",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Changer l'eau des fleurs (avant-première)",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "L'Affaire Marie-Claire",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Historique, judiciaire, thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Animation, aventure, comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "Scrooge",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Aventure, drame, fantastique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Spider-Man: \"Brand New\" Brand New Day",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Action, aventure, science-fiction",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Spider-Man: \"Brand New\" Brand New Day",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Action, aventure, science-fiction",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "Tanger blues",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Comédie dramatique, thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+},
+{
+"category": "cinema",
+"title": "Taxi Téhéran",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Comédie, documentaire, drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+},
+{
+"category": "cinema",
+"title": "Wild Horse Nine",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Wildwood la prophétie de la forêt",
+"start": "2026-12-09",
+"end": "2026-12-09",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Animation, aventure, famille",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+}
+],
+"retires": [
+{
+"category": "spectacle",
+"title": "Caruso, une voix pour l'éternité",
+"start": "2027-04-11",
+"time": "17h",
+"venue": "Alpexpo (Auditorium)",
+"town": "Grenoble",
+"price": "à partir de 55 €",
+"url": "https://www.fest.fr/caruso-une-voix-pour-l-eternite-2738673.html"
+}
+],
+"passes": [
+{
+"category": "concert",
+"title": "Apéromix : Les Filles de la Soeur",
+"start": "2026-12-08",
+"time": "19h30",
+"venue": "La Belle Électrique",
+"town": "Grenoble",
+"genre": "Techno / Drum & Bass",
+"url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-les-filles-de-la-soeur"
+},
+{
+"category": "autre",
+"title": "Atelier d'initiation au DJing",
+"start": "2026-12-08",
+"time": "18h30",
+"venue": "L'Aquarium",
+"town": "Saint-Martin-d'Hères",
+"genre": "Atelier adulte",
+"price": "Gratuit",
+"url": "https://www.eventbrite.fr/e/atelier-initiation-djing-tickets-2004574688856"
+},
+{
+"category": "autre",
+"title": "Conférence de clôture Explorations Sobriété Désirable 2050",
+"start": "2026-12-08",
+"venue": "Saint-Martin-d'Hères",
+"town": "Saint-Martin-d'Hères",
+"genre": "Conférence",
+"url": "https://www.echosciences-grenoble.fr/evenements/conference-de-cloture-explorations-sobriete-desirable-2050-comment-ces-demarches-participatives-utilisant-les-recits-enclenchent-elles-de-l-action-publique"
+},
+{
+"category": "autre",
+"title": "Fête des illuminations de Montferrat",
+"start": "2026-12-08",
+"time": "16h30",
+"venue": "Salle des fêtes de Montferrat",
+"town": "Montferrat",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/fete-des-illuminations-de-montferrat/"
+},
+{
+"category": "autre",
+"title": "Fête des illuminations du Pin et bûche géante",
+"start": "2026-12-08",
+"time": "17h30",
+"venue": "Salle du Carré d'Ars",
+"town": "Villages du Lac de Paladru",
+"price": "3 €",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/fete-des-illuminations-du-pin-et-buche-geante/"
+},
+{
+"category": "autre",
+"title": "L'Italie des années 1970 : une démocratie en crise",
+"start": "2026-12-08",
+"venue": "Gières",
+"town": "Gières",
+"genre": "Conférence",
+"url": "https://www.echosciences-grenoble.fr/communautes/humagora/evenements/l-italie-des-annees-1970-une-democratie-en-crise-une-societe-en-mouvement"
+},
+{
+"category": "autre",
+"title": "Moirans s'illumine",
+"start": "2026-12-08",
+"time": "16h30",
+"venue": "Moirans",
+"town": "Moirans",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/moirans-sillumine/"
+},
+{
+"category": "autre",
+"title": "Nucléaire et chaleur : l'exemple du projet CALOGENA",
+"start": "2026-12-08",
+"venue": "Lieu à préciser",
+"town": "Grenoble",
+"genre": "Conférence",
+"url": "https://www.echosciences-grenoble.fr/evenements/nucleaire-et-chaleur-l-exemple-du-projet-calogena"
+},
+{
+"category": "autre",
+"title": "Woman Up Rhône-Alpes : réseau de femmes entrepreneures",
+"start": "2026-12-08",
+"time": "19h",
+"venue": "L'Atelier Mamacramé",
+"town": "Saint-Étienne-de-Saint-Geoirs",
+"url": "https://www.eventbrite.fr/e/billets-woman-up-rhone-alpes-le-retour-reseau-de-femmes-entrepreneures-2005081815686"
+},
+{
+"category": "cinema",
+"title": "Camembert",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Hope",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Action",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Jupiter",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Le Merveilleux hiver de Tom le chat",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Le Merveilleux hiver de Tom le chat",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Pride",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "Rocky",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Spider-Man: Brand New Day",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Action",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "À la poursuite de l'Affreunard",
+"start": "2026-12-08",
+"end": "2026-12-08",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+}
+],
+"fusions": [
+"2027-03-05 · « Faune » (L'Hexagone) fusionné avec « Faune » (Espace Paul Jargot)",
+"2027-11-04 · « Izia » (Songkick) fusionné avec « Izïa » (La Belle Électrique)",
+"2027-02-14 · « Hubert-Félix Thiéfaine » (Fest.fr) fusionné avec « Hubert-Félix Thiéfaine » (Summum)",
+"2027-03-04 · « Elvett » (Fest.fr) fusionné avec « Elvett » (La Source)",
+"2027-04-16 · « Sergio Cortés - hommage à Michael Jackson » (Fest.fr) fusionné avec « Sergio Cortés – Michael Celebration » (Alpexpo (Auditorium))"
+],
+"notes": [
+"Session redémarrée vers 5h20 : les lectures en cours (grandes salles, petites salles, fest.fr) ont été relancées et refaites en entier ; publication retardée. Les comptes de pages de la 1re passe (agendas concerts, JDS, activités, sport, Voironnais, cinéma) ont été perdus : le nombre de pages et le coût affichés ne comptent que la 2e passe et sont donc SOUS-ESTIMÉS.",
+"Annulés selon le site du Summum (non ajoutés) : RFM Party 80 (08/01), Putain de Renaud (11/03, aussi vu sur Songkick et fest.fr), Flashdance (15/04, vu sur fest.fr).",
+"Audit Summum : Cyrano de Bergerac (13/03), Don Quichotte Pietragalla (25/03) et Marine (20/11/2027) toujours absents du site officiel, gardés jusqu'au 31/12. Le 14/04, « Le Lac des Cygnes » s'appelle « International Festival Ballet » sur le site ; le 26/02/2028, le site annonce « Piaf ! Le Spectacle » au lieu de Nathalie Lermitte.",
+"L'Ampérage : Gueule Ta Rage #1 (23/01), La Nuit du Metal (28/01) et Les Mécanos (08/04) ne sont plus sur la programmation de la salle : gardés, annulation possible à vérifier. Horaires Performa corrigés (05/03 19h30, 07/03 12h30).",
+"Non ajoutés : Angélique Kidjo à la MC2 le 19/12 (Songkick seul, absent du site de la MC2) ; Divines Cousines à L'Amphithéâtre (date absente de la plaquette) ; chœurs 500 Voix pour Johnny et Goldman 200 Voix ; marchés de Noël et patinage à plus de 40 km (Deux Alpes, Saint-Marcellin, Vaujany…).",
+"Jazz Club, dimanche 13/12 : le site du club annonce Velvet Vibes (gardé), la brochure et Jazz Rhône-Alpes Alfio Origlio solo.",
+"Sources en échec : La Vence Scène (erreur du site). Fnac Grenoble lue mais sans dates.",
+"Cinéma : aucune page AlloCiné à jour ce matin (Le Club, La Nef, Pathé Grenoble et Échirolles au 08/12, Méliès au 06/12, PASSr'L Le Mail au 04/12, Les Écrans au 25/11, Espace Aragon au 28/11) : films gardés sans horaires. Mégarama vide.",
+"DATAtourisme : 11 fiches, rien de neuf (soirée acroyoga de Bilieu annulée)."
+],
+"doublons_main": [
+"2027-04-11 · « Caruso, une voix pour l'éternité » (Alpexpo (Auditorium)) retiré : même événement que « Roberto Alagna » (site du Summum, même jour, 17h)"
+],
+"doublons_possibles": [
+"2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » (Salle des fêtes) et « Cinéma écran mobile \"le corset\" » (Salle des fêtes)"
+],
+"synchro": {
+"debut": "2026-12-09T04:37:54+01:00",
+"fin": "2026-12-09T05:11:45.768829+00:00",
+"duree_min": 94,
+"pages_lues": 73,
+"refus": 28,
+"pages_par_type": [
+{
+"type": "salles",
+"pages": 33
+},
+{
+"type": "fest.fr",
+"pages": 25
+},
+{
+"type": "JDS",
+"pages": 0
+},
+{
+"type": "activités",
+"pages": 0
+},
+{
+"type": "sport",
+"pages": 0
+},
+{
+"type": "agendas concerts",
+"pages": 9
+},
+{
+"type": "cinéma",
+"pages": 0
+},
+{
+"type": "Fnac",
+"pages": 2
+},
+{
+"type": "Voironnais",
+"pages": 0
+},
+{
+"type": "fiches",
+"pages": 4
+}
+]
+},
+"cout_api": {
+"pages_lues": 73,
+"maj_par_mois": 4.33,
+"modeles": [
+{
+"modele": "Haiku",
+"note": "conseillé",
+"par_maj": 0.24,
+"par_mois": 1.02
+},
+{
+"modele": "Sonnet",
+"note": "plus fort",
+"par_maj": 2.91,
+"par_mois": 12.62
+},
+{
+"modele": "Opus",
+"note": "le plus fort",
+"par_maj": 5.83,
+"par_mois": 25.24
+}
+],
+"prudence_haiku_mois": 2.04,
+"kit_tel_quel_haiku_maj": 2.78,
+"base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
+}
 }
