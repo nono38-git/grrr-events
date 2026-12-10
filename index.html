@@ -517,7 +517,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
       <section class="fam">
         <h3 class="fam-t">🔄 Mise à jour et horizon</h3>
         <ul>
-          <li><b>Chaque matin</b> : mise à jour complète, événements passés retirés, nouveaux ajoutés, horaires de cinéma du jour. Si la limite de lecture (100 pages par heure) est atteinte, une première version est publiée, puis l'appli est complétée après l'attente avec toutes les sources restantes (détail dans le bilan « MAJ … »).</li>
+          <li><b>Un jour sur deux</b> (depuis le samedi 12/12/2026 : samedi, lundi, mercredi…, vers 5h du matin) : mise à jour complète, événements passés retirés, nouveaux ajoutés, horaires de cinéma du jour. Si la limite de lecture (100 pages par heure) est atteinte, une première version est publiée, puis l'appli est complétée après l'attente avec toutes les sources restantes (détail dans le bilan « MAJ … »).</li>
           <li><b>Bilan</b> : touchez « MAJ … » en haut à gauche (annulations des 7 prochains jours en tête, puis <b>temps de synchro</b> : début, fin, durée et pages lues, et <b>quota de lecture</b> (si la limite de 100 pages par heure est atteinte : heure, 1re publication, temps d'attente, reprise, sources lues après la reprise, et confirmation que tout a été lu), chiffres, coût estimé en euros d'une clé API Claude pour 1 synchronisation par semaine, le vendredi à 5h, <b>détail des ajouts et des suppressions</b>, et <b>doublons</b> fusionnés, retirés ou à vérifier).</li>
           <li><b>Clé API Claude (option)</b> : coût estimé pour <b>1 synchronisation complète par semaine, le vendredi à 5h</b>. Repère pour une synchro complète (≈ 263 pages) : Haiku ≈ 0,85 € par semaine, soit ≈ 3,70 € par mois (conseillé) ; Sonnet ≈ 46 € par mois ; Opus ≈ 91 € par mois. Le bilan recalcule ce coût à chaque mise à jour selon les pages réellement lues.</li>
           <li><b>Horizon</b> : 3 mois pour toutes les activités, 1 an pour les concerts.</li>
@@ -525,7 +525,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
         </ul>
       </section>
       <section class="fam">
-        <h3 class="fam-t">📚 Sources lues chaque matin</h3>
+        <h3 class="fam-t">📚 Sources lues à chaque mise à jour</h3>
         <ul>
           <li><b>Salles</b> : La Belle Électrique, L'Ampérage, Summum (site officiel), MC2, Le Ciel, Titi Twister, Le Prunier Sauvage, L'Ilyade, Hexagone, L'Heure Bleue, Café des Arts, Austra Rocks, La Source, Le Prisme, Le Grand Angle, Comédie de Grenoble, <b>Jazz Club de Grenoble</b> (salle Stendhal, toute la saison, ajouté le 6 déc.)…</li>
           <li><b>Cinéma</b> : AlloCiné (Méliès, Le Club, La Nef, Pathé Grenoble et Échirolles, Espace Aragon, les 2 cinémas de Voiron <b>PASSr'L Les Écrans</b> et <b>PASSr'L Le Mail</b> (ajoutés le 5 déc.), et le <b>Mégarama Neyrpic</b> à Saint-Martin-d'Hères, ajouté le 5 déc. : ouverture annoncée en février 2027, ses films apparaîtront dès les premières séances).</li>
@@ -831,7 +831,7 @@ async function load() {
   const u = data.updated ? new Date(data.updated) : null;
   majDay = data.updated ? parisDay(data.updated) : "";
   $("updated").innerHTML = u ? `<span class="lien">MAJ ${esc(fmtMaj(u))}</span>\n${data.events.length} événements · bilan ▸` : "";
-  $("foot").textContent = "Mise à jour automatique chaque matin à 5h. Vérifiez horaires et billetterie sur le site de chaque lieu avant de vous déplacer.";
+  $("foot").textContent = "Mise à jour automatique un jour sur deux, vers 5h du matin. Vérifiez horaires et billetterie sur le site de chaque lieu avant de vous déplacer.";
   renderChips(); render();
 }
 function renderLieux() {
@@ -919,7 +919,7 @@ function bilanListe(l) {
 }
 function renderBilan() {
   const b = bilanData, el = $("bilan-corps");
-  if (!b) { el.innerHTML = `<div class="case"><p class="ok">Le bilan sera disponible après la prochaine mise à jour automatique (chaque matin à 5h).</p></div>`; return; }
+  if (!b) { el.innerHTML = `<div class="case"><p class="ok">Le bilan sera disponible après la prochaine mise à jour automatique (un jour sur deux, vers 5h du matin).</p></div>`; return; }
   const u = b.updated ? new Date(b.updated) : null;
   $("bilan-titre").textContent = u ? `Bilan de la MAJ du ${fmtMaj(u)}` : "Bilan de la mise à jour";
   const al = b.alerte || [];
