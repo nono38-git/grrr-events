@@ -517,8 +517,8 @@ input,select,textarea,button,details,dialog{color-scheme:light}
       <section class="fam">
         <h3 class="fam-t">🔄 Mise à jour et horizon</h3>
         <ul>
-          <li><b>Chaque matin à 5h</b> : événements passés retirés, nouveaux ajoutés, horaires de cinéma du jour.</li>
-          <li><b>Bilan</b> : touchez « MAJ … » en haut à gauche (annulations des 7 prochains jours en tête, puis <b>temps de synchro</b> : début, fin, durée et pages lues, chiffres, coût estimé en euros d'une clé API Claude pour 1 synchronisation par semaine, le vendredi à 5h, <b>détail des ajouts et des suppressions</b>, et <b>doublons</b> fusionnés, retirés ou à vérifier).</li>
+          <li><b>Chaque matin</b> : mise à jour complète, événements passés retirés, nouveaux ajoutés, horaires de cinéma du jour. Si la limite de lecture (100 pages par heure) est atteinte, une première version est publiée, puis l'appli est complétée après l'attente avec toutes les sources restantes (détail dans le bilan « MAJ … »).</li>
+          <li><b>Bilan</b> : touchez « MAJ … » en haut à gauche (annulations des 7 prochains jours en tête, puis <b>temps de synchro</b> : début, fin, durée et pages lues, et <b>quota de lecture</b> (si la limite de 100 pages par heure est atteinte : heure, 1re publication, temps d'attente, reprise, sources lues après la reprise, et confirmation que tout a été lu), chiffres, coût estimé en euros d'une clé API Claude pour 1 synchronisation par semaine, le vendredi à 5h, <b>détail des ajouts et des suppressions</b>, et <b>doublons</b> fusionnés, retirés ou à vérifier).</li>
           <li><b>Clé API Claude (option)</b> : coût estimé pour <b>1 synchronisation complète par semaine, le vendredi à 5h</b>. Repère pour une synchro complète (≈ 263 pages) : Haiku ≈ 0,85 € par semaine, soit ≈ 3,70 € par mois (conseillé) ; Sonnet ≈ 46 € par mois ; Opus ≈ 91 € par mois. Le bilan recalcule ce coût à chaque mise à jour selon les pages réellement lues.</li>
           <li><b>Horizon</b> : 3 mois pour toutes les activités, 1 an pour les concerts.</li>
           <li><b>Exceptions</b> : le <b>Summum</b> et son Auditorium en entier (toutes les dates annoncées) ; <b>La Belle Électrique</b>, <b>Alpexpo</b>, le <b>Palais des Sports</b> et <b>Le Grand Angle</b> (Voiron) sur 1 an pour toutes les activités.</li>
@@ -931,6 +931,16 @@ function renderBilan() {
     hs += `<div class="chiffres"><div><b>${hm(sy.debut)}</b>début</div><div><b>${hm(sy.fin)}</b>fin</div><div><b>${duree(sy.duree_min)}</b>durée</div></div>` +
       (sy.pages_lues ? `<p class="vide"><b>${sy.pages_lues} pages lues</b>${sy.refus ? ` · ${sy.refus} lectures refusées` : ""}</p>` : "") +
       (sy.pages_par_type && sy.pages_par_type.length ? `<table style="margin-top:6px"><thead><tr><th>Pages lues par type</th><th>Pages</th></tr></thead><tbody>${sy.pages_par_type.map(t => `<tr><td>${esc(t.type)}</td><td>${t.pages}</td></tr>`).join("")}</tbody></table>` : "");
+    // Quota de lecture web (100 pages/heure) : heure atteinte, attente, sources relues après la reprise (demande d'Ad, 10/12/2026)
+    const q = sy.quota;
+    if (q) {
+      if (!q.atteint) hs += `<p class="vide" style="margin-top:6px">🚦 <b>Quota de lecture</b> (100 pages/heure) jamais atteint : tout a été lu d'une traite.</p>`;
+      else hs += `<div style="margin-top:8px"><b>🚦 Quota de lecture atteint</b> (100 pages/heure)</div><div class="chiffres"><div><b>${hm(q.heure)}</b>quota atteint</div>` +
+        (q.publication_partielle ? `<div><b>${hm(q.publication_partielle)}</b>1re publication</div>` : "") +
+        (q.reprise ? `<div><b>${duree(q.attente_min || 0)}</b>attente</div><div><b>${hm(q.reprise)}</b>reprise</div>` : "") + `</div>` +
+        (q.relues && q.relues.length ? `<p class="vide">Lu après la reprise (${q.relues.length}) : ${q.relues.map(esc).join(" · ")}</p>` : "");
+      hs += q.complete ? `<p class="ok">✅ Mise à jour complète : toutes les sources ont été lues.</p>` : `<p class="vide" style="color:#c00"><b>⚠️ Incomplète</b>, non lu : ${(q.non_lues || []).map(esc).join(" · ")}</p>`;
+    }
   } else hs += `<p class="vide">Temps de synchro non noté pour cette mise à jour (noté à chaque mise à jour du matin à partir du 7 décembre).</p>`;
   hs += `</div>`;
   let h = `<div class="case alerte"><h3>⚠️ Annulés ou retirés dans les 7 prochains jours (${al.length})</h3>` +

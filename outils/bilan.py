@@ -10,6 +10,10 @@ TEMPS DE SYNCHRO, DÉTAIL DES PAGES, DOUBLONS (demande d'Ad du 06/12/2026, à ch
 --debut "AAAA-MM-JJTHH:MM:SS+01:00" (heure notée au tout début de la mise à jour, `date -Iseconds` en TZ Europe/Paris),
 --fin (facultatif, par défaut maintenant), --pages-detail "salles=49;fest.fr=59;..." (pages lues par type),
 --refus N (lectures refusées), --doublon "texte" (doublon retiré à la main, répétable).
+QUOTA DE LECTURE (demande d'Ad du 10/12/2026 : « il faudra bien que tu me donnes le détail dans la mise à jour ») :
+--quota non  (limite de 100 lectures/heure jamais atteinte)  ou  --quota "AAAA-MM-JJTHH:MM:SS+01:00" (heure où elle a été atteinte),
+puis --publication-partielle "<heure>" (1re publication avec ce qui était lu), --reprise "<heure>" (reprise des lectures après attente),
+--relues "source A;source B" (sources lues après la reprise), --non-lues "source X;..." (sources jamais lues : vide = mise à jour complète).
 Les doublons POSSIBLES restant dans le fichier publié (même date, même commune, titre proche) sont détectés et listés.
 Le journal des fusions est écrit par merge.py quand la variable MERGE_JOURNAL donne son chemin.
 Une copie est gardée dans agenda-grenoble/bilans/bilan-AAAA-MM-JJ.json (historique)."""
@@ -98,6 +102,7 @@ def main():
     while "--doublon" in a:
         i = a.index("--doublon"); doublons_main.append(a[i + 1]); del a[i:i + 2]
     debut, fin, detail, refus = opt("--debut"), opt("--fin"), opt("--pages-detail"), opt("--refus")
+    quota, pub1, reprise, relues, non_lues = opt("--quota"), opt("--publication-partielle"), opt("--reprise"), opt("--relues"), opt("--non-lues")
     pages_lues = None
     if "--pages-lues" in a:
         i = a.index("--pages-lues"); pages_lues = int(a[i + 1]); del a[i:i + 2]
@@ -141,6 +146,19 @@ def main():
             synchro["pages_par_type"] = [{"type": k.strip(), "pages": int(v)} for k, v in
                                          (x.split("=") for x in detail.split(";") if "=" in x)]
         bilan["synchro"] = synchro
+    if quota:
+        liste = lambda v: [x.strip() for x in (v or "").split(";") if x.strip()]
+        q = {"atteint": quota.strip().lower() not in ("non", "no", "0")}
+        if q["atteint"]:
+            q["heure"] = heure(quota).isoformat()
+            if pub1: q["publication_partielle"] = heure(pub1).isoformat()
+            if reprise:
+                q["reprise"] = heure(reprise).isoformat()
+                q["attente_min"] = max(0, round((heure(reprise) - heure(quota)).total_seconds() / 60))
+            q["relues"] = liste(relues)
+        q["non_lues"] = liste(non_lues)
+        q["complete"] = not q["non_lues"]
+        bilan.setdefault("synchro", {})["quota"] = q
     if pages_lues:
         bilan["cout_api"] = cout_api(pages_lues)
     json.dump(bilan, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
@@ -160,6 +178,13 @@ def main():
         print(f"Synchro : {heure(sy['debut']).strftime('%Hh%M')} -> {heure(sy['fin']).astimezone(heure(sy['debut']).tzinfo).strftime('%Hh%M')}, durée {sy['duree_min']} min")
     else:
         print("ATTENTION : pas de --debut, le temps de synchro n'est pas dans le bilan (règle BILAN COMPLET dans MISE-A-JOUR.md)")
+    q = bilan.get("synchro", {}).get("quota")
+    if not q:
+        print("ATTENTION : pas de --quota (non, ou heure où la limite a été atteinte) : règle QUOTA ATTEINT dans MISE-A-JOUR.md")
+    elif q["atteint"]:
+        print(f"Quota atteint à {heure(q['heure']).strftime('%Hh%M')}, attente {q.get('attente_min', '?')} min, {len(q['relues'])} source(s) relue(s) après la reprise" + ("" if q.get("reprise") else " ; ATTENTION : pas de --reprise"))
+    if q and not q["complete"]:
+        print("ATTENTION : mise à jour INCOMPLÈTE, sources non lues : " + " ; ".join(q["non_lues"]))
     if bilan["doublons_possibles"]:
         print(f"ATTENTION : {len(bilan['doublons_possibles'])} doublon(s) possible(s) dans le fichier publié, à vérifier :")
         for x in bilan["doublons_possibles"]: print("  - " + x)
