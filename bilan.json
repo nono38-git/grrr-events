@@ -2,7 +2,7 @@
  "updated": "2026-12-10T04:20:41Z",
  "jour": "2026-12-10",
  "avant": 944,
- "apres": 942,
+ "apres": 941,
  "categories": [
   {
    "cat": "concert",
@@ -14,7 +14,7 @@
   {
    "cat": "spectacle",
    "avant": 271,
-   "apres": 270,
+   "apres": 269,
    "plus": 2,
    "moins": 3
   },
@@ -822,7 +822,7 @@
  "notes": [
   "Pas d'annulation dans les 7 jours : « FFF » (16/12) est seulement renommé « FFF + Bleu Satellite » et « Openmix 404 » était un doublon. Trail Hivernal du Vercors déplacé au 24/01/2027 à Lans-en-Vercors (Runrun, Trainetic).",
   "Quota de lecture web (100/heure) atteint vers 5h : Alpexpo, Palais des Sports et Le Grand Angle relus en rattrapage ; fest.fr Seyssins et La Tronche non lus (même liste que l'agglomération) ; milesrepublic, JDS course à pied, galas de boxe et AllEvents sport non lus.",
-  "Fnac Spectacles (Grenoble et Voiron) illisible ce matin (robots.txt sans réponse).",
+  "Fnac Spectacles (Grenoble et Voiron) illisible ce matin (robots.txt sans réponse). Nouvel essai à 6h45 : site toujours fermé aux lectures automatiques (toutes les pages, y compris Voiron). Autre voie : une quarantaine de fiches Fnac retrouvées par recherche web (Summum, Auditorium Alpexpo, Belle Électrique, Comédie de Grenoble, Auditorium du Musée, Le Grand Angle) comparées une à une : toutes celles à venir sont déjà dans l'appli. Seule « Estelle Perrault – Promises » (Auditorium du Musée) manque : date introuvable ailleurs, non ajoutée. Doublon « La Thérapie de la Connerie » du 22/12 retiré.",
   "FC Grenoble Rugby : JDS marque « annulé » les matchs contre Oyonnax (24/04) et Soyaux Angoulême (15/05), mais the-sports.org les affiche toujours : gardés, sans doute un changement de date à vérifier.",
   "Audit Summum : Cyrano de Bergerac (13/03), Don Quichotte Pietragalla (25/03) et Marine (20/11/2027) toujours absents du site officiel, gardés jusqu'au 31/12. Annulés sur le site (non présents) : RFM Party 80, Putain de Renaud, Flashdance.",
   "L'Ampérage : Gueule Ta Rage #1 (23/01), La Nuit du Metal (28/01) et Les Mécanos (08/04) toujours absents de la programmation de la salle (gardés, venant de Shotgun).",
@@ -835,7 +835,8 @@
   "2027-01-21 · « Vanessa Wagner » (MC2) retiré : même soirée que « Tribute to Philip Glass »",
   "2027-03-17 · « Gren Seme et Maya Kamaty » (L'Heure Bleue) retiré : même événement que « Détours de Babel : Grèn Sémé + Maya Kamaty »",
   "2027-02-06 · « Formation : mise en place d'un projet artistique » (La Face B) retiré : même formation que « Cuvée grenobloise »",
-  "2027-04-09 et 10 · « Aymeric Lompret & Pierre-Emmanuel Barré : Une heure trente » retirés : déjà couverts par la période du 08 au 10/04"
+  "2027-04-09 et 10 · « Aymeric Lompret & Pierre-Emmanuel Barré : Une heure trente » retirés : déjà couverts par la période du 08 au 10/04",
+  "2026-12-22 · « La Thérapie de la Connerie » (Comédie de Grenoble) retiré : déjà couvert par « La Thérapie de la connerie » du 21 au 22/12 (relecture Fnac de 6h45)"
  ],
  "doublons_possibles": [
   "2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » (Salle des fêtes) et « Cinéma écran mobile \"le corset\" » (Salle des fêtes)"
