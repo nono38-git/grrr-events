@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:14:02Z",
+ "updated": "2026-12-10T12:54:40Z",
  "events": [
   {
    "category": "exposition",
@@ -2381,7 +2381,7 @@
    "category": "spectacle",
    "start": "2026-12-31",
    "title": "Les cons, c'est les autres",
-   "venue": "Seyssins",
+   "venue": "Le Prisme",
    "town": "Seyssins",
    "description": "Comédie pour le réveillon.",
    "url": "https://www.fest.fr/les-cons-c-est-les-autres-2465957.html",
@@ -3379,13 +3379,13 @@
    "category": "spectacle",
    "start": "2027-01-23",
    "title": "Michaël Hirsch - Y'a de la joie ! (tournée)",
-   "venue": "Sassenage",
+   "venue": "Théâtre en Rond",
    "town": "Sassenage",
    "distance_km": 10,
    "time": "20h30",
    "genre": "Humour",
    "description": "Spectacle d'humour de Michaël Hirsch sur le défi de la joie de vivre.",
-   "price": "inconnu",
+   "price": "28,20 €",
    "url": "https://www.fest.fr/michael-hirsch---y-a-de-la-joie---tournee-2707274.html",
    "source": "Fest.fr",
    "added": "2026-11-28"
@@ -3674,13 +3674,13 @@
    "category": "spectacle",
    "start": "2027-01-29",
    "title": "Alex Di Mambro",
-   "venue": "Seyssinet-Pariset",
+   "venue": "L'Ilyade",
    "town": "Seyssinet-Pariset",
    "distance_km": 5,
    "time": "20h",
    "genre": "Humour",
    "description": "Routine d'humour absurde d'Alex Di Mambro.",
-   "price": "inconnu",
+   "price": "29 €",
    "url": "https://www.fest.fr/alex-di-mambro-2644907.html",
    "source": "Fest.fr",
    "added": "2026-11-28"
@@ -4027,13 +4027,13 @@
    "category": "spectacle",
    "start": "2027-02-04",
    "title": "Julien Santini - Tournée",
-   "venue": "Seyssins",
+   "venue": "Le Prisme",
    "town": "Seyssins",
    "distance_km": 6,
    "time": "20h",
    "genre": "Humour",
    "description": "Stand-up et humour décalé de Julien Santini.",
-   "price": "inconnu",
+   "price": "35 €",
    "url": "https://www.fest.fr/julien-santini---tournee-2137979.html",
    "source": "Fest.fr",
    "added": "2026-11-28"
@@ -4172,13 +4172,13 @@
    "category": "spectacle",
    "start": "2027-02-05",
    "title": "Kostia - Entre Deux",
-   "venue": "Sassenage",
+   "venue": "Théâtre en Rond",
    "town": "Sassenage",
    "distance_km": 10,
    "time": "20h30",
    "genre": "Humour",
    "description": "Spectacle d'humour de Kostia.",
-   "price": "inconnu",
+   "price": "24,20 €",
    "url": "https://www.fest.fr/kostia---entre-deux-2659776.html",
    "source": "Fest.fr",
    "added": "2026-11-28"
@@ -6399,13 +6399,13 @@
    "category": "spectacle",
    "start": "2027-03-25",
    "title": "Mahé s'installe (tournée)",
-   "venue": "Gières",
+   "venue": "Salle du Laussy",
    "town": "Gières",
    "distance_km": 6,
    "time": "20h",
    "genre": "Humour",
    "description": "Spectacle d'humour de Mahé.",
-   "price": "inconnu",
+   "price": "29 €",
    "url": "https://www.fest.fr/mahe-s-installe-tournee-2625847.html",
    "source": "Fest.fr",
    "added": "2026-11-28"
@@ -7527,7 +7527,7 @@
    "time": "20h",
    "genre": "Humour",
    "description": "Spectacle d'Elies Zoghlami. Doublon (2573592).",
-   "price": "inconnu",
+   "price": "29 €",
    "url": "https://www.fest.fr/elies-zoghlami-2568389.html",
    "source": "Fest.fr",
    "added": "2026-11-28"
@@ -9117,20 +9117,6 @@
   },
   {
    "category": "exposition",
-   "start": "2026-11-26",
-   "end": "2027-01-10",
-   "title": "Anne Truitt au musée de Grenoble : exposition de sculptures et peintures",
-   "venue": "Musée de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Rétrospective inédite en Europe d'Anne Truitt, figure majeure de l'art minimal américain.",
-   "price": "inconnu",
-   "url": "https://www.jds.fr/grenoble/expos/anne-truitt-au-musee-de-grenoble-exposition-de-sculptures-et-peintures-1833350_A",
-   "source": "JDS",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "exposition",
    "start": "2026-11-25",
    "end": "2027-01-17",
    "title": "Expositions au Musée de Grenoble : art minimaliste, couleur et géométrie",
@@ -10034,19 +10020,6 @@
    "added": "2026-12-05"
   },
   {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de l'APEL de l'école Saint-Pierre",
-   "venue": "Espace Paul Croce",
-   "town": "Apprieu",
-   "distance_km": 32,
-   "description": "Marché de Noël organisé par l'APEL de l'école Saint-Pierre.",
-   "url": "https://brocabrac.fr/38/apprieu/1421419-marche-de-noel-apel-de-l-ecole-st-pierre-d-apprieu",
-   "price": "inconnu",
-   "source": "Brocabrac",
-   "added": "2026-12-05"
-  },
-  {
    "category": "salon",
    "start": "2027-02-21",
    "title": "Salon de la carte postale et du vieux papier",
@@ -10085,20 +10058,6 @@
    "time": "8h-21h",
    "price": "inconnu",
    "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "exposition",
-   "start": "2023-10-11",
-   "end": "2028-01-01",
-   "title": "Alpins. 7000 ans d'histoires",
-   "venue": "Musée dauphinois",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Exposition sur 7000 ans d'histoire des peuples alpins.",
-   "url": "https://www.echosciences-grenoble.fr/evenements/alpins-7000-ans-d-histoires",
-   "price": "inconnu",
-   "source": "Echosciences Grenoble",
    "added": "2026-12-05"
   },
   {
@@ -13999,6 +13958,35 @@
    "end": "2026-12-15",
    "genre": "Épouvante-horreur",
    "added": "2026-11-28"
+  },
+  {
+   "category": "concert",
+   "start": "2026-12-12",
+   "title": "Abracadabra",
+   "venue": "Salle des fêtes",
+   "town": "Voiron",
+   "description": "Spectacle musical interactif de l'Union musicale de Voiron avec le magicien David Marks, deux séances.",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-abracadabra/",
+   "time": "17h et 20h",
+   "distance_km": 22,
+   "price": "Participation libre",
+   "source": "Office de tourisme du Pays voironnais",
+   "genre": "Harmonie",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "autre",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "title": "Vide-maison à Longechenal",
+   "venue": "48 rue de la Soierie",
+   "town": "Longechenal",
+   "description": "Vide-maison chez un particulier, deux jours.",
+   "url": "https://brocabrac.fr/38/longechenal/1420938-vide-maison",
+   "distance_km": 38,
+   "price": "inconnu",
+   "source": "Brocabrac",
+   "added": "2026-12-10"
   }
  ]
 }
