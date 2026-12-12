@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-12T02:46:24Z",
+ "updated": "2026-12-12T04:12:23Z",
  "jour": "2026-12-12",
  "avant": 945,
- "apres": 894,
+ "apres": 913,
  "categories": [
   {
    "cat": "concert",
    "avant": 316,
-   "apres": 301,
-   "plus": 11,
-   "moins": 26
+   "apres": 307,
+   "plus": 19,
+   "moins": 28
   },
   {
    "cat": "spectacle",
    "avant": 269,
-   "apres": 261,
-   "plus": 0,
-   "moins": 8
+   "apres": 264,
+   "plus": 5,
+   "moins": 10
   },
   {
    "cat": "autre",
    "avant": 146,
-   "apres": 128,
-   "plus": 0,
+   "apres": 136,
+   "plus": 8,
    "moins": 18
   },
   {
    "cat": "sport",
    "avant": 81,
-   "apres": 80,
-   "plus": 0,
+   "apres": 82,
+   "plus": 2,
    "moins": 1
   },
   {
@@ -56,6 +56,46 @@
  ],
  "alerte": [],
  "ajouts": [
+  {
+   "category": "concert",
+   "title": "Concert de compositions originales",
+   "start": "2026-12-12",
+   "time": "20h30",
+   "venue": "Saint-Cassien",
+   "town": "Saint-Cassien",
+   "price": "10 €",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-de-compositions-originales/"
+  },
+  {
+   "category": "concert",
+   "title": "Frédéric Fromet avec 1ère partie",
+   "start": "2026-12-12",
+   "time": "20h",
+   "venue": "Voreppe",
+   "town": "Voreppe",
+   "genre": "Chanson humoristique",
+   "price": "à partir de 14 €",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-frederic-fromet-avec-1ere-partie/"
+  },
+  {
+   "category": "concert",
+   "title": "L'Odyssée, chapitre II : Le monde souterrain – Le Drak-Art invite Insomnium",
+   "start": "2026-12-12",
+   "time": "23h59",
+   "venue": "Le Drak-Art",
+   "town": "Grenoble",
+   "genre": "Électro",
+   "url": "https://allevents.in/grenoble/lodyssÉe-chapitre-ii-le-monde-souterrain-le-drak-art-invite-insomnium/200031148084330"
+  },
+  {
+   "category": "concert",
+   "title": "Zantal",
+   "start": "2026-12-12",
+   "time": "20h30",
+   "venue": "Le Chalet",
+   "town": "Villard-de-Lans",
+   "url": "https://allevents.in/grenoble/musique-live-avec-zantal/200031264507514"
+  },
   {
    "category": "concert",
    "title": "Alfio Origlio solo",
@@ -102,6 +142,17 @@
   },
   {
    "category": "concert",
+   "title": "La Nuit du Metal : Wake The Dead + Kamizol-K + IANWILL + Bind Torture Kill",
+   "start": "2027-01-28",
+   "time": "19h30",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "genre": "Metal",
+   "price": "17 € (prévente) / 20 € (sur place)",
+   "url": "https://www.amperage.fr/evenements/wake-the-dead-kamizol-k-ianwill-bind-torture-kill/"
+  },
+  {
+   "category": "concert",
    "title": "Marthe x Pilani Bubu",
    "start": "2027-01-29",
    "time": "20h30",
@@ -140,7 +191,29 @@
    "venue": "L'Ampérage",
    "town": "Grenoble",
    "genre": "Punk",
+   "price": "9 à 16 € (13 € tarif normal)",
    "url": "https://www.amperage.fr/evenements/more-women-on-tour-acid-gras-monika-merces/"
+  },
+  {
+   "category": "concert",
+   "title": "Inferno - La Dernière Nuit du Disco - Le Musical",
+   "start": "2027-04-03",
+   "time": "20h",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "price": "54 à 78 €",
+   "url": "https://www.summum-grenoble.com/evenements/disco-inferno/"
+  },
+  {
+   "category": "concert",
+   "title": "Doppler",
+   "start": "2027-04-09",
+   "time": "20h30",
+   "venue": "La Source",
+   "town": "Fontaine",
+   "genre": "Noise rock",
+   "price": "14 €",
+   "url": "https://www.fest.fr/doppler-2768394.html"
   },
   {
    "category": "concert",
@@ -149,6 +222,17 @@
    "venue": "Le Prunier Sauvage",
    "town": "Grenoble",
    "url": "https://www.lepruniersauvage.com/agenda/orchestre-les-forces-majeures/"
+  },
+  {
+   "category": "concert",
+   "title": "Stracho Temelkovski",
+   "start": "2027-05-04",
+   "time": "20h30",
+   "venue": "La Source",
+   "town": "Fontaine",
+   "genre": "Jazz",
+   "price": "18 €",
+   "url": "https://www.fest.fr/stracho-temelkovski-2768410.html"
   },
   {
    "category": "concert",
@@ -171,6 +255,153 @@
    "genre": "Hommage",
    "price": "52,5 à 67,5 €",
    "url": "https://www.summum-grenoble.com/evenements/piaf-le-spectacle/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Bienvenue au bel automne",
+   "start": "2026-12-12",
+   "time": "20h30",
+   "venue": "Rives",
+   "town": "Rives",
+   "price": "à partir de 10 €",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/theatre-bienvenue-au-bel-automne/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Feydeau chambre 21",
+   "start": "2026-12-13",
+   "time": "15h",
+   "venue": "Rives",
+   "town": "Rives",
+   "price": "à partir de 10 €",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/theatre-feydeau-chambre-21/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Stand-Up Alpes Compet's – tremplin d'humour",
+   "start": "2027-01-08",
+   "time": "20h",
+   "venue": "OKKO Hotels Grenoble Centre",
+   "town": "Grenoble",
+   "url": "https://www.eventbrite.com/e/stand-up-alpes-compets-le-tremplin-dhumour-du-stand-up-alpes-festival-tickets-2006112414234"
+  },
+  {
+   "category": "spectacle",
+   "title": "Les Langages de l'amour",
+   "start": "2027-02-18",
+   "end": "2027-02-21",
+   "time": "jeu.-ven. 21h, sam. 19h et 21h, dim. 17h",
+   "venue": "Comédie de Grenoble",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "price": "19 €",
+   "url": "https://www.fest.fr/les-langages-de-l-amour---comedie-de-grenoble-2093764.html"
+  },
+  {
+   "category": "spectacle",
+   "title": "Marc Rougé revient sur site (tournée)",
+   "start": "2027-03-05",
+   "time": "20h",
+   "venue": "L'Ilyade",
+   "town": "Seyssinet-Pariset",
+   "genre": "Humour",
+   "price": "29 €",
+   "url": "https://www.fest.fr/marc-rouge-revient-sur-site---tournee-2701169.html"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël #5 de Bernin",
+   "start": "2026-12-12",
+   "time": "10h30-17h30",
+   "venue": "Place de la Bascule",
+   "town": "Bernin",
+   "url": "https://allevents.in/grenoble/marché-de-noël-5/200031187196404"
+  },
+  {
+   "category": "autre",
+   "title": "Soirée de soutien : Boum de l'hiver du SDD",
+   "start": "2026-12-12",
+   "time": "18h30",
+   "venue": "La Bifurk",
+   "town": "Grenoble",
+   "url": "https://allevents.in/grenoble/soirée-de-soutien-boum-de-lhiver-du-sdd/200030494997612"
+  },
+  {
+   "category": "autre",
+   "title": "Fanfares, orchestre et sapins vivants dans les rues de Grenoble",
+   "start": "2026-12-13",
+   "time": "14h30-17h30",
+   "venue": "Rues piétonnes du centre-ville",
+   "town": "Grenoble",
+   "price": "Gratuit",
+   "url": "https://www.jds.fr/grenoble/manifestations/fanfares-orchestre-et-sapins-vivants-dans-les-rues-de-grenoble-1886275_A"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël de l'ALV Basket",
+   "start": "2026-12-13",
+   "time": "9h30",
+   "venue": "Voiron",
+   "town": "Voiron",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/marche-de-noel-alv-basket/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché de Noël à Saint-Blaise-du-Buis",
+   "start": "2026-12-13",
+   "time": "10h",
+   "venue": "Saint-Blaise-du-Buis",
+   "town": "Saint-Blaise-du-Buis",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/marche-de-noel-a-saint-blaise-du-buis/"
+  },
+  {
+   "category": "autre",
+   "title": "MégaBrunch de Noël",
+   "start": "2026-12-13",
+   "time": "11h30",
+   "venue": "Bilieu",
+   "town": "Bilieu",
+   "price": "27 €",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/megabrunch-de-noel-1-3-with-surprise/"
+  },
+  {
+   "category": "autre",
+   "title": "Session Celtique",
+   "start": "2026-12-13",
+   "time": "17h",
+   "venue": "Tullins",
+   "town": "Tullins",
+   "genre": "Musique celtique",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/session-celtique/"
+  },
+  {
+   "category": "autre",
+   "title": "Bourse et exposition Lego",
+   "start": "2027-03-14",
+   "venue": "Gymnase",
+   "town": "Charnècles",
+   "url": "https://brocabrac.fr/38/charnecles/1418935-bourse-exposition-lego"
+  },
+  {
+   "category": "sport",
+   "title": "Aquathlon de Grenoble",
+   "start": "2027-03-14",
+   "venue": "Saint-Martin-d'Hères",
+   "town": "Saint-Martin-d'Hères",
+   "genre": "Aquathlon",
+   "url": "https://trainetic.io/courses/aquathlon-de-grenoble-saint-martin-d-heres"
+  },
+  {
+   "category": "sport",
+   "title": "Tronche Meylan - Flammes Carolo (LFB)",
+   "start": "2027-03-14",
+   "venue": "Meylan",
+   "town": "Meylan",
+   "genre": "Basket",
+   "url": "https://www.jds.fr/grenoble/sports/matchs/tronche-meylan-flammes-carolo-basketball-lfb-w-1873505_A"
   },
   {
    "category": "cinema",
@@ -267,6 +498,17 @@
   },
   {
    "category": "concert",
+   "title": "La Nuit du Metal",
+   "start": "2027-01-28",
+   "time": "20h",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "genre": "Metal",
+   "price": "17,50 €",
+   "url": "https://shotgun.live/en/events/la-nuit-du-metal-a-l-amperage"
+  },
+  {
+   "category": "concert",
    "title": "Hiba Tawaji",
    "start": "2027-02-24",
    "time": "20h",
@@ -283,6 +525,14 @@
    "town": "Grenoble",
    "genre": "Rock",
    "url": "https://www.jds.fr/grenoble/concerts/rock/vivaldi-acdc-rock-1644965_A"
+  },
+  {
+   "category": "concert",
+   "title": "Disco Inferno",
+   "start": "2027-04-03",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "url": "https://www.summum-grenoble.com/evenements/disco-inferno/"
   },
   {
    "category": "concert",
@@ -312,6 +562,26 @@
    "venue": "Alpexpo (Auditorium)",
    "town": "Grenoble",
    "url": "https://www.summum-grenoble.com/evenements/lion/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Les Tablées - Cie Ariadne",
+   "start": "2027-01-20",
+   "time": "20h",
+   "venue": "Maison du temps libre",
+   "town": "Pommiers-la-Placette (La Sure en Chartreuse)",
+   "price": "12 €",
+   "url": "https://billetterie-grandangle.mapado.com/event/752350-les-tablees-cie-ariadne"
+  },
+  {
+   "category": "spectacle",
+   "title": "Marc Rougé revient sur scène",
+   "start": "2027-03-05",
+   "time": "20h",
+   "venue": "Seyssinet-Pariset",
+   "town": "Seyssinet-Pariset",
+   "genre": "Humour",
+   "url": "https://www.fest.fr/marc-rouge-revient-sur-site---tournee-2701169.html"
   },
   {
    "category": "autre",
@@ -956,46 +1226,52 @@
  ],
  "fusions": [],
  "notes": [
-  "Publication partielle à 03h46 : quota de lecture atteint après les salles, les agendas concerts et le cinéma ; la suite est lue après l'attente.",
-  "DATAtourisme : téléchargement refusé (connexion coupée), nouvel essai plus tard.",
-  "Pas d'annulation dans les 7 jours : « Velvet Vibes » du 13/12 est devenu « Alfio Origlio solo » (brochure du Jazz Club), et la formation de la Belle Électrique du 14/12 a été retirée (formation professionnelle, exclue)."
+  "Pas d'annulation dans les 7 jours : « Velvet Vibes » du 13/12 est en fait « Alfio Origlio solo » (brochure du Jazz Club ; Velvet Vibes était le 18/10), et la formation « Structuration avancée #1 » de la Belle Électrique (14/12) est retirée car c'est une formation professionnelle.",
+  "Retirés à la main : 4 formations professionnelles de la Belle Électrique (règle : formations exclues), « Lion » au Summum (22/04/2028, comédie musicale familiale à 16h), « Vivaldi AC/DC Rock » du 27/03 (la fiche JDS ne donne que le 27/05).",
+  "Summum : heures et prix complétés pour une trentaine de dates (fiches officielles et lagenda-concerts) ; Lompret & Barré et Don Quichotte complets ; « Nathalie Lermitte » renommé « Piaf ! Le Spectacle » ; Disco Inferno = « Inferno - La Dernière Nuit du Disco - Le Musical ». Annulés sur le site : RFM Party 80, Putain de Renaud (11/03, donc non ajouté malgré fest.fr), Flashdance.",
+  "Corrections de salle : D'Jal (Le Prisme), Marc Rougé (L'Ilyade), Après la pluie (Théâtre en Rond) ; La Nuit du Metal du 28/01 à L'Ampérage = Wake The Dead + Kamizol-K + IANWILL + Bind Torture Kill, 19h30.",
+  "Non ajoutés : Tomorrowland Winter (Alpe d'Huez, hors rayon), marchés de Noël de Saint-Marcellin et Murinais (hors rayon), Bach Oratorio de Noël et 500 Voix / 200 Voix / Dans le chœur de Céline (chœurs), Caruso au Summum le 11/04 (même spectacle que Roberto Alagna), Gospel Music Tour, Aldebert en matinée, festival de magie du Versoud (famille), Eros Ramazzotti (dates contradictoires).",
+  "À vérifier : Blandine Lehout 12 ou 13/03 (le Summum indique un report au 12/03) ; David Castello-Lopes 25/02/2028 (fiche Summum ancienne) ; Mosimann 22/10/2027 et Stand Up Alpes Festival absents du programme officiel ; Sacré Trail des Collines 13 ou 14/03 ; « Point de bascule » à L'Hexagone et au Théâtre 145 ; L'Ilyade : Alex Di Mambro, Bernard Minet Metal Band absents des pages lues (pages en cache, gardés).",
+  "Cinéma : Méliès, Le Club, Pathé Échirolles et PASSr'L Les Écrans à jour (12/12, horaires du jour) ; Pathé Grenoble et La Nef au 08/12, PASSr'L Le Mail au 10/12, Espace Aragon au 28/11 (films gardés, horaires vides) ; Mégarama vide.",
+  "DATAtourisme : téléchargement impossible ce matin (connexion coupée par le serveur, 3 essais), mise à jour faite sans. Fnac Spectacles (Grenoble, Voiron) et La Vence Scène toujours illisibles. Les pages fest.fr par commune ne font que reprendre la liste de l'agglomération (sauf Crolles)."
  ],
  "doublons_main": [
-  "2027-10-28 · « Big Flo et Oli - Karma II Tour » (Palais des Sports) retiré : même événement que « Bigflo & Oli »"
+  "2027-10-28 · « Big Flo et Oli - Karma II Tour » (Palais des Sports) retiré : même événement que « Bigflo & Oli »",
+  "2027-01-20 · « Les Tablées - Cie Ariadne » (Pommiers-la-Placette) retiré : même événement que « Les Tablées » (n214)"
  ],
  "doublons_possibles": [
   "2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » (Salle des fêtes) et « Cinéma écran mobile \"le corset\" » (Salle des fêtes)"
  ],
  "synchro": {
   "debut": "2026-12-12T03:37:41+01:00",
-  "fin": "2026-12-12T02:46:36.084820+00:00",
-  "duree_min": 9,
-  "pages_lues": 110,
-  "refus": 5,
+  "fin": "2026-12-12T04:12:54.062150+00:00",
+  "duree_min": 95,
+  "pages_lues": 243,
+  "refus": 15,
   "pages_par_type": [
    {
     "type": "salles",
-    "pages": 45
+    "pages": 50
    },
    {
     "type": "fest.fr",
-    "pages": 0
+    "pages": 30
    },
    {
     "type": "JDS",
-    "pages": 9
+    "pages": 25
    },
    {
     "type": "activités",
-    "pages": 0
+    "pages": 23
    },
    {
     "type": "sport",
-    "pages": 0
+    "pages": 16
    },
    {
     "type": "agendas concerts",
-    "pages": 20
+    "pages": 21
    },
    {
     "type": "cinéma",
@@ -1007,55 +1283,60 @@
    },
    {
     "type": "Voironnais",
-    "pages": 0
+    "pages": 9
    },
    {
     "type": "fiches",
-    "pages": 27
+    "pages": 60
    }
   ],
   "quota": {
    "atteint": true,
    "heure": "2026-12-12T03:41:06+01:00",
    "publication_partielle": "2026-12-12T03:46:35+01:00",
-   "relues": [],
+   "reprise": "2026-12-12T04:14:11+01:00",
+   "attente_min": 33,
+   "relues": [
+    "Fiches Summum, Ampérage, Ilyade et Songkick Belle Électrique (12 pages)",
+    "fest.fr (30 pages + 16 fiches)",
+    "JDS spectacles et activités (14 pages)",
+    "Le Grand Angle (Mapado, JDS, Songkick)",
+    "Office de tourisme du Pays voironnais (9 pages)",
+    "Salons et activités (23 pages)",
+    "Sport (16 pages)"
+   ],
    "non_lues": [
-    "fest.fr",
-    "JDS spectacles et activités",
-    "Le Grand Angle et Voironnais",
-    "salons",
-    "activités",
-    "sport",
-    "12 fiches Summum/Ampérage/Ilyade"
+    "Fnac Spectacles Grenoble et Voiron (robots.txt inaccessible)",
+    "La Vence Scène (erreur)"
    ],
    "complete": false
   }
  },
  "cout_api": {
-  "pages_lues": 110,
+  "pages_lues": 243,
   "maj_par_mois": 4.33,
   "modeles": [
    {
     "modele": "Haiku",
     "note": "conseillé",
-    "par_maj": 0.36,
-    "par_mois": 1.54
+    "par_maj": 0.79,
+    "par_mois": 3.4
    },
    {
     "modele": "Sonnet",
     "note": "plus fort",
-    "par_maj": 4.39,
-    "par_mois": 19.02
+    "par_maj": 9.7,
+    "par_mois": 42.01
    },
    {
     "modele": "Opus",
     "note": "le plus fort",
-    "par_maj": 8.78,
-    "par_mois": 38.03
+    "par_maj": 19.4,
+    "par_mois": 84.02
    }
   ],
-  "prudence_haiku_mois": 3.08,
-  "kit_tel_quel_haiku_maj": 4.18,
+  "prudence_haiku_mois": 6.8,
+  "kit_tel_quel_haiku_maj": 9.24,
   "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
  }
 }
