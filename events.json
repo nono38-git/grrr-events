@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:12:23Z",
+ "updated": "2026-12-14T02:44:07Z",
  "events": [
   {
    "category": "exposition",
@@ -207,644 +207,6 @@
    "source": "Fest.fr",
    "added": "2026-11-28",
    "time": "19h30"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "title": "Plan à 3 (tournée)",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 1,
-   "genre": "Comédie participative",
-   "description": "Comédie participative avec trois comédiens.",
-   "price": "inconnu",
-   "url": "https://www.fest.fr/plan-a-3-tournee-2352726.html",
-   "source": "Fest.fr",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-11",
-   "title": "Marché de Noël de Fontaine",
-   "venue": "Parvis de l'hôtel de ville",
-   "town": "Fontaine",
-   "description": "Marché, musique et déambulation lumineuse le samedi.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-fontaine-5406674/",
-   "distance_km": 4,
-   "end": "2026-12-13",
-   "price": "Gratuit",
-   "time": "ven. 14h-20h, sam. 10h-20h, dim. 10h-18h",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Visite : quand le numérique révèle la fabrication des Hache",
-   "venue": "Musée dauphinois",
-   "town": "Grenoble",
-   "description": "Visite du samedi sur les techniques des ébénistes Hache.",
-   "url": "https://www.alpes-isere.com/sit/visite-du-samedi-secret-devoile-quand-loutil-numerique-revele-la-fabrication-des-hache-7818338/",
-   "distance_km": 0,
-   "price": "inconnu",
-   "time": "11h",
-   "added": "2026-11-28",
-   "source": "Alpes Isère Tourisme"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Trio Grazzia Giu",
-   "venue": "Café des Arts",
-   "town": "Grenoble",
-   "description": "Jazz chanté, piano et trompette.",
-   "url": "https://www.jazz-rhone-alpes.com/events/crazzia-giu-trio/",
-   "distance_km": 0,
-   "time": "20h30",
-   "price": "10 à 15 €",
-   "genre": "Jazz",
-   "source": "Jazz Rhône-Alpes",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël du Vieux-Village",
-   "venue": "Frange Verte",
-   "town": "Échirolles",
-   "description": "Marché de l'AVVE.",
-   "url": "https://avve.fr/evenements/marche-de-noel-2026",
-   "distance_km": 5,
-   "end": "2026-12-13",
-   "price": "Gratuit",
-   "time": "sam. 8h-21h, dim. 8h-17h",
-   "source": "AVVE",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-12",
-   "title": "Houria les Yeux Verts : Enfin moi !",
-   "venue": "Alpexpo (Auditorium)",
-   "town": "Grenoble",
-   "description": "Spectacle d'humour.",
-   "url": "https://www.summum-grenoble.com/evenements/houria-les-yeux-verts/",
-   "distance_km": 0,
-   "time": "20h",
-   "price": "39 €",
-   "added": "2026-11-28",
-   "source": "Summum"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Kumbia Boruka : les 2 ans du Titi",
-   "venue": "Titi Twister",
-   "town": "Le Fontanil-Cornillon",
-   "description": "Concert cumbia pour l'anniversaire du bar.",
-   "url": "https://www.titi-twister.fr/evenement/kumbia-boruka-concert-2-ans-titi-twister/",
-   "distance_km": 8,
-   "price": "16 à 18 €",
-   "genre": "Musiques du monde",
-   "source": "Titi Twister",
-   "time": "21h",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Les Nuits Parallèles #8 (nuit 3)",
-   "venue": "L'Ampérage",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "time": "minuit",
-   "description": "Downtempo, psytechno et hitech, soirée club.",
-   "price": "inconnu",
-   "url": "https://www.amperage.fr/evenements/les-nuits-paralleles-8-nuit-2/",
-   "source": "L'Ampérage",
-   "genre": "Électro",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Premier Schuss : lancement de la saison",
-   "venue": "Villard-de-Lans et Corrençon",
-   "town": "Villard-de-Lans",
-   "distance_km": 25,
-   "time": "dès 10h",
-   "genre": "Fête de station",
-   "description": "Lancement de la saison d'hiver sur les pistes, animations en fin d'après-midi.",
-   "price": "inconnu",
-   "url": "https://allevents.in/grenoble/fine-arts",
-   "source": "AllEvents",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël de Saint-Martin-le-Vinoux",
-   "venue": "Maison des Moaïs",
-   "town": "Saint-Martin-le-Vinoux",
-   "distance_km": 3,
-   "time": "10h-18h",
-   "genre": "Marché de Noël",
-   "description": "Producteurs, artisans et associations locales, avec buvette.",
-   "price": "Gratuit",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-st-martin-le-vinoux-6348242/",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël de Corenc",
-   "venue": "EHPAD La Providence",
-   "town": "Corenc",
-   "distance_km": 3,
-   "time": "10h-16h30",
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël à La Providence.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël de Saint-Laurent-du-Pont",
-   "venue": "Parc de la mairie",
-   "town": "Saint-Laurent-du-Pont",
-   "distance_km": 25,
-   "time": "14h-19h",
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël dans le parc de la mairie.",
-   "price": "inconnu",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-5665129/",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël de Saint-Martin-d'Hères",
-   "venue": "Place du Conseil-National-de-la-Résistance",
-   "town": "Saint-Martin-d'Hères",
-   "distance_km": 4,
-   "time": "10h-21h",
-   "genre": "Marché de Noël",
-   "description": "Marché avec parade et illuminations.",
-   "price": "inconnu",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-st-martin-d-heres-6348260/",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-12",
-   "title": "Soirée cabaret : Rire, strass & paillettes",
-   "venue": "Le Zèbra",
-   "town": "Sassenage",
-   "distance_km": 4,
-   "time": "19h",
-   "genre": "Dîner-spectacle",
-   "description": "Dîner-spectacle avec chant, danse puis soirée dansante.",
-   "price": "65 € (repas compris, sur réservation)",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/soiree-cabaret-au-zebra-8039625/",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Luiza + Nagä",
-   "venue": "La Belle Électrique",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "time": "20h",
-   "genre": "Pop / Dub",
-   "description": "Complet selon la salle. Programme officiel de La Belle Électrique.",
-   "price": "inconnu",
-   "url": "https://www.la-belle-electrique.com/fr/agenda/luiza",
-   "source": "La Belle Électrique",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Braderie de La Ressource, spéciale cadeaux de Noël",
-   "venue": "Association La Ressource",
-   "town": "Grenoble",
-   "distance_km": 2,
-   "genre": "Braderie",
-   "description": "Braderie à Grenoble.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/grenoble/1420384-braderie-de-l-association-la-ressource-speciale-ca",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël de La Providence",
-   "venue": "EHPAD La Providence",
-   "town": "Corenc",
-   "distance_km": 6,
-   "time": "10h",
-   "genre": "Marché de Noël",
-   "description": "De 10h à 16h30.",
-   "price": "inconnu",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-ehpad-la-providence-7982743/",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "L'esthétique de Bès ou l'efficience incarnée",
-   "venue": "La Tronche",
-   "town": "La Tronche",
-   "distance_km": 2,
-   "genre": "Conférence",
-   "description": "Conférence d'égyptologie sur le dieu Bès.",
-   "price": "inconnu",
-   "url": "https://www.echosciences-grenoble.fr/evenements/l-esthetique-de-bes-ou-l-efficience-incarnee",
-   "source": "Echosciences Grenoble",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "sport",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "price": "inconnu",
-   "start": "2026-12-12",
-   "time": "19h",
-   "title": "Yétis de Grenoble – Pont-de-Metz",
-   "venue": "Halle Clemenceau",
-   "genre": "Roller hockey",
-   "description": "Ligue Élite de roller hockey, 8e journée, match à domicile.",
-   "url": "https://yetis.fr/equipe/grenoble/",
-   "source": "Yétis Grenoble",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "sport",
-   "start": "2026-12-12",
-   "title": "La Sibérienne",
-   "venue": "Laffrey",
-   "town": "Laffrey",
-   "distance_km": 22,
-   "genre": "Trail",
-   "description": "Trails de 24, 15 et 7 km sur le plateau Matheysin.",
-   "price": "À partir de 13 €",
-   "url": "https://fr.milesrepublic.com/en/event/la-siberienne-15404",
-   "source": "Trainetic, Runrun, GoTrail, Miles Republic",
-   "added": "2026-11-28",
-   "time": "17h (24 km)"
-  },
-  {
-   "category": "sport",
-   "start": "2026-12-12",
-   "title": "La Voironnaise",
-   "venue": "Voiron",
-   "town": "Voiron",
-   "distance_km": 22,
-   "genre": "Course à pied",
-   "description": "14e édition, course hors stade jusqu'à 8 km.",
-   "price": "À partir de 7 €",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/la-voironnaise-payre/",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-11-28",
-   "time": "16h"
-  },
-  {
-   "category": "sport",
-   "start": "2026-12-12",
-   "title": "Cross Philippine Duchesne",
-   "venue": "Saint-Martin-d'Hères",
-   "town": "Saint-Martin-d'Hères",
-   "distance_km": 4,
-   "genre": "Cross",
-   "description": "Cross caritatif jusqu'à 7 km au profit des enfants malades du CHU.",
-   "price": "inconnu",
-   "url": "https://trainetic.io/courses/cross-philippine-duchesne-pour-les-enfants-malades-du-chuga",
-   "source": "Trainetic",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "sport",
-   "title": "Samse ski de fond national tour",
-   "venue": "Route de la Bescia",
-   "town": "Autrans-Méaudre-en-Vercors",
-   "description": "Coupe de France 2026-2026",
-   "url": "https://www.alpes-isere.com/sit/samse-ski-de-fond-national-tour-6642793/",
-   "distance_km": 14,
-   "price": "inconnu",
-   "source": "Alpes Isère (DATAtourisme)",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "added": "2026-11-29"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-12",
-   "title": "Le Bourgeois gentilhomme avec Jean-Paul Rouve",
-   "venue": "Le Grand Angle",
-   "town": "Voiron",
-   "distance_km": 22,
-   "description": "Comédie-ballet de Molière avec Jean-Paul Rouve. Complet.",
-   "url": "https://billetterie-grandangle.mapado.com/event/752077-le-bourgeois-gentilhomme",
-   "price": "à partir de 50 €",
-   "source": "Le Grand Angle",
-   "added": "2026-11-29",
-   "time": "20h"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Glissades incontrôlables",
-   "venue": "Le Ciel",
-   "town": "Grenoble",
-   "description": "Concerts accompagnés d'ateliers, selon la programmation du Ciel.",
-   "url": "https://le-ciel.fr/event/glissades-incontrolables/",
-   "distance_km": 0,
-   "price": "Prix libre",
-   "source": "Le Ciel",
-   "added": "2026-11-30",
-   "time": "19h"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-13",
-   "title": "Carte blanche à Paul Nichilo",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "description": "Soirée d'improvisation théâtrale.",
-   "url": "https://www.fest.fr/carte-blanche-a-paul-nichilo-2715993.html",
-   "distance_km": 0,
-   "time": "19h30",
-   "price": "inconnu",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Rencontre d'échecs à L'Arrosoir",
-   "venue": "L'Arrosoir",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "time": "18h",
-   "genre": "Jeux",
-   "description": "Rencontre d'échecs à L'Arrosoir.",
-   "price": "Gratuit",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2005291063552",
-   "source": "Eventbrite",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de Sassenage",
-   "venue": "Bourg de Sassenage",
-   "town": "Sassenage",
-   "distance_km": 7,
-   "time": "9h-18h",
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël au bourg.",
-   "price": "inconnu",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-8073664/",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de Saint-Étienne-de-Saint-Geoirs",
-   "venue": "Salle des spectacles",
-   "town": "Saint-Étienne-de-Saint-Geoirs",
-   "distance_km": 32,
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de Froges",
-   "venue": "Froges",
-   "town": "Froges",
-   "distance_km": 20,
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël ; lieu et horaires non précisés.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de Saint-Paul-de-Varces",
-   "venue": "Le Ruban",
-   "town": "Saint-Paul-de-Varces",
-   "distance_km": 12,
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël au Ruban.",
-   "price": "inconnu",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-saint-paul-de-varces-5971384/",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël d'Allevard",
-   "venue": "Centre-ville",
-   "town": "Allevard",
-   "distance_km": 30,
-   "time": "10h-18h",
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël dans le centre-ville.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de Mens",
-   "venue": "Place de la Halle",
-   "town": "Mens",
-   "distance_km": 38,
-   "time": "10h-17h",
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de Chichilianne",
-   "venue": "Les Chevaux d'Edoras",
-   "town": "Chichilianne",
-   "distance_km": 38,
-   "time": "10h-16h",
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de Chapareillan",
-   "venue": "Salle polyvalente",
-   "town": "Chapareillan",
-   "distance_km": 35,
-   "time": "10h-17h",
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de Méaudre",
-   "venue": "Place du village",
-   "town": "Autrans-Méaudre-en-Vercors",
-   "distance_km": 20,
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël sur la place du village de Méaudre.",
-   "price": "inconnu",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-meaudre-273031/",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Vide-grenier et brocante des serres",
-   "venue": "Anciennes serres",
-   "town": "Tullins",
-   "distance_km": 24,
-   "genre": "Vide-grenier",
-   "description": "Vide-grenier à Tullins.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/tullins/1350263-vide-grenier-et-brocante-des-serres",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Vide-grenier brocante",
-   "venue": "Route du Champ de Foire",
-   "town": "Beaucroissant",
-   "distance_km": 29,
-   "genre": "Vide-grenier",
-   "description": "Vide-grenier à Beaucroissant.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/beaucroissant/1408166-vide-grenier-brocante",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Vide-maison",
-   "venue": "Saint-Martin-d'Uriage",
-   "town": "Saint-Martin-d'Uriage",
-   "distance_km": 11,
-   "genre": "Vide-maison",
-   "description": "Vide-maison à Saint-Martin-d'Uriage.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/saint-martin-d-uriage/1418992-vide-maison",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Brocante des quais Saint-Laurent",
-   "venue": "Rue Saint-Laurent, quai Perrière, place Cymaise",
-   "town": "Grenoble",
-   "distance_km": 1,
-   "genre": "Brocante",
-   "description": "Brocante à Grenoble.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/grenoble/1375195-brocante-quai-st-laurent",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Vide-grenier de l'Esplanade",
-   "venue": "Parc de l'Esplanade",
-   "town": "Grenoble",
-   "distance_km": 1,
-   "genre": "Vide-grenier",
-   "description": "Vide-grenier à Grenoble.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/grenoble/1419296-vide-grenier-esplanade",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Vide-grenier",
-   "venue": "Place Stalingrad",
-   "town": "Domène",
-   "distance_km": 10,
-   "genre": "Vide-grenier",
-   "description": "Vide-grenier à Domène.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/domene/1418306-vide-grenier",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël du Ruban",
-   "venue": "Le Ruban",
-   "town": "Saint-Paul-de-Varces",
-   "distance_km": 12,
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "sport",
-   "start": "2026-12-13",
-   "title": "La Foulée du Père Noël",
-   "venue": "Susville",
-   "town": "Susville",
-   "distance_km": 38,
-   "genre": "Trail",
-   "description": "Courses de 10 km et 5 km.",
-   "price": "inconnu",
-   "url": "https://gotrail.run/en/event/la-foulee-du-pere-noel-susville",
-   "source": "GoTrail",
-   "added": "2026-11-28"
   },
   {
    "category": "autre",
@@ -1203,7 +565,7 @@
    "distance_km": 0,
    "time": "20h",
    "genre": "Chanson / Pop",
-   "description": "Raphaël Faget-Zaoui en solo, après Thérapie Taxi.",
+   "description": "Raphaël Faget-Zaoui en solo, après Thérapie Taxi ; première partie : Nava.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/zaoui",
    "source": "La Belle Électrique",
@@ -3043,21 +2405,6 @@
    "source": "Jazz Rhône-Alpes"
   },
   {
-   "category": "autre",
-   "start": "2027-01-26",
-   "title": "Cuvée grenobloise : le régime de l'intermittence",
-   "venue": "La Belle Électrique",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "time": "19h",
-   "genre": "Formation",
-   "description": "Formation de 19h à 22h à La Correspondance.",
-   "price": "inconnu",
-   "url": "https://www.la-belle-electrique.com/fr/agenda/cuvee-grenobloise-regime-intermittence",
-   "source": "La Belle Électrique",
-   "added": "2026-11-28"
-  },
-  {
    "category": "sport",
    "start": "2027-01-26",
    "time": "20h",
@@ -3468,20 +2815,6 @@
    "url": "https://www.lilyade.fr/evenements/shred-fest/",
    "source": "L'Ilyade",
    "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2027-02-03",
-   "title": "Silence dans la cour – Cie Citadanse",
-   "venue": "L'Amphithéâtre",
-   "town": "Le Pont-de-Claix",
-   "distance_km": 6,
-   "description": "Danse hip-hop, festival Hip Hop Never Stop.",
-   "url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-silence-dans-la-cour-cie-citadanse%f0%9f%93%8dlamphi-de-pont-de-claix/",
-   "time": "19h",
-   "price": "inconnu",
-   "source": "Culture Saint-Martin-d'Hères",
-   "added": "2026-11-29"
   },
   {
    "category": "spectacle",
@@ -6851,7 +6184,7 @@
    "town": "Grenoble",
    "distance_km": 0,
    "time": "20h",
-   "description": "Concert : Independent Music Live.",
+   "description": "Soirée du label Chinese Man Records (Chinese Man Records • Independent Music Live) en Grande Salle.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/chinese-man-records-independant-music-live",
    "source": "La Belle Électrique",
@@ -8084,20 +7417,6 @@
   },
   {
    "category": "autre",
-   "title": "Atelier couture",
-   "venue": "Salle de réunion",
-   "town": "Saint-Martin-en-Vercors",
-   "description": "Atelier découverte de la couture avec Vertacouture.",
-   "url": "https://mptchapelle.fr.nf/",
-   "distance_km": 35,
-   "price": "34 à 107 €",
-   "source": "DATAtourisme",
-   "time": "9h30",
-   "start": "2026-12-12",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
    "title": "Cinéma écran mobile \"le corset\"",
    "venue": "Salle des fêtes",
    "town": "Saint-Laurent-en-Royans",
@@ -8331,20 +7650,6 @@
    "url": "https://www.fnacspectacles.com/en/event/un-ado-peut-en-cacher-un-autre-tournee-comedie-de-grenoble-22364882/",
    "source": "Fnac Spectacles",
    "genre": "Théâtre",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "sport",
-   "start": "2026-12-12",
-   "title": "Tronche Meylan - Lyon (LFB)",
-   "venue": "Meylan",
-   "town": "Meylan",
-   "distance_km": 5,
-   "description": "Basket féminin LFB : Tronche Meylan reçoit Lyon.",
-   "url": "https://www.jds.fr/grenoble/sports/matchs/tronche-meylan-lyon-basketball-lfb-w-1873467_A",
-   "source": "JDS",
-   "genre": "Basket",
-   "price": "inconnu",
    "added": "2026-12-05"
   },
   {
@@ -8746,33 +8051,6 @@
    "url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/robert-henke",
    "source": "L'Hexagone",
    "genre": "Électro",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "title": "Marché de Noël de l'APEL de l'école Saint-Pierre",
-   "venue": "Espace Paul Croce",
-   "town": "Apprieu",
-   "distance_km": 35,
-   "description": "Marché de Noël organisé par l'association de parents d'élèves.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/apprieu/1421419-marche-de-noel-apel-de-l-ecole-st-pierre-d-apprieu",
-   "source": "Brocabrac",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Brocante du quai Saint-Laurent",
-   "venue": "Quai Perrière – place Cymaise",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Brocante le long du quai Saint-Laurent.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/grenoble/1375195-brocante-quai-st-laurent",
-   "source": "Brocabrac",
    "added": "2026-12-05"
   },
   {
@@ -9411,21 +8689,6 @@
   },
   {
    "category": "concert",
-   "start": "2026-12-12",
-   "title": "Noël de la Rue 9 : Les Sales Majestés + Collapsus + Flip Your Brain + Chuncho",
-   "venue": "Jardin de Ville",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Concert rock solidaire gratuit organisé par Amici en plein air.",
-   "url": "https://www.agenda-des-sorties.com/detail.php?id=348751",
-   "time": "18h",
-   "price": "Gratuit",
-   "source": "Agenda des sorties",
-   "genre": "Rock",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "concert",
    "start": "2027-01-23",
    "title": "Codéine - Pop-rock",
    "venue": "Salle des fêtes",
@@ -9527,47 +8790,6 @@
   },
   {
    "category": "autre",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "title": "Marché de Noël d'Échirolles",
-   "venue": "Frange Verte",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Marché de Noël sur la Frange Verte.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-d-echirolles-4883779/",
-   "time": "8h-21h",
-   "price": "inconnu",
-   "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël du Plateau des Petites Roches",
-   "venue": "Lieu à préciser",
-   "town": "Saint-Hilaire",
-   "distance_km": 20,
-   "description": "Marché de Noël à Saint-Hilaire.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-plateau-des-petites-roches-405808/",
-   "price": "inconnu",
-   "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël de Claix",
-   "venue": "Lieu à préciser",
-   "town": "Claix",
-   "distance_km": 8,
-   "description": "Marché de Noël à Claix.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-claix-6726426/",
-   "price": "inconnu",
-   "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
    "start": "2026-12-16",
    "title": "Marché de Noël de Seyssinet-Pariset",
    "venue": "Lieu à préciser",
@@ -9631,48 +8853,6 @@
    "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/a-noel-chaque-week-end-est-une-fete-8074067/",
    "price": "Gratuit",
    "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Concert de Noël : Pierre Blanche, Chat Noir",
-   "venue": "Auditorium du Musée de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Conte musical humoristique : compositions instrumentales originales et narration de Luigi Rignanese.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/concert-de-noel-pierre-blanche-chat-noir-7925341/",
-   "price": "5 à 18 €",
-   "source": "Grenoble Tourisme",
-   "time": "14h30",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Feu d'artifice de Noël à Saint-Martin-d'Hères",
-   "venue": "Place du Conseil-National-de-la-Résistance",
-   "town": "Saint-Martin-d'Hères",
-   "distance_km": 4,
-   "description": "Feu d'artifice de Noël en clôture du marché.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/feu-d-artifice-de-noel-a-saint-martin-d-heres-8078745/",
-   "price": "inconnu",
-   "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-13",
-   "title": "Concert de Noël – Quatuor Malincka",
-   "venue": "Église Notre-Dame des Charbonneaux",
-   "town": "Jarrie",
-   "distance_km": 12,
-   "description": "Quatuor vocal féminin interprétant des chants du monde, série de concerts de Noël d'Art Pop.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/concert-de-noel_quatuor-malincka-8080691/",
-   "price": "Participation libre",
-   "source": "Grenoble Tourisme",
-   "time": "17h00",
-   "genre": "Musiques du monde",
    "added": "2026-12-05"
   },
   {
@@ -9820,21 +9000,6 @@
    "end": "2027-03-31",
    "added": "2026-12-05",
    "time": "dès 14h"
-  },
-  {
-   "category": "sport",
-   "title": "Compétition départementale de gym artistique féminine",
-   "start": "2026-12-12",
-   "venue": "Voiron",
-   "town": "Voiron",
-   "distance_km": 22,
-   "description": "Compétition départementale de gymnastique artistique féminine.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/competition-departementale-de-gym-artistique-feminine/",
-   "price": "inconnu",
-   "source": "Office de tourisme du Pays voironnais",
-   "end": "2026-12-13",
-   "time": "sam. 12h, dim. 9h15",
-   "added": "2026-12-05"
   },
   {
    "category": "spectacle",
@@ -10267,20 +9432,6 @@
   },
   {
    "category": "autre",
-   "start": "2026-09-05",
-   "end": "2026-12-12",
-   "title": "Fantôme de l'Univers – film de planétarium",
-   "venue": "Cosmocité",
-   "town": "Le Pont-de-Claix",
-   "description": "Film de planétarium sur la matière noire, au planétarium de Cosmocité.",
-   "url": "https://www.echosciences-grenoble.fr/evenements/fantome-de-l-univers-film-de-planetarium-a-cosmocite",
-   "distance_km": 6,
-   "price": "inconnu",
-   "source": "Echosciences Grenoble",
-   "added": "2026-12-06"
-  },
-  {
-   "category": "autre",
    "start": "2027-01-23",
    "title": "Visite : d'objets d'usage à objets de collection",
    "venue": "Musée dauphinois",
@@ -10698,21 +9849,6 @@
    "added": "2026-12-06"
   },
   {
-   "start": "2026-12-13",
-   "title": "Jam Jazz avec Jacques Lockwood",
-   "venue": "Salle des fêtes",
-   "town": "Gières",
-   "distance_km": 7,
-   "time": "16h30",
-   "description": "Jam session jazz autour de Jacques Lockwood.",
-   "url": "https://www.jazz-rhone-alpes.com/events/jam-jazz-avec-jacques-lockwood/",
-   "genre": "Jazz",
-   "category": "concert",
-   "price": "inconnu",
-   "source": "Jazz Rhône-Alpes",
-   "added": "2026-12-06"
-  },
-  {
    "start": "2027-02-06",
    "title": "Filip Verneert - Enrique Simon Quartet",
    "time": "20h30",
@@ -10800,35 +9936,6 @@
    "url": "https://www.lilyade.fr/evenements/balade-musicale/",
    "source": "L'Ilyade",
    "genre": "Chanson",
-   "added": "2026-12-07"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-13",
-   "title": "Alfio Origlio solo",
-   "venue": "Salle Stendhal",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "time": "17h30",
-   "price": "12 € (réduit 10 €)",
-   "description": "Concert solidaire du Jazz Club : Alfio Origlio en piano solo.",
-   "url": "https://www.jazz-rhone-alpes.com/events/alfio-origlio-solo/",
-   "source": "Jazz Club de Grenoble",
-   "genre": "Jazz",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-13",
-   "title": "Fallait pas le dire !",
-   "venue": "La Guinguette",
-   "town": "Fontaine",
-   "distance_km": 4,
-   "time": "18h",
-   "price": "10 à 12 €",
-   "description": "Comédie de Salomé Lelouch en saynètes de couple, par Interlude et Cie, mise en scène Laure Pinatel.",
-   "url": "https://www.fest.fr/fallait-pas-le-dire-une-comedie-de-salome-lelouch-2765472.html",
-   "source": "fest.fr",
    "added": "2026-12-07"
   },
   {
@@ -10988,21 +10095,6 @@
   },
   {
    "category": "spectacle",
-   "start": "2026-12-10",
-   "end": "2026-12-12",
-   "title": "Article 353 du code pénal",
-   "venue": "MC2",
-   "town": "Grenoble",
-   "description": "Théâtre d'après Tanguy Viel, mis en scène et joué par Emmanuel Noblet (représentations suivantes).",
-   "url": "https://www.mc2grenoble.fr/spectacle/article-353-du-code-penal/2026-12-09/",
-   "distance_km": 0,
-   "price": "inconnu",
-   "source": "MC2",
-   "time": "20h",
-   "added": "2026-12-08"
-  },
-  {
-   "category": "spectacle",
    "start": "2026-12-16",
    "end": "2026-12-17",
    "title": "Lullaby Shot",
@@ -11087,21 +10179,6 @@
    "added": "2026-12-08"
   },
   {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Crazzia Giu Trio",
-   "venue": "Café des Arts",
-   "town": "Grenoble",
-   "description": "Crazzia Giu (voix), Lionel Melot (piano) et Rubinho Antunes (trompette).",
-   "url": "https://www.jazz-rhone-alpes.com/events/crazzia-giu-trio/",
-   "time": "20h30",
-   "distance_km": 0,
-   "price": "inconnu",
-   "source": "Jazz Rhône-Alpes",
-   "genre": "Jazz",
-   "added": "2026-12-08"
-  },
-  {
    "category": "autre",
    "start": "2027-02-07",
    "title": "Visite 1er dimanche du mois : « De tous bois, ébénistes Hache et création contemporaine »",
@@ -11142,21 +10219,6 @@
    "price": "27,25 €",
    "source": "fest.fr",
    "genre": "Chanson",
-   "added": "2026-12-08"
-  },
-  {
-   "category": "exposition",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "title": "Le Cabinet des Merveilles",
-   "venue": "Moirans",
-   "town": "Moirans",
-   "description": "Exposition gratuite « Le Cabinet des Merveilles » à Moirans le temps d'un week-end.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-le-cabinet-des-merveilles/",
-   "time": "dès 14h",
-   "distance_km": 20,
-   "price": "Gratuit",
-   "source": "Office de tourisme du Pays voironnais",
    "added": "2026-12-08"
   },
   {
@@ -11317,21 +10379,6 @@
    "added": "2026-12-09"
   },
   {
-   "category": "spectacle",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "title": "Les Originales Rencontres Théâtrales de la Fure",
-   "venue": "Rives",
-   "town": "Rives",
-   "distance_km": 25,
-   "time": "20h30",
-   "price": "à partir de 10 €",
-   "description": "Rencontres théâtrales sur trois soirées à Rives.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-originales-rencontres-theatrales-de-la-fure/",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-09"
-  },
-  {
    "category": "concert",
    "start": "2027-02-05",
    "title": "On Eddy's Road – hommage à Eddy Mitchell",
@@ -11449,64 +10496,6 @@
    "added": "2026-12-10"
   },
   {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "No Filter / The Hot Chibers / Awakening",
-   "venue": "Bar La Platine",
-   "town": "Voiron",
-   "description": "Trois groupes voironnais pour finir l'année : punk coldwave, rock'n'roll décalé et metal chanté en français.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-no-filter-the-hot-chibers-awakening/",
-   "time": "19h30",
-   "distance_km": 22,
-   "price": "Entrée libre",
-   "source": "Office de tourisme du Pays voironnais",
-   "genre": "Rock",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Thomy & Co",
-   "venue": "L'Épicentre",
-   "town": "Tullins",
-   "description": "Quartet de jazz afro-latin et world funk mené par le batteur-chanteur Thomy ; participation libre, réservation conseillée.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-thomy-co/",
-   "time": "19h30",
-   "distance_km": 22,
-   "price": "Entrée libre",
-   "source": "Office de tourisme du Pays voironnais",
-   "genre": "Jazz",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Concert de Noël de Moirans",
-   "venue": "Salle des fêtes Louis Barran",
-   "town": "Moirans",
-   "description": "L'ensemble de saxophones About'souffle puis l'orchestre d'harmonie de Moirans (40 musiciens) jouent Vladimir Cosma.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-de-noel-de-moirans/",
-   "time": "17h",
-   "distance_km": 20,
-   "price": "Gratuit",
-   "source": "Office de tourisme du Pays voironnais",
-   "genre": "Harmonie",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Vide-maison à Châbons",
-   "venue": "109 chemin des 4 Routes",
-   "town": "Châbons",
-   "description": "Vide-maison chez un particulier, également le 20 décembre.",
-   "url": "https://brocabrac.fr/38/chabons/1421656-vide-maison",
-   "distance_km": 36,
-   "price": "inconnu",
-   "source": "Brocabrac",
-   "added": "2026-12-10"
-  },
-  {
    "category": "autre",
    "start": "2026-12-20",
    "title": "Vide-maison à Châbons",
@@ -11589,38 +10578,9 @@
    "url": "https://www.jds.fr/grenoble/concerts/electro/mosimann-1886024_A",
    "time": "20h",
    "distance_km": 0,
-   "price": "inconnu",
+   "price": "45 €",
    "source": "JDS",
    "genre": "Électro",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël à Coublevie",
-   "venue": "Coublevie",
-   "town": "Coublevie",
-   "description": "Marché de Noël de Coublevie, entrée gratuite.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/marche-de-noel-a-coublevie/",
-   "time": "9h",
-   "distance_km": 21,
-   "price": "Gratuit",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Abracadabra",
-   "venue": "Salle des fêtes",
-   "town": "Voiron",
-   "description": "Spectacle musical interactif de l'Union musicale de Voiron avec le magicien David Marks, deux séances.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-abracadabra/",
-   "time": "17h et 20h",
-   "distance_km": 22,
-   "price": "Participation libre",
-   "source": "Office de tourisme du Pays voironnais",
-   "genre": "Harmonie",
    "added": "2026-12-10"
   },
   {
@@ -11648,9 +10608,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 13h45"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-10"
@@ -11666,9 +10624,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 14h, 18h, 20h20"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-10"
@@ -11684,9 +10640,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 16h ; VOST 20h30"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-10"
@@ -11702,9 +10656,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 14h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -11720,9 +10672,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 14h30"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -11738,9 +10688,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 15h35"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-30"
@@ -11756,9 +10704,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 16h15, 19h, 20h40"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-30"
@@ -11774,9 +10720,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 16h35"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-29"
@@ -11792,9 +10736,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 17h20"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -11810,9 +10752,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 17h35"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -11828,9 +10768,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 18h25"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -11846,9 +10784,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 19h"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-30"
@@ -11864,9 +10800,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 21h"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -11882,9 +10816,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 11h30, 19h"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-12"
@@ -11900,9 +10832,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 11h30, 21h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-12"
@@ -11918,9 +10848,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 11h30"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-09"
@@ -11936,9 +10864,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 14h, 18h10, 20h45"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-09"
@@ -11954,9 +10880,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 11h30, 16h45, 19h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -11972,9 +10896,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 11h30, 15h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-03"
@@ -11990,9 +10912,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h30"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-03"
@@ -12008,9 +10928,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 13h40, 16h, 21h"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12026,9 +10944,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 14h, 16h10, 18h50"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-03"
@@ -12044,9 +10960,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 14h, 20h50"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12062,9 +10976,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VOST 16h30, 18h20"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12080,9 +10992,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 17h30"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12098,9 +11008,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 20h40"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12372,9 +11280,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h30, 16h, 18h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-09"
@@ -12390,9 +11296,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 14h15, 16h, 17h15, 18h30, 20h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-10"
@@ -12408,9 +11312,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h, 15h15, 17h40, 18h55"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-30"
@@ -12426,9 +11328,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h, 15h25, 20h, 22h05"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12444,9 +11344,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h, 17h30, 19h45, 21h30"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12462,9 +11360,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h, 20h45, 22h10"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-30"
@@ -12480,9 +11376,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h15, 16h30, 19h15, 21h"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12498,9 +11392,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h15, 15h30, 19h55"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12516,9 +11408,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 13h30, 15h30, 16h30, 17h40, 20h45"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12534,9 +11424,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 14h, 14h30, 15h, 16h05, 17h05, 18h10, 19h, 20h15, 22h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-30"
@@ -12552,9 +11440,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 18h"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12570,9 +11456,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 20h15, 21h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-05"
@@ -12588,9 +11472,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 22h15"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-11-28"
@@ -12766,9 +11648,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 17h20, 19h40"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-10"
@@ -12784,9 +11664,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 17h30"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-05"
@@ -12802,9 +11680,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 17h40, 20h"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-05"
@@ -12820,9 +11696,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-12": "VF 19h50"
-   },
+   "seances": {},
    "start": "2026-12-12",
    "end": "2026-12-15",
    "added": "2026-12-08"
@@ -13084,62 +11958,6 @@
    "added": "2026-12-06"
   },
   {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Concert de compositions originales",
-   "venue": "Saint-Cassien",
-   "town": "Saint-Cassien",
-   "description": "Concert de compositions originales à Saint-Cassien.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-de-compositions-originales/",
-   "time": "20h30",
-   "distance_km": 25,
-   "price": "10 €",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël de l'ALV Basket",
-   "venue": "Voiron",
-   "town": "Voiron",
-   "description": "Marché de Noël organisé par le club ALV Basket.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/marche-de-noel-alv-basket/",
-   "time": "9h30",
-   "distance_km": 22,
-   "price": "Gratuit",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Marché de Noël à Saint-Blaise-du-Buis",
-   "venue": "Saint-Blaise-du-Buis",
-   "town": "Saint-Blaise-du-Buis",
-   "description": "Marché de Noël du village de Saint-Blaise-du-Buis.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/marche-de-noel-a-saint-blaise-du-buis/",
-   "time": "10h",
-   "distance_km": 27,
-   "price": "Gratuit",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "MégaBrunch de Noël",
-   "venue": "Bilieu",
-   "town": "Bilieu",
-   "description": "Grand brunch de Noël avec surprise, sur réservation.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/megabrunch-de-noel-1-3-with-surprise/",
-   "time": "11h30",
-   "distance_km": 32,
-   "price": "27 €",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-12"
-  },
-  {
    "category": "autre",
    "start": "2027-03-14",
    "title": "Bourse et exposition Lego",
@@ -13150,63 +11968,6 @@
    "distance_km": 25,
    "price": "inconnu",
    "source": "Brocabrac",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Soirée de soutien : Boum de l'hiver du SDD",
-   "venue": "La Bifurk",
-   "town": "Grenoble",
-   "description": "Soirée festive de soutien, boum d'hiver à La Bifurk.",
-   "url": "https://allevents.in/grenoble/soirée-de-soutien-boum-de-lhiver-du-sdd/200030494997612",
-   "time": "18h30",
-   "distance_km": 0,
-   "price": "inconnu",
-   "source": "AllEvents",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "L'Odyssée, chapitre II : Le monde souterrain – Le Drak-Art invite Insomnium",
-   "venue": "Le Drak-Art",
-   "town": "Grenoble",
-   "description": "Nuit électronique au Drak-Art avec le collectif Insomnium, jusqu'à 5h45.",
-   "url": "https://allevents.in/grenoble/lodyssÉe-chapitre-ii-le-monde-souterrain-le-drak-art-invite-insomnium/200031148084330",
-   "time": "23h59",
-   "distance_km": 0,
-   "price": "inconnu",
-   "source": "AllEvents",
-   "genre": "Électro",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-12",
-   "title": "Marché de Noël #5 de Bernin",
-   "venue": "Place de la Bascule",
-   "town": "Bernin",
-   "description": "Cinquième marché de Noël de Bernin, place de la Bascule.",
-   "url": "https://allevents.in/grenoble/marché-de-noël-5/200031187196404",
-   "time": "10h30-17h30",
-   "distance_km": 15,
-   "price": "inconnu",
-   "source": "AllEvents",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Zantal",
-   "venue": "Le Chalet",
-   "town": "Villard-de-Lans",
-   "description": "Musique live avec Zantal au Chalet de Villard-de-Lans.",
-   "url": "https://allevents.in/grenoble/musique-live-avec-zantal/200031264507514",
-   "time": "20h30",
-   "distance_km": 25,
-   "price": "inconnu",
-   "source": "AllEvents",
    "added": "2026-12-12"
   },
   {
@@ -13221,21 +11982,6 @@
    "distance_km": 0,
    "price": "inconnu",
    "source": "Eventbrite",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-13",
-   "title": "Big Band de Fontaine invite David Patrois et Pierre Marcault",
-   "venue": "La Source",
-   "town": "Fontaine",
-   "description": "Le Big Band de Fontaine joue un jazz aux rythmes africains, avec deux percussionnistes invités.",
-   "url": "https://www.jds.fr/grenoble/concerts/jazz/concert-jazz-du-big-band-de-fontaine-a-la-source-1886276_A",
-   "time": "20h",
-   "distance_km": 4,
-   "price": "9 à 16 €",
-   "source": "JDS",
-   "genre": "Jazz",
    "added": "2026-12-12"
   },
   {
@@ -13345,20 +12091,6 @@
    "added": "2026-12-12"
   },
   {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Fanfares, orchestre et sapins vivants dans les rues de Grenoble",
-   "venue": "Rues piétonnes du centre-ville",
-   "town": "Grenoble",
-   "description": "Animation de Noël en plein air : deux fanfares et des sapins vivants déambulant dans les rues piétonnes.",
-   "url": "https://www.jds.fr/grenoble/manifestations/fanfares-orchestre-et-sapins-vivants-dans-les-rues-de-grenoble-1886275_A",
-   "time": "14h30-17h30",
-   "distance_km": 0,
-   "price": "Gratuit",
-   "source": "JDS Grenoble",
-   "added": "2026-12-12"
-  },
-  {
    "category": "concert",
    "start": "2027-03-13",
    "title": "More Women On Tour : Acid Gras + Monika + Merces",
@@ -13416,64 +12148,6 @@
    "added": "2026-12-12"
   },
   {
-   "category": "concert",
-   "start": "2026-12-12",
-   "title": "Frédéric Fromet avec 1ère partie",
-   "venue": "Voreppe",
-   "town": "Voreppe",
-   "description": "Les chansons satiriques de Frédéric Fromet, chroniqueur de France Inter, précédées d'une première partie.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-frederic-fromet-avec-1ere-partie/",
-   "time": "20h",
-   "distance_km": 14,
-   "price": "à partir de 14 €",
-   "source": "Office de tourisme du Pays voironnais",
-   "genre": "Chanson humoristique",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-12",
-   "title": "Bienvenue au bel automne",
-   "venue": "Rives",
-   "town": "Rives",
-   "description": "Pièce de théâtre jouée dans le cadre des Originales Rencontres Théâtrales de la Fure.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/theatre-bienvenue-au-bel-automne/",
-   "time": "20h30",
-   "distance_km": 25,
-   "price": "à partir de 10 €",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-13",
-   "title": "Feydeau chambre 21",
-   "venue": "Rives",
-   "town": "Rives",
-   "description": "Comédie autour de Feydeau, dans le cadre des Originales Rencontres Théâtrales de la Fure.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/theatre-feydeau-chambre-21/",
-   "time": "15h",
-   "distance_km": 25,
-   "price": "à partir de 10 €",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-13",
-   "title": "Session Celtique",
-   "venue": "Tullins",
-   "town": "Tullins",
-   "description": "Session de musique celtique ouverte, en libre accès.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/session-celtique/",
-   "time": "17h",
-   "distance_km": 22,
-   "price": "Gratuit",
-   "source": "Office de tourisme du Pays voironnais",
-   "genre": "Musique celtique",
-   "added": "2026-12-12"
-  },
-  {
    "category": "sport",
    "start": "2027-03-14",
    "title": "Tronche Meylan - Flammes Carolo (LFB)",
@@ -13486,6 +12160,35 @@
    "source": "JDS",
    "genre": "Basket",
    "added": "2026-12-12"
+  },
+  {
+   "category": "concert",
+   "start": "2027-12-16",
+   "title": "Noëmi Waysfeld chante Barbara",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "description": "Noëmi Waysfeld reprend les grandes chansons de Barbara avec orchestre.",
+   "url": "https://www.summum-grenoble.com/evenements/noemi-waysfeld-chante-barbara/",
+   "time": "20h",
+   "distance_km": 0,
+   "price": "36,55 à 39,58 €",
+   "source": "Summum",
+   "genre": "Chanson",
+   "added": "2026-12-14"
+  },
+  {
+   "category": "spectacle",
+   "start": "2027-02-16",
+   "title": "Hip Hop Never Stop : Battle universitaire",
+   "venue": "EVE (Espace Vie Étudiante)",
+   "town": "Saint-Martin-d'Hères",
+   "description": "Battle de danse hip-hop étudiant (1VS1 Break et All Style), Johnson au micro, DJ Heyoka, puis DJ set.",
+   "url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-battle-universitaire-%f0%9f%94%a5-eve-campus-universitaire-smh/",
+   "time": "19h30",
+   "distance_km": 4,
+   "price": "Gratuit",
+   "source": "Ville de Saint-Martin-d'Hères (Heure Bleue)",
+   "added": "2026-12-14"
   }
  ]
 }
