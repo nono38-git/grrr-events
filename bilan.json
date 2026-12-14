@@ -1,14 +1,14 @@
 {
-"updated": "2026-12-14T02:44:07Z",
+"updated": "2026-12-14T03:33:24Z",
 "jour": "2026-12-14",
 "avant": 913,
-"apres": 829,
+"apres": 844,
 "categories": [
 {
 "cat": "concert",
 "avant": 307,
-"apres": 288,
-"plus": 1,
+"apres": 291,
+"plus": 4,
 "moins": 20
 },
 {
@@ -21,8 +21,8 @@
 {
 "cat": "autre",
 "avant": 136,
-"apres": 90,
-"plus": 0,
+"apres": 92,
+"plus": 2,
 "moins": 46
 },
 {
@@ -49,13 +49,43 @@
 {
 "cat": "cinema",
 "avant": 85,
-"apres": 85,
-"plus": 0,
-"moins": 0
+"apres": 95,
+"plus": 22,
+"moins": 12
 }
 ],
 "alerte": [],
 "ajouts": [
+{
+"category": "concert",
+"title": "Drum & Bass Xmas Party w/ Aphrodite",
+"start": "2026-12-18",
+"time": "23h",
+"venue": "Le Drak-Art",
+"town": "Grenoble",
+"genre": "Électro",
+"url": "https://allevents.in/grenoble/drum-and-bass-xmas-party-w-aphrodite-and-more/200031136397053"
+},
+{
+"category": "concert",
+"title": "Sound System Therapy #24 : Nick Manasseh / Woodblocks Sound",
+"start": "2026-12-18",
+"time": "18h",
+"venue": "EVE (Espace Vie Étudiante)",
+"town": "Saint-Martin-d'Hères",
+"genre": "Reggae",
+"url": "https://allevents.in/grenoble/sound-system-therapy-24-nick-manasseh-woodblocks-sound/200031150515335"
+},
+{
+"category": "concert",
+"title": "Hyro The Hero + Face 2 Fake + Felo Skurt",
+"start": "2027-02-19",
+"time": "20h",
+"venue": "L'Ampérage",
+"town": "Grenoble",
+"genre": "Metal",
+"url": "https://shotgun.live/en/events/hyro-the-hero-face-2-fake-felo-skurt"
+},
 {
 "category": "concert",
 "title": "Noëmi Waysfeld chante Barbara",
@@ -76,6 +106,247 @@
 "town": "Saint-Martin-d'Hères",
 "price": "Gratuit",
 "url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-battle-universitaire-%f0%9f%94%a5-eve-campus-universitaire-smh/"
+},
+{
+"category": "autre",
+"title": "Vente de documents de la bibliothèque",
+"start": "2026-12-16",
+"end": "2026-12-19",
+"time": "aux heures d'ouverture (mer. 10h-12h et 14h-18h)",
+"venue": "Bibliothèque-ludothèque (La Pléiade)",
+"town": "Tullins",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/vente-de-documents/"
+},
+{
+"category": "autre",
+"title": "Le Marché Flaubert fête Noël",
+"start": "2026-12-18",
+"time": "16h",
+"venue": "La Bifurk",
+"town": "Grenoble",
+"url": "https://allevents.in/grenoble/le-marché-flaubert-fête-noël/200031137441453"
+},
+{
+"category": "cinema",
+"title": "15/18",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+},
+{
+"category": "cinema",
+"title": "15/18",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Astérix - Le Royaume de Nubie",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Animation, aventure, comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Casino Royale",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Action, Espionnage, Thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "Changer l'eau des fleurs",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Hunger Games : Lever de soleil sur la moisson",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Action, aventure, drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Il faut brûler Maman",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "Il faut brûler Maman",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "La libertad doble",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "PASSr'L Le Mail",
+"town": "Voiron",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
+},
+{
+"category": "cinema",
+"title": "Le Noël d'Ernest et Célestine",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "PASSr'L Le Mail",
+"town": "Voiron",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
+},
+{
+"category": "cinema",
+"title": "Le Père noël est une ordure",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "Le lac des cygnes (Opéra de Paris)",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Ballet",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Moulin",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Drame, Historique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Nina Roza",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Notre salut",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Drame, Historique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Papa où t'es ?",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Quelques mots d'amour",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Comédie dramatique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "Spider-Man: \"Brand New\" Brand New Day",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Action, Aventure, Science-fiction",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "Trop chaud ! Le combat des Aînées pour le climat",
+"start": "2026-12-14",
+"end": "2026-12-15",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
 }
 ],
 "retires": [
@@ -97,6 +368,126 @@
 "town": "Grenoble",
 "genre": "Formation",
 "url": "https://www.la-belle-electrique.com/fr/agenda/cuvee-grenobloise-regime-intermittence"
+},
+{
+"category": "cinema",
+"title": "15/18",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Camembert",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Ce qui nous mène à toi",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Club Kid",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Comédie dramatique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Congo Boy",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Karma",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Drame, Thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Le Corset",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Animation, Famille",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Le Merveilleux hiver de Tom le chat",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Le Noël d'Ernest et Célestine",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Malika",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Biopic",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Spider-Man: Brand New Day",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Action, Aventure, Science-fiction",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+},
+{
+"category": "cinema",
+"title": "À la poursuite de l'Affreunard",
+"start": "2026-12-12",
+"end": "2026-12-15",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Animation, Famille",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
 }
 ],
 "passes": [
@@ -930,7 +1321,12 @@
 ],
 "fusions": [],
 "notes": [
-"Publication partielle : quota de lecture atteint à 3h42, la suite est relue après l'attente."
+"Retirés à la main : « Cuvée grenobloise » du 26/01 à la Belle Électrique (formation professionnelle) et « Silence dans la cour » du 03/02 à L'Amphithéâtre (dès 8 ans).",
+"Pas d'annulation dans les 7 jours. Annulés sur le site du Summum (déjà absents) : RFM Party 80, Putain de Renaud, Flashdance. Non ajoutés : Bach Oratorio de Noël à la MC2 (chœur), 200 Voix pour Goldman et 500 Voix pour Johnny (chœurs), Aldebert Enfantillages (jeune public), Eros Ramazzotti (dates contradictoires), Soirée techno du Minimistant (pas de fiche).",
+"Corrections : Zaoui (17/12) avec Nava en 1re partie ; Chinese Man Records pour Independent Music Live (23/04) ; Mosimann 45 € ; Festival des cabanes gratuit, 13h30.",
+"À vérifier : Cyrano (13/03), Don Quichotte (25/03) et Marine (20/11/2027) toujours absents du site du Summum (à retirer le 31/12 s'ils n'y sont pas) ; Alex Di Mambro et Marc Rougé absents du site de L'Ilyade ; Sacré Trail des Collines 13 ou 14/03 ; fin de l'expo Alpins (31/12/2026 ou 01/01/2028 selon Echosciences).",
+"Cinéma : Méliès et Le Club à jour (14/12, horaires du jour) ; Pathé Grenoble, Pathé Échirolles, La Nef, PASSr'L x2 et Espace Aragon au 13/12 (films gardés, horaires vides) ; Mégarama vide.",
+"DATAtourisme : 8 fiches, toutes déjà présentes. Plusieurs pages (JDS, fest.fr, Shotgun p.2, Songkick La Source) servies en copies anciennes par l'outil de lecture. Refus de quota comptés approximativement."
 ],
 "doublons_main": [],
 "doublons_possibles": [
@@ -938,38 +1334,38 @@
 ],
 "synchro": {
 "debut": "2026-12-14T03:37:44+01:00",
-"fin": "2026-12-14T02:44:12.662827+00:00",
-"duree_min": 6,
-"pages_lues": 104,
-"refus": 3,
+"fin": "2026-12-14T03:33:38.434102+00:00",
+"duree_min": 56,
+"pages_lues": 187,
+"refus": 71,
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 33
+"pages": 34
 },
 {
 "type": "fest.fr",
-"pages": 14
+"pages": 31
 },
 {
 "type": "JDS",
-"pages": 23
+"pages": 25
 },
 {
 "type": "activités",
-"pages": 0
+"pages": 21
 },
 {
 "type": "sport",
-"pages": 0
+"pages": 16
 },
 {
 "type": "agendas concerts",
-"pages": 18
+"pages": 20
 },
 {
 "type": "cinéma",
-"pages": 0
+"pages": 9
 },
 {
 "type": "Fnac",
@@ -977,49 +1373,62 @@
 },
 {
 "type": "Voironnais",
-"pages": 0
+"pages": 9
 },
 {
 "type": "fiches",
-"pages": 16
+"pages": 22
 }
 ],
 "quota": {
 "atteint": true,
 "heure": "2026-12-14T03:42:28+01:00",
 "publication_partielle": "2026-12-14T03:43:55+01:00",
-"relues": [],
+"reprise": "2026-12-14T03:54:00+01:00",
+"attente_min": 12,
+"relues": [
+"JDS rap",
+"fest.fr spectacles, conférences, fêtes, expositions et 10 communes",
+"Shotgun p.5 et fiche Hyro The Hero",
+"Le Grand Angle (Mapado, JDS, Songkick)",
+"Office de tourisme du Pays voironnais (9 pages)",
+"fest.fr Voiron",
+"Salons, Noël, brocantes, AllEvents, Eventbrite, Echosciences, musées",
+"Sport (15 pages)",
+"Cinéma (9 pages)"
+],
 "non_lues": [
-"fest.fr par catégorie et par commune, Fnac Spectacles, Shotgun p.5, JDS rap, Le Grand Angle, Voironnais, salons, activités, sport, cinéma (en attente du quota)"
+"Fnac Spectacles Grenoble et Voiron (robots.txt inaccessible)",
+"La Vence Scène (erreur)"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 104,
+"pages_lues": 187,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.34,
-"par_mois": 1.46
+"par_maj": 0.6,
+"par_mois": 2.62
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 4.15,
-"par_mois": 17.98
+"par_maj": 7.47,
+"par_mois": 32.33
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 8.3,
-"par_mois": 35.96
+"par_maj": 14.93,
+"par_mois": 64.65
 }
 ],
-"prudence_haiku_mois": 2.92,
-"kit_tel_quel_haiku_maj": 3.95,
+"prudence_haiku_mois": 5.24,
+"kit_tel_quel_haiku_maj": 7.11,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
