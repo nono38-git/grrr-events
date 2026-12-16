@@ -3472,7 +3472,8 @@
    "url": "https://www.summum-grenoble.com/evenements/hubert-felix-thiefaine/",
    "source": "Summum",
    "time": "18h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Chanson rock"
   },
   {
    "category": "autre",
@@ -3736,7 +3737,8 @@
    "url": "https://www.summum-grenoble.com/evenements/hiba-tawaji-invite-ibrahim-maalouf/",
    "source": "Summum",
    "time": "20h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Pop / Jazz"
   },
   {
    "category": "concert",
@@ -4132,7 +4134,8 @@
    "url": "https://www.summum-grenoble.com/evenements/deluxe/",
    "source": "Summum",
    "time": "20h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Funk"
   },
   {
    "category": "spectacle",
@@ -5526,7 +5529,8 @@
    "url": "https://www.summum-grenoble.com/evenements/disco-inferno/",
    "source": "Summum",
    "added": "2026-11-30",
-   "time": "20h"
+   "time": "20h",
+   "genre": "Comédie musicale disco"
   },
   {
    "category": "spectacle",
@@ -5970,7 +5974,8 @@
    "url": "https://www.summum-grenoble.com/evenements/meute/",
    "source": "Summum",
    "time": "20h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Techno"
   },
   {
    "category": "autre",
@@ -6870,7 +6875,8 @@
    "url": "https://www.summum-grenoble.com/evenements/eddy-de-pretto/",
    "source": "Summum",
    "added": "2026-11-28",
-   "time": "20h"
+   "time": "20h",
+   "genre": "Chanson"
   },
   {
    "category": "concert",
@@ -6987,7 +6993,8 @@
    "price": "40 à 72 €",
    "url": "https://www.summum-grenoble.com/evenements/christophe-willem/",
    "source": "Summum",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Pop"
   },
   {
    "category": "concert",
@@ -7134,7 +7141,8 @@
    "price": "49 à 69 €",
    "url": "https://www.summum-grenoble.com/evenements/les-annees-80/",
    "source": "Summum",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Pop années 80"
   },
   {
    "category": "concert",

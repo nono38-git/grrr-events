@@ -1,4 +1,5 @@
 <!doctype html><html lang="fr"><head><meta charset=utf-8><meta name="color-scheme" content="light dark"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Grrr Events</title>
+<meta name="claude:search" content="Agenda culturel des sorties autour de Grenoble : concerts, spectacles, expositions, cinéma, sport et salons, classés par jour. On filtre par catégorie, date, lieu ou style de musique et on cherche un artiste ou une salle. Look pop art et bande dessinée sur fond menthe, avec montagnes et bulles de téléphérique.">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
@@ -324,6 +325,15 @@ body{background:#86e8c8 radial-gradient(#5fd3ad 24%,transparent 25%) 0 0/13px 13
 .chips .chip.all{justify-self:stretch;justify-content:center;white-space:nowrap;font:400 15px var(--display);letter-spacing:.06em;color:#111;background:#fff27a;border:2.5px solid #111;border-radius:999px;box-shadow:3px 3px 0 #111;padding:5px 8px 3px;cursor:pointer;transform:rotate(-1deg)}
 .chips .chip.all:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
 .search-info{margin:-4px 2px 0;font:800 13px var(--body);color:#111}
+/* Styles de musique proposés sous la recherche (demande d'Ad, 16/12/2026) : visibles quand on touche la barre, une ligne qui défile */
+.q-styles{display:flex;gap:7px;align-items:center;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px 2px 6px;margin:-2px 0 0}
+.q-styles[hidden]{display:none}
+.q-styles::-webkit-scrollbar{display:none}
+.q-styles .t{flex:none;font:800 13px var(--body);color:#111;white-space:nowrap}
+.q-styles button{flex:none;white-space:nowrap;font:800 13px var(--body);color:#111;background:#fff27a;border:2px solid #111;border-radius:999px;box-shadow:2px 2px 0 #111;padding:2px 10px;cursor:pointer}
+.q-styles button .n{font-weight:700;opacity:.7;margin-left:4px}
+.q-styles button:active{transform:translate(2px,2px);box-shadow:0 0 0 #111}
+html.pc .q-styles{width:100%;max-width:760px;margin-left:auto;margin-right:auto;box-sizing:border-box}
 /* Coups de cœur (demande d'Ad, 05/12/2026) : cœur sur chaque vignette, filtre entre NEW et Tout sélectionner, les 3 sur une seule ligne */
 .chips .trio{grid-column:1/-1;display:flex;gap:7px;align-items:stretch;min-width:0;max-width:100%}
 .chips .trio .chip{flex:1 1 0;min-width:0;padding-left:5px;padding-right:5px;white-space:nowrap}
@@ -470,7 +480,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
           <li><b>Sport</b> : matchs à domicile (GF38, FC Grenoble, Brûleurs de Loups…), courses et compétitions ouvertes au public.</li>
           <li><b>Cinéma</b> : le programme des salles autour de Grenoble.</li>
           <li><b>Salons</b> : tous les salons et foires, grand public, professionnels et étudiants.</li>
-          <li><b>Activités diverses</b> : tout le reste (conférences, ateliers et visites pour adultes, marchés, brocantes, fêtes, festivals, soirées jeux, dégustations, balades, bals, lectures…).</li>
+          <li><b>Divers</b> : tout le reste (conférences, ateliers et visites pour adultes, marchés, brocantes, fêtes, festivals, soirées jeux, dégustations, balades, bals, lectures…).</li>
         </ul>
         <h4>Jamais dans l'agenda</h4>
         <ul class="no">
@@ -482,7 +492,8 @@ input,select,textarea,button,details,dialog{color-scheme:light}
       <section class="fam">
         <h3 class="fam-t">🔎 Recherche et filtres</h3>
         <ul>
-          <li><b>Recherche</b> : un artiste, une salle, une ville, un style… dans tous les événements (accents et majuscules inutiles).</li>
+          <li><b>Recherche</b> : un artiste, une salle, une ville, un style… dans tous les événements (accents et majuscules inutiles). Chaque mot tapé doit commencer un mot de l'événement.</li>
+          <li><b>🎵 Styles de musique</b> : touchez la barre de recherche, la ligne « Styles » apparaît dessous avec le nombre de concerts de chaque style (faites-la glisser pour tout voir) ; touchez un style pour afficher ses concerts. On peut aussi taper le style : « classique » trouve aussi baroque, symphonique, opéra ; « électro » trouve techno, house, DJ ; « rap » trouve hip-hop ; « monde » trouve afro, klezmer… Les concerts dont le style n'est pas connu n'apparaissent pas.</li>
           <li><b>Catégories</b> : touchez une ou plusieurs pastilles. Les nombres tiennent compte des autres filtres.</li>
           <li><b>NEW !</b> : seulement les nouveautés des 7 derniers jours.</li>
           <li><b>♥ Coup de cœur</b> : seulement les événements mis de côté avec le cœur.</li>
@@ -559,9 +570,10 @@ input,select,textarea,button,details,dialog{color-scheme:light}
 
 <div class="bar"><div class="wrap">
   <div class="search" role="search">
-    <input type="search" id="q" placeholder="Rechercher : artiste, salle, ville…" aria-label="Rechercher dans tous les événements" autocomplete="off" enterkeyhint="search">
+    <input type="search" id="q" placeholder="Rechercher : artiste, salle, ville, style…" aria-label="Rechercher dans tous les événements" autocomplete="off" enterkeyhint="search">
     <button type="button" id="q-clear" aria-label="Effacer la recherche" hidden>✕</button>
   </div>
+  <div class="q-styles" id="q-styles" role="group" aria-label="Styles de musique" hidden></div>
   <p class="search-info" id="q-info" hidden></p>
   <div class="chips" id="chips" role="group" aria-label="Catégories"></div>
   <div class="row dates"><div class="seg" id="dates" role="group" aria-label="Dates">
@@ -590,7 +602,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
 <script>
 const CATS = {
   concert:    { label: "Concerts", color: "--c-concert" },
-  autre:      { label: "Activités diverses", tag: "Activité", color: "--c-autre" },
+  autre:      { label: "Divers", tag: "Divers", color: "--c-autre" },
   sport:      { label: "Sport", tag: "Sport", color: "--c-sport" },
   exposition: { label: "Expositions", color: "--c-expo" },
   cinema:     { label: "Cinéma", color: "--c-cinema" },
@@ -874,8 +886,48 @@ document.body.appendChild($("lieu-panel"));   // panneau plein écran au-dessus 
 document.addEventListener("click", ev => { if (!ev.target.closest(".lieu-row, .lieu-panel")) lieuOpen(false); });
 document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !$("lieu-panel").hidden) lieuOpen(false); });
 // Recherche générale : titre, artiste, lieu, ville, description, genre, prix, source, catégorie ; sans accents ni majuscules, tous les mots doivent être présents
-const fold = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’']/g, " ");
-const qWords = () => fold($("q").value).split(/[^a-z0-9€]+/).filter(Boolean);
+// Depuis le 16/12/2026 (demande d'Ad) : chaque mot doit COMMENCER un mot de l'événement (« rap » ne trouve plus « trapèze »),
+// et un style de musique trouve aussi ses styles voisins (« classique » trouve Baroque, Symphonique, Opéra… ; « électro » trouve Techno, House…).
+const fold = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[’']/g, " ");
+// Familles de styles : nom affiché, mot mis dans la recherche quand on touche le style, mots reconnus, styles d'événement correspondants
+const STYLES = [
+  { name: "Rock", q: "rock", keys: ["rock"], rx: /rock|punk|grunge|garage|stoner/ },
+  { name: "Pop", q: "pop", keys: ["pop"], rx: /pop/ },
+  { name: "Chanson", q: "chanson", keys: ["chanson", "variete"], rx: /chanson|variete/ },
+  { name: "Jazz", q: "jazz", keys: ["jazz", "swing", "manouche"], rx: /jazz|swing|manouche|bebop|big band/ },
+  { name: "Blues", q: "blues", keys: ["blues"], rx: /blues/ },
+  { name: "Soul / Funk", q: "funk", keys: ["soul", "funk", "rnb", "disco", "groove"], rx: /soul|funk|r ?n ?b|disco|groove|motown/ },
+  { name: "Électro", q: "electro", keys: ["electro", "techno", "tekno", "house", "trance", "dj", "clubbing"], rx: /electr|techno|tekno|house|trance|\bdj\b|hardcore|drum|dubstep|bass music/ },
+  { name: "Rap / Hip-hop", q: "rap", keys: ["rap", "hiphop"], rx: /\brap\b|hip ?hop|afrotrap|drill/ },
+  { name: "Metal", q: "metal", keys: ["metal", "hardrock"], rx: /metal|hard ?rock|indus/ },
+  { name: "Punk", q: "punk", keys: ["punk"], rx: /punk/ },
+  { name: "Reggae", q: "reggae", keys: ["reggae", "ska", "dub"], rx: /reggae|\bska\b|\bdub\b|rocksteady/ },
+  { name: "Classique", q: "classique", keys: ["classique", "baroque", "symphonique", "opera", "lyrique", "orchestre"], rx: /classique|baroque|symphon|chambre|opera|lyrique|orchestr|requiem|oratorio/ },
+  { name: "Musiques du monde", q: "monde", keys: ["monde", "world", "afro", "latino"], rx: /monde|world|afro|maqam|klezmer|cumbia|latin|salsa|flamenco|fado|celt|orient|bresil/ },
+  { name: "Folk / Trad", q: "folk", keys: ["folk", "trad", "country"], rx: /folk|\btrad|country|bluegrass/ },
+  { name: "Hommages", q: "hommage", keys: ["hommage", "tribute", "reprise", "reprises", "cover"], rx: /hommage|tribute|reprise|cover/ },
+  { name: "Comédie musicale", q: "comedie musicale", keys: [], rx: /comedie musicale|theatre musical|musical/ },
+];
+// Expressions de plusieurs mots ramenées à un seul mot (« musique classique » -> « classique », « hip hop » -> « hiphop »…)
+const PHRASES = [
+  [/\bmusiques? (du|de|des) monde\b/g, "monde"], [/\bworld music\b/g, "world"],
+  [/\bmusiques? (electroniques?|electro)\b/g, "electro"], [/\belectroniques?\b/g, "electro"],
+  [/\bmusiques? classiques?\b/g, "classique"], [/\bhip hop\b/g, "hiphop"], [/\bhard rock\b/g, "hardrock"],
+  [/\br ?n ?b\b/g, "rnb"], [/\brock n roll\b/g, "rock"],
+];
+const FILLER = new Set(["musique", "musiques", "style", "styles", "genre"]);
+function qWords() {
+  let q = " " + fold($("q").value).replace(/[^a-z0-9€]+/g, " ") + " ";
+  for (const [rx, to] of PHRASES) q = q.replace(rx, to);
+  const w = q.split(" ").filter(Boolean);
+  const kept = w.filter(x => !FILLER.has(x));
+  return kept.length ? kept : w;   // « musique » seul reste cherché tel quel
+}
+// Style reconnu pour un mot tapé (le début du mot suffit à partir de 3 lettres : « clas » -> Classique)
+function styleFor(w) {
+  if (w.length < 2) return null;
+  return STYLES.find(st => st.keys.some(k => k === w || (w.length >= 3 && k.startsWith(w)))) || null;
+}
 const hayCache = new WeakMap();
 function matchQ(e, words) {
   let h = hayCache.get(e);
@@ -884,12 +936,42 @@ function matchQ(e, words) {
     h = " " + fold([e.title, e.venue, e.town, e.description, e.genre, e.price, e.source, sourceName(e), c.label, c.tag, e.time].join(" ")).replace(/[^a-z0-9€]+/g, " ") + " ";
     hayCache.set(e, h);
   }
-  return words.every(w => h.includes(w));
+  const g = e.category === "concert" && e.genre ? fold(e.genre).replace(/[^a-z0-9]+/g, " ") : "";
+  return words.every(w => {
+    if (h.includes(" " + w)) return true;
+    const st = g && styleFor(w);
+    return !!st && st.rx.test(g);
+  });
 }
+// Rangée « Styles » sous la recherche : les styles des concerts à venir, avec leur nombre ; filtrée par ce qui est tapé
+function renderStyles() {
+  const box = $("q-styles");
+  if (document.activeElement !== $("q") || !data.events.length) { box.hidden = true; return; }
+  const typed = fold($("q").value).replace(/[^a-z0-9]+/g, " ").trim();
+  const n = new Map();
+  for (const e of data.events) {
+    if (e.category !== "concert" || !e.genre || !inScope(e)) continue;
+    const g = fold(e.genre).replace(/[^a-z0-9]+/g, " ");
+    for (const st of STYLES) if (st.rx.test(g)) n.set(st, (n.get(st) || 0) + 1);
+  }
+  const list = STYLES.filter(st => n.get(st) && (!typed || fold(st.name).replace(/[^a-z0-9]+/g, " ").startsWith(typed) || st.keys.some(k => k.startsWith(typed.replace(/ /g, "")))))
+    .sort((a, b) => n.get(b) - n.get(a));
+  if (!list.length || STYLES.some(st => st.q === typed)) { box.hidden = true; return; }
+  box.innerHTML = `<span class="t">🎵 Styles :</span>` + list.map(st => `<button type="button" data-q="${esc(st.q)}">${esc(st.name)}<span class="n">${n.get(st)}</span></button>`).join("");
+  box.hidden = false;
+}
+$("q-styles").addEventListener("pointerdown", ev => ev.preventDefault());   // garder le clavier ouvert le temps du choix
+$("q-styles").addEventListener("click", ev => {
+  const b = ev.target.closest("button[data-q]"); if (!b) return;
+  $("q").value = b.dataset.q; $("q-clear").hidden = false;
+  $("q-styles").hidden = true; $("q").blur(); render();
+});
+$("q").addEventListener("focus", renderStyles);
+$("q").addEventListener("blur", () => setTimeout(() => { if (document.activeElement !== $("q")) $("q-styles").hidden = true; }, 150));
 let qTimer = 0;
-$("q").addEventListener("input", () => { $("q-clear").hidden = !$("q").value; clearTimeout(qTimer); qTimer = setTimeout(render, 120); });
+$("q").addEventListener("input", () => { $("q-clear").hidden = !$("q").value; renderStyles(); clearTimeout(qTimer); qTimer = setTimeout(render, 120); });
 $("q").addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); $("q").blur(); } if (ev.key === "Escape") { $("q").value = ""; $("q-clear").hidden = true; render(); } });
-$("q-clear").addEventListener("click", () => { $("q").value = ""; $("q-clear").hidden = true; render(); $("q").focus(); });
+$("q-clear").addEventListener("click", () => { $("q").value = ""; $("q-clear").hidden = true; render(); $("q").focus(); renderStyles(); });
 $("dates").querySelectorAll(".chip").forEach(b => b.onclick = () => {
   when = when === b.dataset.w ? "" : b.dataset.w;
   $("dates").querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.w === when));
