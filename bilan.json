@@ -1,28 +1,28 @@
 {
-"updated": "2026-12-16T02:44:21Z",
+"updated": "2026-12-16T03:47:47Z",
 "jour": "2026-12-16",
 "avant": 844,
-"apres": 836,
+"apres": 856,
 "categories": [
 {
 "cat": "concert",
 "avant": 291,
-"apres": 294,
-"plus": 5,
+"apres": 308,
+"plus": 19,
 "moins": 2
 },
 {
 "cat": "spectacle",
 "avant": 254,
-"apres": 253,
-"plus": 1,
+"apres": 254,
+"plus": 2,
 "moins": 2
 },
 {
 "cat": "autre",
 "avant": 92,
-"apres": 84,
-"plus": 0,
+"apres": 89,
+"plus": 5,
 "moins": 8
 },
 {
@@ -69,13 +69,46 @@
 "ajouts": [
 {
 "category": "concert",
+"title": "128 BPM - Let There Be House (DJ set house)",
+"start": "2026-12-18",
+"time": "20h30",
+"venue": "Le Trankilou",
+"town": "Grenoble",
+"genre": "Électro",
+"price": "Prix libre",
+"url": "https://allevents.in/grenoble/128-bpm-let-there-be-house-⌜dj-set-house⌟/200031143953030"
+},
+{
+"category": "concert",
 "title": "Les banquets sauvages de Noël avec concert intimiste",
 "start": "2026-12-18",
 "time": "19h",
-"venue": "Bilieu",
+"venue": "Le Café des Eaux Sauvages",
 "town": "Bilieu",
 "price": "à partir de 35 €",
 "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-banquets-sauvages-de-noel-avec-concert-intimiste/"
+},
+{
+"category": "concert",
+"title": "Soirée techno : Cefyu Wizeucy + Paullisaak + Bark",
+"start": "2026-12-18",
+"time": "20h",
+"venue": "Minimistant",
+"town": "Grenoble",
+"genre": "Électro",
+"price": "Gratuit",
+"url": "https://allevents.in/grenoble/soirée-techno-3-artistes-3-univers-techno/200031190912917"
+},
+{
+"category": "concert",
+"title": "Apéromix Subzero Frequency : core, tekno, tribe",
+"start": "2026-12-19",
+"time": "20h",
+"venue": "Le Jungle Café",
+"town": "Grenoble",
+"genre": "Électro",
+"price": "Gratuit",
+"url": "https://allevents.in/grenoble/apéromix-subzero-frquency-core-tekno-tribe/200031235602300"
 },
 {
 "category": "concert",
@@ -90,6 +123,16 @@
 },
 {
 "category": "concert",
+"title": "Big Band de Fontaine",
+"start": "2027-02-05",
+"time": "20h30",
+"venue": "Salle Edmond-Vigne",
+"town": "Fontaine",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/big-band-de-fontaine/"
+},
+{
+"category": "concert",
 "title": "La Face B : Mac Gyver SHP + Marius + Jolie Perspective",
 "start": "2027-02-06",
 "time": "20h",
@@ -98,6 +141,16 @@
 "genre": "Électro",
 "price": "14 à 19 €",
 "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-mac-gyver-shp"
+},
+{
+"category": "concert",
+"title": "François Raulin et Louis Sclavis / Raide Note",
+"start": "2027-03-05",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/francois-raulin-et-louis-sclavis-raide-note/"
 },
 {
 "category": "concert",
@@ -112,6 +165,96 @@
 },
 {
 "category": "concert",
+"title": "Zaza Desiderio Trio / Grési Jazz",
+"start": "2027-03-06",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/zaza-desiderio-trio-gresi-jazz/"
+},
+{
+"category": "concert",
+"title": "Camille Heim Quintet",
+"start": "2027-03-07",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/camille-heim-quintet-2/"
+},
+{
+"category": "concert",
+"title": "Quartetto Magritte / Écoute s'il neige",
+"start": "2027-03-08",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/quartetto-magritte-ecoute-sil-neige/"
+},
+{
+"category": "concert",
+"title": "Jam Session jazz",
+"start": "2027-03-09",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/jam-session-19/"
+},
+{
+"category": "concert",
+"title": "Macha Gharibian / Les Saxifrages & Lyre",
+"start": "2027-03-10",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/macha-gharibian-les-saxifrages-ecole-de-musique-de-la-mure-lyre/"
+},
+{
+"category": "concert",
+"title": "Seb Joulie Group / Polaris",
+"start": "2027-03-11",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/seb-joulie-group-polaris/"
+},
+{
+"category": "concert",
+"title": "Archibald de Ligonnière",
+"start": "2027-03-12",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/archibald-de-ligonniere/"
+},
+{
+"category": "concert",
+"title": "Malcolm Potter Septet / L'Afrö Collectif",
+"start": "2027-03-13",
+"time": "20h",
+"venue": "Salle du Chardon Bleu",
+"town": "L'Alpe-du-Grand-Serre",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/malcolm-potter-septet-lafro-collectif/"
+},
+{
+"category": "concert",
+"title": "Big Band de Fontaine",
+"start": "2027-03-24",
+"time": "20h30",
+"venue": "L'Ilyade",
+"town": "Seyssinet-Pariset",
+"genre": "Jazz",
+"url": "https://www.jazz-rhone-alpes.com/events/big-band-de-fontaine-3/"
+},
+{
+"category": "concert",
 "title": "WEB",
 "start": "2027-04-25",
 "time": "20h",
@@ -123,6 +266,16 @@
 },
 {
 "category": "spectacle",
+"title": "Soirée contes : Sous l'arbre à histoires",
+"start": "2026-12-18",
+"time": "20h",
+"venue": "Bibliothèque de Moirans",
+"town": "Moirans",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/soiree-contes/"
+},
+{
+"category": "spectacle",
 "title": "Le Bruit de l'encre : Rouler sa bosse, mais elle est cubique",
 "start": "2027-01-15",
 "time": "20h",
@@ -130,6 +283,55 @@
 "town": "Grenoble",
 "price": "Prix libre",
 "url": "https://le-ciel.fr/event/le-bruit-de-lencre-rouler-sa-bosse-mais-elle-est-cubique/"
+},
+{
+"category": "autre",
+"title": "Spectacle sons et lumières des fêtes de Rives",
+"start": "2026-12-18",
+"time": "19h30",
+"venue": "Place de la Libération",
+"town": "Rives",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-sons-et-lumieres-des-fetes-de-rives/"
+},
+{
+"category": "autre",
+"title": "Soirée West Coast Swing",
+"start": "2026-12-19",
+"time": "21h30",
+"venue": "Grimaldi Danse Club",
+"town": "Sassenage",
+"price": "7 à 10 €",
+"url": "https://allevents.in/grenoble/soirée-west-coast-swing/200031131836319"
+},
+{
+"category": "autre",
+"title": "Visite guidée de l'exposition « Encordés, dans les pas des guides pionniers »",
+"start": "2026-12-19",
+"time": "10h",
+"venue": "Couvent Sainte-Cécile",
+"town": "Grenoble",
+"price": "à partir de 10 €",
+"url": "https://www.jds.fr/grenoble/expos/encordes-dans-les-pas-des-guides-pionniers-visite-guidee-de-l-exposition-sur-les-guides-de-montagne-au-couvent-sainte-cecile-a-grenoble-1894355_A"
+},
+{
+"category": "autre",
+"title": "Conférence de Chowra Makaremi : Ce que les affects font à l'enquête",
+"start": "2027-01-14",
+"time": "17h30",
+"venue": "MaCI - MSH Alpes (amphithéâtre)",
+"town": "Saint-Martin-d'Hères",
+"price": "Gratuit",
+"url": "https://www.echosciences-grenoble.fr/communautes/humagora/evenements/ce-que-les-affects-font-a-l-enquete"
+},
+{
+"category": "autre",
+"title": "Visite guidée de l'exposition Arcabas au musée Hébert",
+"start": "2027-01-16",
+"time": "11h",
+"venue": "Musée Hébert",
+"town": "La Tronche",
+"url": "https://www.eventbrite.com/e/visite-guidee-de-lexposition-arcabas-au-musee-hebert-la-tronche-tickets-2006739058544"
 },
 {
 "category": "cinema",
@@ -437,7 +639,12 @@
 "2027-04-25 · « Web » (Shotgun) fusionné avec « WEB » (L'Ampérage)"
 ],
 "notes": [
-"Zaoui (17/12, La Belle Électrique) reporté au 05/03/2027 pour raison de santé : billets valables."
+"Zaoui (17/12, La Belle Électrique) reporté au 05/03/2027 pour raison de santé, billets valables : ancienne date retirée, nouvelle ajoutée.",
+"Nouveau : festival jazz de l'Alpe du Grand Serre (Salle du Chardon Bleu, 5 au 13/03/2027, 9 soirées) et Big Band de Fontaine (05/02 Fontaine, 24/03 L'Ilyade), lus sur Jazz Rhône-Alpes.",
+"Annulés sur le site du Summum (déjà absents) : RFM Party 80, Putain de Renaud, Flashdance. Clément Viktorovitch (21/01) complet. Non ajoutés : « Goldman » du 02/04 à l'Auditorium (Songkick seul, absent du site du Summum, peut-être les 200 Voix), Eros Ramazzotti (dates contradictoires), Trail du Grésivaudan (20 ou 21/02), Concert de Noël de Charavines et gospels (chœurs), Aldebert Enfantillages (jeune public).",
+"À vérifier : Cyrano (13/03), Don Quichotte (25/03) et Marine (20/11/2027) toujours absents du site du Summum (à retirer le 31/12) ; disparus des programmes sans annulation lue : Gueule Ta Rage #1 (23/01) et Les Mécanos (08/04) à L'Ampérage, Alex Di Mambro et Marc Rougé à L'Ilyade, Alfio Origlio Quintet (18/02, absent de la brochure du Jazz Club mais sur Jazz Rhône-Alpes) ; Point de bascule (16-17/12) à L'Hexagone et au Théâtre 145 ; Requiem de Mozart (MC2, 10/03) peut-être avec chœur.",
+"Cinéma : Le Club et Pathé Échirolles à jour (16/12, horaires du jour) ; Méliès, Pathé Grenoble, La Nef, PASSr'L x2 et Espace Aragon au 15/12 (films gardés, horaires vides jusqu'au passage de 9h47) ; Mégarama vide.",
+"DATAtourisme : 8 fiches, toutes déjà présentes. Plusieurs pages servies en copies anciennes par l'outil de lecture (Songkick p.2-4, JDS danse/cirque, fest.fr spectacles et Échirolles)."
 ],
 "doublons_main": [
 "2027-01-20 · « Les Tablées - Cie Ariadne » (La Sure en Chartreuse) retiré : même événement que « Les Tablées - Cie Ariadne » (Pommiers-la-Placette)"
@@ -447,34 +654,34 @@
 ],
 "synchro": {
 "debut": "2026-12-16T03:38:08+01:00",
-"fin": "2026-12-16T02:44:44.271365+00:00",
-"duree_min": 7,
-"pages_lues": 109,
-"refus": 13,
+"fin": "2026-12-16T03:48:07.991720+00:00",
+"duree_min": 70,
+"pages_lues": 196,
+"refus": 21,
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 39
+"pages": 41
 },
 {
 "type": "fest.fr",
-"pages": 13
+"pages": 25
 },
 {
 "type": "JDS",
-"pages": 5
+"pages": 31
 },
 {
 "type": "activités",
-"pages": 0
+"pages": 18
 },
 {
 "type": "sport",
-"pages": 0
+"pages": 10
 },
 {
 "type": "agendas concerts",
-"pages": 9
+"pages": 10
 },
 {
 "type": "cinéma",
@@ -490,45 +697,56 @@
 },
 {
 "type": "fiches",
-"pages": 19
+"pages": 37
 }
 ],
 "quota": {
 "atteint": true,
 "heure": "2026-12-16T03:43:08+01:00",
 "publication_partielle": "2026-12-16T03:44:43+01:00",
-"relues": [],
+"reprise": "2026-12-16T03:55:00+01:00",
+"attente_min": 12,
+"relues": [
+"Jazz Rhône-Alpes",
+"L'Amphithéâtre",
+"JDS concerts (10 pages)",
+"fest.fr 10 communes + Voiron (12 pages) et 4 fiches",
+"Office de tourisme du Pays voironnais (4 fiches)",
+"Salons, Noël, brocantes, AllEvents, Eventbrite, Echosciences, musées, JDS activités (29 pages)",
+"Sport (15 pages)"
+],
 "non_lues": [
-"Sport, activités, salons, JDS concerts, fest.fr communes et Voiron, Jazz Rhône-Alpes, Fnac (quota, relecture en cours)"
+"La Vence Scène (erreur serveur)",
+"Fnac Spectacles Grenoble et Voiron (robots.txt inaccessible)"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 109,
+"pages_lues": 196,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.35,
-"par_mois": 1.53
+"par_maj": 0.63,
+"par_mois": 2.74
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 4.35,
-"par_mois": 18.84
+"par_maj": 7.83,
+"par_mois": 33.88
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 8.7,
-"par_mois": 37.69
+"par_maj": 15.65,
+"par_mois": 67.77
 }
 ],
-"prudence_haiku_mois": 3.06,
-"kit_tel_quel_haiku_maj": 4.14,
+"prudence_haiku_mois": 5.48,
+"kit_tel_quel_haiku_maj": 7.45,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
