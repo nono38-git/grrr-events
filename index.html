@@ -544,7 +544,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
           <li><b>Offices de tourisme</b> : DATAtourisme (Vercors, Chartreuse, Matheysine, Grésivaudan…) et l'<b>Office de tourisme du Pays voironnais</b> (Voiron, Voreppe, Moirans, Tullins, lac de Paladru…), ajouté le 5 déc.</li>
           <li><b>Agendas</b> : Grenoble Alpes Métropole, Alpes Isère Tourisme, Fest.fr (dont Voiron), JDS, eVous, Alti-Mag, Brocabrac, Jazz Rhône-Alpes.</li>
           <li><b>Salons</b> : Alpexpo, eVous, EventsEye, L'Étudiant, JDS.</li>
-          <li><b>Billetteries</b> : Songkick, Shotgun, Fnac Spectacles, Fever.</li>
+          <li><b>Billetteries</b> : Songkick, Shotgun, Infoconcert (tout l'Isère, ajouté le 18 déc. à la place de Fnac Spectacles, qui bloque la lecture automatique), Fever. Ticketmaster refuse aussi la lecture.</li>
           <li><b>Réseaux sociaux</b> : Facebook via AllEvents, et Eventbrite.</li>
           <li><b>Sport</b> : JDS, Maxifoot, TheSports.org, RugbyPass.</li>
           <li>L'agenda open data de la Ville de Grenoble n'est pas lisible automatiquement pour l'instant.</li>
@@ -652,7 +652,7 @@ const VENUE_SITE = [
 ];
 const venueSite = e => { if (e.category !== "concert" || !e.venue) return ""; const m = VENUE_SITE.find(([r]) => r.test(e.venue)); return m ? m[1] : ""; };
 const siteLabel = u => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
-const SOURCES = { "fest.fr": "Fest.fr", "jds.fr": "JDS", "songkick.com": "Songkick", "shotgun.live": "Shotgun", "fnacspectacles.com": "Fnac Spectacles", "jazz-rhone-alpes.com": "Jazz Rhône-Alpes", "jazzclubdegrenoble.fr": "Jazz Club de Grenoble", "alpes-isere.com": "Alpes Isère Tourisme", "evous.fr": "Evous", "agenda-des-sorties.com": "Agenda des sorties", "feverup.com": "Fever", "titi-twister.fr": "Titi Twister", "allocine.fr": "AlloCiné", "pathe.fr": "Pathé", "onivapp.com": "Onivapp" };
+const SOURCES = { "fest.fr": "Fest.fr", "jds.fr": "JDS", "songkick.com": "Songkick", "shotgun.live": "Shotgun", "fnacspectacles.com": "Fnac Spectacles", "infoconcert.com": "Infoconcert", "jazz-rhone-alpes.com": "Jazz Rhône-Alpes", "jazzclubdegrenoble.fr": "Jazz Club de Grenoble", "alpes-isere.com": "Alpes Isère Tourisme", "evous.fr": "Evous", "agenda-des-sorties.com": "Agenda des sorties", "feverup.com": "Fever", "titi-twister.fr": "Titi Twister", "allocine.fr": "AlloCiné", "pathe.fr": "Pathé", "onivapp.com": "Onivapp" };
 function sourceName(e) {
   if (e.source) return e.source;
   try { const h = new URL(e.url).hostname.replace(/^www\./, ""); for (const k in SOURCES) if (h === k || h.endsWith("." + k)) return SOURCES[k]; return h; } catch (x) { return ""; }
