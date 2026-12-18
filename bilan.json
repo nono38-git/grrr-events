@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-18T02:48:28Z",
+"updated": "2026-12-18T03:27:30Z",
 "jour": "2026-12-18",
 "avant": 850,
-"apres": 850,
+"apres": 853,
 "categories": [
 {
 "cat": "concert",
@@ -14,23 +14,23 @@
 {
 "cat": "spectacle",
 "avant": 254,
-"apres": 246,
-"plus": 2,
+"apres": 247,
+"plus": 3,
 "moins": 10
 },
 {
 "cat": "autre",
 "avant": 89,
-"apres": 90,
-"plus": 8,
+"apres": 92,
+"plus": 10,
 "moins": 7
 },
 {
 "cat": "sport",
 "avant": 73,
 "apres": 75,
-"plus": 3,
-"moins": 1
+"plus": 4,
+"moins": 2
 },
 {
 "cat": "exposition",
@@ -54,7 +54,18 @@
 "moins": 21
 }
 ],
-"alerte": [],
+"alerte": [
+{
+"category": "sport",
+"title": "Gala amateur de boxe du Ring Grenoblois",
+"start": "2026-12-20",
+"time": "10h-22h30",
+"venue": "Palais des Sports",
+"town": "Grenoble",
+"genre": "Boxe",
+"url": "https://www.boxe-auvergne-rhone-alpes.org/evenement/gala-amateur-senior-29-et-30-mars-au-ring-grenoblois-2-2-2-2-2/"
+}
+],
 "ajouts": [
 {
 "category": "concert",
@@ -252,6 +263,14 @@
 "url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-level-up-hold-fast-cie-ma%f0%9f%94%a5-lheure-bleue/"
 },
 {
+"category": "spectacle",
+"title": "Nelvar, le royaume sans peuple",
+"start": "2027-03-18",
+"venue": "L'Hexagone",
+"town": "Meylan",
+"url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/nelvar-le-royaume-sans-peuple"
+},
+{
 "category": "autre",
 "title": "Festival Hotte de Notes",
 "start": "2026-12-19",
@@ -321,6 +340,26 @@
 },
 {
 "category": "autre",
+"title": "Conférence : le rayonnement gamma au service du patrimoine",
+"start": "2027-01-12",
+"time": "18h",
+"venue": "Grenoble INP - Ense3 (amphithéâtre Bergès)",
+"town": "Grenoble",
+"price": "Gratuit",
+"url": "https://www.echosciences-grenoble.fr/evenements/le-rayonnement-gamma-au-service-du-patrimoine"
+},
+{
+"category": "autre",
+"title": "Violences à la frontière alpine : récit sensible sur un parcours migratoire",
+"start": "2027-01-13",
+"time": "17h30",
+"venue": "MSH Alpes (amphithéâtre Andrée Michel)",
+"town": "Saint-Martin-d'Hères",
+"price": "Gratuit",
+"url": "https://www.echosciences-grenoble.fr/communautes/humagora/evenements/violences-a-la-frontiere-alpine-recit-sensible-sur-un-parcours-migratoire"
+},
+{
+"category": "autre",
 "title": "Coalition",
 "start": "2027-01-22",
 "time": "23h45",
@@ -328,6 +367,15 @@
 "town": "Grenoble",
 "genre": "Électro",
 "url": "https://www.amperage.fr/evenements/coalition/"
+},
+{
+"category": "sport",
+"title": "Gala amateur de boxe du Ring Grenoblois",
+"start": "2027-01-09",
+"venue": "Palais des Sports",
+"town": "Grenoble",
+"genre": "Boxe",
+"url": "https://www.boxe-auvergne-rhone-alpes.org/evenement/gala-amateur-senior-29-et-30-mars-au-ring-grenoblois-2-2-2-2-2/"
 },
 {
 "category": "sport",
@@ -522,6 +570,16 @@
 }
 ],
 "retires": [
+{
+"category": "sport",
+"title": "Gala amateur de boxe du Ring Grenoblois",
+"start": "2026-12-20",
+"time": "10h-22h30",
+"venue": "Palais des Sports",
+"town": "Grenoble",
+"genre": "Boxe",
+"url": "https://www.boxe-auvergne-rhone-alpes.org/evenement/gala-amateur-senior-29-et-30-mars-au-ring-grenoblois-2-2-2-2-2/"
+},
 {
 "category": "cinema",
 "title": "15/18",
@@ -1011,7 +1069,13 @@
 "2026-12-31 · « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (allevents.in) fusionné avec « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra)"
 ],
 "notes": [
-"Publication partielle : relecture des pages restantes après l'attente du quota."
+"Gala de boxe du Ring Grenoblois (Palais des Sports) : la page du comité donne maintenant le 09/01/2027 au lieu du 20/12/2026 ; report probable, ancienne date retirée.",
+"Annulés sur le site du Summum (absents de l'appli) : RFM Party 80 (08/01), Putain de Renaud (11/03, encore annoncé par fest.fr et Songkick : non ajouté), Flashdance (15/04). 19 dates « Complet » notées (Summum, La Belle Électrique) et Harmonie d'Eybens-Poisat complète.",
+"Nouveautés : 12 soirées de janvier au Titi Twister, Demented Are Go (23/01), Jozef Van Wissem au Ciel (05/02), Release party Ada Unn et nuit VISION à La Belle Électrique, Apéromix à La Face B, Nelvar à L'Hexagone, 2 conférences (12 et 13/01), concerts gratuits du 19/12 dans le Voironnais.",
+"À vérifier : Cyrano (13/03), Don Quichotte (25/03) et Marine (20/11/2027) toujours absents du site du Summum (à retirer le 31/12) ; FCG – Angoulême (15/05) marqué annulé par JDS mais pas par the-sports.org (gardé) ; Vizorek, Bénabar, Lavoine absents de la billetterie Mapado du Grand Angle (sur Songkick, JDS, fest.fr) ; Atelier DJing, Gueule Ta Rage #1 et Les Mécanos absents du programme de L'Ampérage ; Mon P'tit Loup et Lou ! Sonata 3 (Belle Électrique) peut-être jeune public.",
+"Non ajoutés : Amy London (Sassenage, 20/03, « dès 10 ans »), Autour de Bach et Par d'autres voix (MC2, « dès 8/10 ans »), chœurs (500 Voix pour Johnny, Goldman 200 Voix, Dans le chœur de Céline, Concert de Noël de Charavines, gospels), Aldebert, Festival de magie du Versoud (familial).",
+"Cinéma : Méliès, Le Club, Pathé Grenoble, Pathé Échirolles, La Nef, PASSr'L Les Écrans et Espace Aragon à jour (18/12, horaires du jour, 73 films) ; PASSr'L Le Mail figé au 17/12 (films gardés, horaires vides) ; Mégarama vide.",
+"DATAtourisme : 6 fiches, toutes déjà présentes. Copies anciennes servies par l'outil de lecture : Shotgun p2-4, Songkick métropole, JDS danse/cirque/théâtre, MC2 p4, fest.fr spectacles p3-4 ; pages fest.fr par commune = copies de l'agenda de Grenoble sauf Crolles."
 ],
 "doublons_main": [],
 "doublons_possibles": [
@@ -1020,34 +1084,34 @@
 ],
 "synchro": {
 "debut": "2026-12-18T03:37:46+01:00",
-"fin": "2026-12-18T02:48:45.986200+00:00",
-"duree_min": 11,
-"pages_lues": 107,
-"refus": 35,
+"fin": "2026-12-18T03:27:31.162021+00:00",
+"duree_min": 50,
+"pages_lues": 159,
+"refus": 47,
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 21
+"pages": 26
 },
 {
 "type": "fest.fr",
-"pages": 10
+"pages": 27
 },
 {
 "type": "JDS",
-"pages": 24
+"pages": 30
 },
 {
 "type": "activités",
-"pages": 9
+"pages": 18
 },
 {
 "type": "sport",
-"pages": 9
+"pages": 11
 },
 {
 "type": "agendas concerts",
-"pages": 13
+"pages": 18
 },
 {
 "type": "cinéma",
@@ -1059,49 +1123,67 @@
 },
 {
 "type": "Voironnais",
-"pages": 8
+"pages": 9
 },
 {
 "type": "fiches",
-"pages": 4
+"pages": 11
 }
 ],
 "quota": {
 "atteint": true,
 "heure": "2026-12-18T03:41:40+01:00",
 "publication_partielle": "2026-12-18T03:48:45+01:00",
-"relues": [],
+"reprise": "2026-12-18T03:58:37+01:00",
+"attente_min": 17,
+"relues": [
+"L'Ilyade",
+"La Source",
+"Le Prisme",
+"L'Hexagone",
+"L'Amphithéâtre",
+"Austra Rocks",
+"Le Grand Angle (Mapado + Songkick)",
+"MC2 (vérification)",
+"JDS musique p2, jazz, chanson, reggae, rap, expositions",
+"fest.fr Grenoble p1-5, Voiron et 10 communes",
+"Office de tourisme du Pays voironnais (expositions)",
+"Grenoble Tourisme Noël, AllEvents, Eventbrite, musées",
+"Sport (AllEvents, galas de boxe)",
+"fiches JDS, echosciences, fest.fr"
+],
 "non_lues": [
-"Pages en attente du quota (relecture en cours) : L'Ilyade, La Source, Le Prisme, L'Hexagone, L'Amphithéâtre, Austra Rocks, Le Grand Angle, JDS jazz/chanson/reggae/rap, Fnac, fest.fr agenda général et communes, expositions, Eventbrite, AllEvents"
+"La Vence Scène (erreur du site, 3 essais)",
+"Fnac Spectacles Grenoble concerts, classique et Voiron (robots.txt inaccessible, 3 essais)"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 107,
+"pages_lues": 159,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.35,
-"par_mois": 1.5
+"par_maj": 0.51,
+"par_mois": 2.23
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 4.27,
-"par_mois": 18.5
+"par_maj": 6.35,
+"par_mois": 27.49
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 8.54,
-"par_mois": 36.99
+"par_maj": 12.7,
+"par_mois": 54.97
 }
 ],
-"prudence_haiku_mois": 3.0,
-"kit_tel_quel_haiku_maj": 4.07,
+"prudence_haiku_mois": 4.46,
+"kit_tel_quel_haiku_maj": 6.05,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:48:28Z",
+ "updated": "2026-12-18T03:27:30Z",
  "events": [
   {
    "category": "exposition",
@@ -4774,7 +4774,7 @@
    "category": "spectacle",
    "start": "2027-03-24",
    "title": "Match d'impro Isère – Québec (Ligue Impro 38)",
-   "venue": "Alpexpo",
+   "venue": "Alpexpo (Auditorium)",
    "town": "Grenoble",
    "distance_km": 0,
    "time": "20h",
@@ -7239,21 +7239,6 @@
    "genre": "Rugby",
    "price": "inconnu",
    "added": "2026-12-05"
-  },
-  {
-   "category": "sport",
-   "start": "2026-12-20",
-   "title": "Gala amateur de boxe du Ring Grenoblois",
-   "venue": "Palais des Sports",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Gala de boxe amateur organisé par le Ring Grenoblois au Palais des Sports.",
-   "url": "https://www.boxe-auvergne-rhone-alpes.org/evenement/gala-amateur-senior-29-et-30-mars-au-ring-grenoblois-2-2-2-2-2/",
-   "source": "Comité boxe AuRA",
-   "genre": "Boxe",
-   "price": "inconnu",
-   "added": "2026-12-05",
-   "time": "10h-22h30"
   },
   {
    "category": "sport",
@@ -10876,7 +10861,7 @@
    "url": "https://www.eventbrite.com/e/visite-guidee-de-lexposition-arcabas-au-musee-hebert-la-tronche-tickets-2006739058544",
    "time": "11h",
    "distance_km": 3,
-   "price": "inconnu",
+   "price": "Gratuit",
    "source": "Eventbrite",
    "added": "2026-12-16"
   },
@@ -12645,6 +12630,61 @@
    },
    "start": "2026-12-18",
    "end": "2026-12-22",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "spectacle",
+   "start": "2027-03-18",
+   "title": "Nelvar, le royaume sans peuple",
+   "venue": "L'Hexagone",
+   "town": "Meylan",
+   "description": "Pièce de théâtre de la compagnie Les Grands Écarts à L'Hexagone.",
+   "url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/nelvar-le-royaume-sans-peuple",
+   "distance_km": 5,
+   "price": "inconnu",
+   "source": "L'Hexagone",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "autre",
+   "start": "2027-01-12",
+   "title": "Conférence : le rayonnement gamma au service du patrimoine",
+   "venue": "Grenoble INP - Ense3 (amphithéâtre Bergès)",
+   "town": "Grenoble",
+   "description": "Conférence de Laurent Cortella (ARC-Nucléart) sur l'irradiation gamma pour protéger les objets du patrimoine.",
+   "url": "https://www.echosciences-grenoble.fr/evenements/le-rayonnement-gamma-au-service-du-patrimoine",
+   "time": "18h",
+   "distance_km": 0,
+   "price": "Gratuit",
+   "source": "Echosciences Grenoble",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "autre",
+   "start": "2027-01-13",
+   "title": "Violences à la frontière alpine : récit sensible sur un parcours migratoire",
+   "venue": "MSH Alpes (amphithéâtre Andrée Michel)",
+   "town": "Saint-Martin-d'Hères",
+   "description": "Projection, écoute et débat avec la géographe Cristina Del Biaggio sur la mort de Blessing Matthew à la frontière.",
+   "url": "https://www.echosciences-grenoble.fr/communautes/humagora/evenements/violences-a-la-frontiere-alpine-recit-sensible-sur-un-parcours-migratoire",
+   "time": "17h30",
+   "distance_km": 4,
+   "price": "Gratuit",
+   "source": "Echosciences Grenoble",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "sport",
+   "start": "2027-01-09",
+   "title": "Gala amateur de boxe du Ring Grenoblois",
+   "venue": "Palais des Sports",
+   "town": "Grenoble",
+   "description": "Gala de boxe amateur organisé par le Ring Grenoblois au Palais des Sports.",
+   "url": "https://www.boxe-auvergne-rhone-alpes.org/evenement/gala-amateur-senior-29-et-30-mars-au-ring-grenoblois-2-2-2-2-2/",
+   "distance_km": 0,
+   "price": "inconnu",
+   "source": "Comité boxe AuRA",
+   "genre": "Boxe",
    "added": "2026-12-18"
   }
  ],
