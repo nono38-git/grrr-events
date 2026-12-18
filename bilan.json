@@ -1,35 +1,35 @@
 {
-"updated": "2026-12-16T03:47:47Z",
-"jour": "2026-12-16",
-"avant": 844,
-"apres": 856,
+"updated": "2026-12-18T02:48:28Z",
+"jour": "2026-12-18",
+"avant": 850,
+"apres": 850,
 "categories": [
 {
 "cat": "concert",
-"avant": 291,
-"apres": 308,
+"avant": 308,
+"apres": 318,
 "plus": 19,
-"moins": 2
+"moins": 9
 },
 {
 "cat": "spectacle",
 "avant": 254,
-"apres": 254,
+"apres": 246,
 "plus": 2,
-"moins": 2
+"moins": 10
 },
 {
 "cat": "autre",
-"avant": 92,
-"apres": 89,
-"plus": 5,
-"moins": 8
+"avant": 89,
+"apres": 90,
+"plus": 8,
+"moins": 7
 },
 {
 "cat": "sport",
-"avant": 74,
-"apres": 73,
-"plus": 0,
+"avant": 73,
+"apres": 75,
+"plus": 3,
 "moins": 1
 },
 {
@@ -48,300 +48,542 @@
 },
 {
 "cat": "cinema",
-"avant": 95,
-"apres": 94,
-"plus": 8,
-"moins": 9
+"avant": 88,
+"apres": 83,
+"plus": 16,
+"moins": 21
 }
 ],
-"alerte": [
-{
-"category": "concert",
-"title": "Zaoui",
-"start": "2026-12-17",
-"time": "20h",
-"venue": "La Belle Électrique",
-"town": "Grenoble",
-"genre": "Chanson / Pop",
-"url": "https://www.la-belle-electrique.com/fr/agenda/zaoui"
-}
-],
+"alerte": [],
 "ajouts": [
 {
 "category": "concert",
-"title": "128 BPM - Let There Be House (DJ set house)",
-"start": "2026-12-18",
-"time": "20h30",
-"venue": "Le Trankilou",
-"town": "Grenoble",
-"genre": "Électro",
-"price": "Prix libre",
-"url": "https://allevents.in/grenoble/128-bpm-let-there-be-house-⌜dj-set-house⌟/200031143953030"
-},
-{
-"category": "concert",
-"title": "Les banquets sauvages de Noël avec concert intimiste",
-"start": "2026-12-18",
-"time": "19h",
-"venue": "Le Café des Eaux Sauvages",
-"town": "Bilieu",
-"price": "à partir de 35 €",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-banquets-sauvages-de-noel-avec-concert-intimiste/"
-},
-{
-"category": "concert",
-"title": "Soirée techno : Cefyu Wizeucy + Paullisaak + Bark",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "Minimistant",
-"town": "Grenoble",
-"genre": "Électro",
-"price": "Gratuit",
-"url": "https://allevents.in/grenoble/soirée-techno-3-artistes-3-univers-techno/200031190912917"
-},
-{
-"category": "concert",
-"title": "Apéromix Subzero Frequency : core, tekno, tribe",
+"title": "Big Easy",
 "start": "2026-12-19",
-"time": "20h",
-"venue": "Le Jungle Café",
-"town": "Grenoble",
-"genre": "Électro",
+"venue": "Voiron",
+"town": "Voiron",
 "price": "Gratuit",
-"url": "https://allevents.in/grenoble/apéromix-subzero-frquency-core-tekno-tribe/200031235602300"
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-big-easy/"
 },
 {
 "category": "concert",
-"title": "Full Crew : 2010's vibe",
+"title": "Les concerts du samedi : Duo Davirco",
+"start": "2026-12-19",
+"time": "11h",
+"venue": "Moirans",
+"town": "Moirans",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-concerts-du-samedi-duo-davirco/"
+},
+{
+"category": "concert",
+"title": "Lou Mbithé, Laurent Courtois",
+"start": "2026-12-19",
+"time": "19h30",
+"venue": "Tullins",
+"town": "Tullins",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-lou-mbithe-laurent-courtois/"
+},
+{
+"category": "concert",
+"title": "Mister Mat : À ma façon",
+"start": "2026-12-19",
+"time": "16h",
+"venue": "Bilieu",
+"town": "Bilieu",
+"genre": "Chanson",
+"price": "à partir de 30 €",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/mister-mat-masterclass-et-ou-concert-a-ma-facon/"
+},
+{
+"category": "concert",
+"title": "Les Jeudis au Titi",
+"start": "2027-01-07",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Pop/Rock",
+"url": "https://www.titi-twister.fr/evenement/les-jeudis-au-titi/"
+},
+{
+"category": "concert",
+"title": "Friday Fever",
 "start": "2027-01-08",
-"time": "23h",
-"venue": "L'Ampérage",
-"town": "Grenoble",
-"genre": "Électro",
-"price": "Prix libre",
-"url": "https://www.amperage.fr/evenements/full-crew-2010s-vibe/"
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Pop/Rock",
+"url": "https://www.titi-twister.fr/evenement/friday-fever-2/"
 },
 {
 "category": "concert",
-"title": "Big Band de Fontaine",
+"title": "Les Enfants du Rock – Night 80's",
+"start": "2027-01-09",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Rock",
+"url": "https://www.titi-twister.fr/evenement/soiree-rock-annees-80-grenoble-enfants-du-rock/"
+},
+{
+"category": "concert",
+"title": "Les Jeudis au Titi",
+"start": "2027-01-14",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Pop/Rock",
+"url": "https://www.titi-twister.fr/evenement/les-jeudis-au-titi-2/"
+},
+{
+"category": "concert",
+"title": "La Papa Caliente",
+"start": "2027-01-15",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"url": "https://www.titi-twister.fr/evenement/la-papa-caliente/"
+},
+{
+"category": "concert",
+"title": "Bande Originale",
+"start": "2027-01-16",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"url": "https://www.titi-twister.fr/evenement/bande-originale-6/"
+},
+{
+"category": "concert",
+"title": "Les Jeudis au Titi",
+"start": "2027-01-21",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Pop/Rock",
+"url": "https://www.titi-twister.fr/evenement/les-jeudis-au-titi-4/"
+},
+{
+"category": "concert",
+"title": "Rock'N'Chair",
+"start": "2027-01-22",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Rock",
+"url": "https://www.titi-twister.fr/evenement/rock-n-chair-concert-reprises-rock-pop-rock-grenoble/"
+},
+{
+"category": "concert",
+"title": "Demented Are Go + Les Cannibal Mosquitos",
+"start": "2027-01-23",
+"time": "21h",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Psychobilly",
+"price": "18 à 20 €",
+"url": "https://www.titi-twister.fr/evenement/demented-are-go-cannibal-mosquitos-concert-grenoble/"
+},
+{
+"category": "concert",
+"title": "Les Jeudis au Titi",
+"start": "2027-01-28",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Pop/Rock",
+"url": "https://www.titi-twister.fr/evenement/les-jeudis-au-titi-3/"
+},
+{
+"category": "concert",
+"title": "Soirée Rock'N'Groove",
+"start": "2027-01-29",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Rock/Funk",
+"url": "https://www.titi-twister.fr/evenement/rock-n-groove-soiree-rock-funk-soul/"
+},
+{
+"category": "concert",
+"title": "Soa Bomba",
+"start": "2027-01-30",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Rock latino",
+"url": "https://www.titi-twister.fr/evenement/soa-bomba-concert-rock-cuivre-latino-grenoble/"
+},
+{
+"category": "concert",
+"title": "Jozef Van Wissem + Funeste",
 "start": "2027-02-05",
-"time": "20h30",
-"venue": "Salle Edmond-Vigne",
-"town": "Fontaine",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/big-band-de-fontaine/"
+"venue": "Le Ciel",
+"town": "Grenoble",
+"genre": "Folk",
+"url": "https://le-ciel.fr/event/jozef-van-wissem-funeste/"
 },
 {
 "category": "concert",
-"title": "La Face B : Mac Gyver SHP + Marius + Jolie Perspective",
-"start": "2027-02-06",
+"title": "Release Party : Ada Unn + Loren 6",
+"start": "2027-02-25",
 "time": "20h",
 "venue": "La Belle Électrique (La Face B)",
 "town": "Grenoble",
-"genre": "Électro",
-"price": "14 à 19 €",
-"url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-mac-gyver-shp"
+"genre": "Folk/Pop",
+"url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-ada-unn"
 },
 {
 "category": "concert",
-"title": "François Raulin et Louis Sclavis / Raide Note",
-"start": "2027-03-05",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/francois-raulin-et-louis-sclavis-raide-note/"
-},
-{
-"category": "concert",
-"title": "Zaoui + Nava",
-"start": "2027-03-05",
-"time": "20h",
+"title": "VISION w/ Amen Break Club",
+"start": "2027-03-20",
+"time": "23h",
 "venue": "La Belle Électrique",
 "town": "Grenoble",
-"genre": "Pop",
-"price": "22 à 27 €",
-"url": "https://www.la-belle-electrique.com/fr/agenda/zaoui"
-},
-{
-"category": "concert",
-"title": "Zaza Desiderio Trio / Grési Jazz",
-"start": "2027-03-06",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/zaza-desiderio-trio-gresi-jazz/"
-},
-{
-"category": "concert",
-"title": "Camille Heim Quintet",
-"start": "2027-03-07",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/camille-heim-quintet-2/"
-},
-{
-"category": "concert",
-"title": "Quartetto Magritte / Écoute s'il neige",
-"start": "2027-03-08",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/quartetto-magritte-ecoute-sil-neige/"
-},
-{
-"category": "concert",
-"title": "Jam Session jazz",
-"start": "2027-03-09",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/jam-session-19/"
-},
-{
-"category": "concert",
-"title": "Macha Gharibian / Les Saxifrages & Lyre",
-"start": "2027-03-10",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/macha-gharibian-les-saxifrages-ecole-de-musique-de-la-mure-lyre/"
-},
-{
-"category": "concert",
-"title": "Seb Joulie Group / Polaris",
-"start": "2027-03-11",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/seb-joulie-group-polaris/"
-},
-{
-"category": "concert",
-"title": "Archibald de Ligonnière",
-"start": "2027-03-12",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/archibald-de-ligonniere/"
-},
-{
-"category": "concert",
-"title": "Malcolm Potter Septet / L'Afrö Collectif",
-"start": "2027-03-13",
-"time": "20h",
-"venue": "Salle du Chardon Bleu",
-"town": "L'Alpe-du-Grand-Serre",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/malcolm-potter-septet-lafro-collectif/"
-},
-{
-"category": "concert",
-"title": "Big Band de Fontaine",
-"start": "2027-03-24",
-"time": "20h30",
-"venue": "L'Ilyade",
-"town": "Seyssinet-Pariset",
-"genre": "Jazz",
-"url": "https://www.jazz-rhone-alpes.com/events/big-band-de-fontaine-3/"
-},
-{
-"category": "concert",
-"title": "WEB",
-"start": "2027-04-25",
-"time": "20h",
-"venue": "L'Ampérage",
-"town": "Grenoble",
-"genre": "Rock",
-"price": "24 à 27 €",
-"url": "https://www.amperage.fr/evenements/web/"
+"genre": "Drum & Bass",
+"url": "https://www.la-belle-electrique.com/fr/agenda/amen-break-club"
 },
 {
 "category": "spectacle",
-"title": "Soirée contes : Sous l'arbre à histoires",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "Bibliothèque de Moirans",
-"town": "Moirans",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/soiree-contes/"
+"title": "Hip Hop Never Stop : Silence dans la cour (Cie Citadanse)",
+"start": "2027-02-03",
+"time": "19h",
+"venue": "L'Amphithéâtre",
+"town": "Le Pont-de-Claix",
+"url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-silence-dans-la-cour-cie-citadanse%f0%9f%93%8dlamphi-de-pont-de-claix/"
 },
 {
 "category": "spectacle",
-"title": "Le Bruit de l'encre : Rouler sa bosse, mais elle est cubique",
-"start": "2027-01-15",
-"time": "20h",
-"venue": "Le Ciel",
-"town": "Grenoble",
-"price": "Prix libre",
-"url": "https://le-ciel.fr/event/le-bruit-de-lencre-rouler-sa-bosse-mais-elle-est-cubique/"
+"title": "Hip Hop Never Stop : Level Up + Hold Fast (Cie Ma)",
+"start": "2027-02-17",
+"time": "19h",
+"venue": "L'Heure Bleue",
+"town": "Saint-Martin-d'Hères",
+"url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-level-up-hold-fast-cie-ma%f0%9f%94%a5-lheure-bleue/"
 },
 {
 "category": "autre",
-"title": "Spectacle sons et lumières des fêtes de Rives",
-"start": "2026-12-18",
-"time": "19h30",
-"venue": "Place de la Libération",
-"town": "Rives",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-sons-et-lumieres-des-fetes-de-rives/"
-},
-{
-"category": "autre",
-"title": "Soirée West Coast Swing",
+"title": "Festival Hotte de Notes",
 "start": "2026-12-19",
-"time": "21h30",
+"time": "11h30",
+"venue": "Voiron",
+"town": "Voiron",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/festival-hotte-de-notes/"
+},
+{
+"category": "autre",
+"title": "Spectacle pyrotechnique : Le secret d'Antovia",
+"start": "2026-12-19",
+"time": "19h30",
+"venue": "Voiron",
+"town": "Voiron",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-pyrotechnique-le-secret-dantovia/"
+},
+{
+"category": "autre",
+"title": "Visite guidée de l'exposition « Bateaux sous l'eau »",
+"start": "2026-12-20",
+"time": "10h30",
+"venue": "Villages du Lac de Paladru",
+"town": "Villages du Lac de Paladru",
+"price": "à partir de 7 €",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/visite-guidee-de-lexposition-bateaux-sous-leau-archeologie-des-sites-immerges/"
+},
+{
+"category": "autre",
+"title": "Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club",
+"start": "2026-12-31",
 "venue": "Grimaldi Danse Club",
 "town": "Sassenage",
-"price": "7 à 10 €",
-"url": "https://allevents.in/grenoble/soirée-west-coast-swing/200031131836319"
+"url": "https://allevents.in/grenoble/literary-art"
 },
 {
 "category": "autre",
-"title": "Visite guidée de l'exposition « Encordés, dans les pas des guides pionniers »",
-"start": "2026-12-19",
-"time": "10h",
-"venue": "Couvent Sainte-Cécile",
+"title": "Apéromix : Maldito Latino",
+"start": "2027-01-05",
+"time": "20h",
+"venue": "La Belle Électrique (La Face B)",
 "town": "Grenoble",
-"price": "à partir de 10 €",
-"url": "https://www.jds.fr/grenoble/expos/encordes-dans-les-pas-des-guides-pionniers-visite-guidee-de-l-exposition-sur-les-guides-de-montagne-au-couvent-sainte-cecile-a-grenoble-1894355_A"
+"genre": "DJ set",
+"url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-maldito-latino"
 },
 {
 "category": "autre",
-"title": "Conférence de Chowra Makaremi : Ce que les affects font à l'enquête",
-"start": "2027-01-14",
-"time": "17h30",
-"venue": "MaCI - MSH Alpes (amphithéâtre)",
-"town": "Saint-Martin-d'Hères",
-"price": "Gratuit",
-"url": "https://www.echosciences-grenoble.fr/communautes/humagora/evenements/ce-que-les-affects-font-a-l-enquete"
+"title": "Apéromix : Moodfino",
+"start": "2027-01-05",
+"time": "20h",
+"venue": "La Belle Électrique (La Face B)",
+"town": "Grenoble",
+"genre": "DJ set",
+"url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-moodfino"
 },
 {
 "category": "autre",
-"title": "Visite guidée de l'exposition Arcabas au musée Hébert",
-"start": "2027-01-16",
-"time": "11h",
-"venue": "Musée Hébert",
-"town": "La Tronche",
-"url": "https://www.eventbrite.com/e/visite-guidee-de-lexposition-arcabas-au-musee-hebert-la-tronche-tickets-2006739058544"
+"title": "Apéromix : Xtra Vision Launch Party",
+"start": "2027-01-12",
+"time": "20h30",
+"venue": "La Belle Électrique (La Face B)",
+"town": "Grenoble",
+"genre": "DJ set",
+"url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-xtra-vision"
+},
+{
+"category": "autre",
+"title": "Coalition",
+"start": "2027-01-22",
+"time": "23h45",
+"venue": "L'Ampérage",
+"town": "Grenoble",
+"genre": "Électro",
+"url": "https://www.amperage.fr/evenements/coalition/"
+},
+{
+"category": "sport",
+"title": "Ours de Villard-de-Lans – Morzine-Avoriaz (hockey D1)",
+"start": "2027-02-23",
+"venue": "Patinoire de Villard-de-Lans",
+"town": "Villard-de-Lans",
+"genre": "Hockey sur glace",
+"url": "https://www.jds.fr/grenoble/sports/matchs/villard-morzine-avoriaz-hockey-d1-1884287_A"
+},
+{
+"category": "sport",
+"title": "Pays Voironnais - Monaco (Ligue 2 féminine)",
+"start": "2027-03-20",
+"venue": "Voiron",
+"town": "Voiron",
+"genre": "Basket",
+"url": "https://www.jds.fr/grenoble/sports/matchs/pays-voironnais-monaco-basketball-ligue-2-feminines-1873431_A"
+},
+{
+"category": "sport",
+"title": "Urban Cross Grenoble",
+"start": "2027-03-20",
+"venue": "Grenoble",
+"town": "Grenoble",
+"genre": "Course à pied",
+"url": "https://trainetic.io/courses/urban-cross-grenoble"
+},
+{
+"category": "cinema",
+"title": "Anatomie d'une chute",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
 },
 {
 "category": "cinema",
 "title": "Avengers: Doomsday",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Action",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Avengers: Doomsday",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Action",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Camembert",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Changer l'eau des fleurs",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Claude",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Club Kid",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Comédie dramatique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+},
+{
+"category": "cinema",
+"title": "Dune : Troisième partie",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Science-fiction",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Gabin",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "La Bola Negra",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Drame",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "La Bola Negra",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Le Noël d'Ernest et Célestine",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Animation",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Les Horizons disparus",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Merci d'être venu",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Tanger blues",
+"start": "2026-12-18",
+"end": "2026-12-22",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Comédie dramatique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+}
+],
+"retires": [
+{
+"category": "cinema",
+"title": "15/18",
 "start": "2026-12-16",
 "end": "2026-12-22",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Action, Aventure",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Barça Zou",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+},
+{
+"category": "cinema",
+"title": "Behemoth!",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Drame",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Camembert",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Casino Royale",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Action, Espionnage, Thriller",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Ce qui nous mène à toi",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Drame",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
 },
 {
 "category": "cinema",
@@ -355,337 +597,461 @@
 },
 {
 "category": "cinema",
-"title": "Dune : Troisième partie",
+"title": "Club Kid",
 "start": "2026-12-16",
 "end": "2026-12-22",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Action, Aventure, Science-fiction",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Dune : Troisième partie",
-"start": "2026-12-16",
-"end": "2026-12-22",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Action, Aventure, Science-fiction",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
-},
-{
-"category": "cinema",
-"title": "Je vois des immeubles tomber comme la foudre",
-"start": "2026-12-16",
-"end": "2026-12-22",
-"venue": "Le Club",
+"venue": "Pathé Grenoble",
 "town": "Grenoble",
 "genre": "Comédie dramatique",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
 },
 {
 "category": "cinema",
-"title": "Le Noël d'Ernest et Célestine",
+"title": "Demain je tombe amoureux",
 "start": "2026-12-16",
 "end": "2026-12-22",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Animation, Aventure, Comédie",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
 },
 {
 "category": "cinema",
-"title": "Léo, le chant des océans",
-"start": "2026-12-16",
-"end": "2026-12-22",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Animation, Famille",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
-},
-{
-"category": "cinema",
-"title": "Route Algéricaine",
+"title": "Il faut brûler Maman",
 "start": "2026-12-16",
 "end": "2026-12-22",
 "venue": "Le Club",
 "town": "Grenoble",
-"genre": "Drame",
+"genre": "Comédie",
 "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-}
-],
-"retires": [
-{
-"category": "concert",
-"title": "Zaoui",
-"start": "2026-12-17",
-"time": "20h",
-"venue": "La Belle Électrique",
-"town": "Grenoble",
-"genre": "Chanson / Pop",
-"url": "https://www.la-belle-electrique.com/fr/agenda/zaoui"
 },
 {
-"category": "spectacle",
-"title": "Les Tablées - Cie Ariadne",
-"start": "2027-01-20",
-"time": "20h",
-"venue": "Maison du temps libre",
-"town": "La Sure en Chartreuse",
-"price": "à partir de 12 €",
-"url": "https://billetterie-grandangle.mapado.com/event/752350-les-tablees-cie-ariadne"
+"category": "cinema",
+"title": "Il faut brûler Maman",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "L'Odyssée",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Action, Fantastique",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "La La Land",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Comédie musicale, Romance",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Le lac des cygnes (Opéra de Paris)",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Ballet",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Papa où t'es ?",
+"start": "2026-12-16",
+"end": "2026-12-22",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Congo Boy",
+"start": "2026-12-17",
+"end": "2026-12-22",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "La Bola Negra",
+"start": "2026-12-17",
+"end": "2026-12-22",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Moulin",
+"start": "2026-12-17",
+"end": "2026-12-22",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Drame, Historique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Notre salut",
+"start": "2026-12-17",
+"end": "2026-12-22",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Drame, Historique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Wild Horse Nine",
+"start": "2026-12-17",
+"end": "2026-12-22",
+"venue": "Pathé Échirolles",
+"town": "Échirolles",
+"genre": "Thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
 }
 ],
 "passes": [
 {
 "category": "concert",
-"title": "Apéromix : La Draille",
-"start": "2026-12-15",
-"time": "19h30",
+"title": "DMM x Jam'Fest : Trempl'In",
+"start": "2026-12-16",
+"time": "20h",
+"venue": "L'Ampérage",
+"town": "Grenoble",
+"genre": "Rock",
+"price": "5 €",
+"url": "https://www.amperage.fr/evenements/dmm-x-jamfest-tremplin/"
+},
+{
+"category": "concert",
+"title": "FFF + Bleu Satellite",
+"start": "2026-12-16",
+"time": "20h",
+"venue": "La Belle Électrique",
+"town": "Grenoble",
+"genre": "Rock / Funk",
+"url": "https://www.la-belle-electrique.com/fr/agenda/fff"
+},
+{
+"category": "concert",
+"title": "Benjamin Biolay",
+"start": "2026-12-17",
+"time": "20h",
+"venue": "Alpexpo (Auditorium)",
+"town": "Grenoble",
+"genre": "Chanson",
+"price": "49 € à 64 €",
+"url": "https://www.summum-grenoble.com/evenements/benjamin-biolay/"
+},
+{
+"category": "concert",
+"title": "Face B Live : Saadji",
+"start": "2026-12-17",
+"time": "20h30",
 "venue": "La Belle Électrique (La Face B)",
 "town": "Grenoble",
-"genre": "Électro",
+"genre": "Musiques du monde / Trance",
+"url": "https://www.la-belle-electrique.com/fr/agenda/face-b-live-saadji"
+},
+{
+"category": "concert",
+"title": "Golden Fleece",
+"start": "2026-12-17",
+"time": "18h",
+"venue": "Titi Twister",
+"town": "Le Fontanil-Cornillon",
+"genre": "Pop",
 "price": "Gratuit",
-"url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-la-draille"
+"url": "https://www.titi-twister.fr/evenement/gloden-fleece-concert-live-gratuit-titi-twister/"
+},
+{
+"category": "concert",
+"title": "Mini concert Shaker - LIFCO QUARTET",
+"start": "2026-12-17",
+"time": "19h",
+"venue": "L'Artsolite",
+"town": "Saint-Jean-en-Royans",
+"url": "http://lartsolite.com/"
+},
+{
+"category": "concert",
+"title": "Salego",
+"start": "2026-12-17",
+"time": "21h (ouverture des portes)",
+"venue": "Rockypop",
+"town": "Grenoble",
+"genre": "Pop",
+"price": "Gratuit",
+"url": "https://shotgun.live/en/events/salego-rocky-pop-grenoble"
+},
+{
+"category": "concert",
+"title": "Svinkels Family & Friends + Deadi",
+"start": "2026-12-17",
+"time": "20h30",
+"venue": "L'Ilyade",
+"town": "Seyssinet-Pariset",
+"genre": "Rap",
+"url": "https://www.lilyade.fr/evenements/svinkels-family-friends-deadi/"
+},
+{
+"category": "concert",
+"title": "Zéro Degré #2 avec TDN",
+"start": "2026-12-17",
+"time": "19h30",
+"venue": "L'Ampérage",
+"town": "Grenoble",
+"genre": "Électro",
+"url": "https://www.amperage.fr/evenements/zero-degre-2-2/"
+},
+{
+"category": "spectacle",
+"title": "Tchookar Comedy Club",
+"start": "2026-10-01",
+"end": "2026-12-17",
+"venue": "Le Prunier Sauvage",
+"town": "Grenoble",
+"price": "Prix libre",
+"url": "https://www.lepruniersauvage.com/agenda/tchookar-comedy-club/"
+},
+{
+"category": "spectacle",
+"title": "Cabaret de l'Académie Sauvage des Arts",
+"start": "2026-12-16",
+"time": "18h30",
+"venue": "Le Prunier Sauvage",
+"town": "Grenoble",
+"price": "Gratuit",
+"url": "https://www.lepruniersauvage.com/agenda/cabaret-de-lacademie-sauvage-des-arts-2/"
 },
 {
 "category": "spectacle",
 "title": "Lullaby Shot",
-"start": "2026-12-15",
+"start": "2026-12-16",
+"end": "2026-12-17",
 "time": "20h",
 "venue": "MC2",
 "town": "Grenoble",
 "url": "https://www.mc2grenoble.fr/spectacle/lullaby-shot/2026-12-15/"
 },
 {
-"category": "autre",
-"title": "[Démonstration] La Planeterrella : recréez des aurores polaires",
-"start": "2026-12-03",
-"end": "2026-12-15",
-"venue": "Saint-Martin-d'Hères",
-"town": "Saint-Martin-d'Hères",
-"genre": "Démonstration",
-"url": "https://www.echosciences-grenoble.fr/evenements/demonstration-la-planeterrella-recreez-des-aurores-polaires"
-},
-{
-"category": "autre",
-"title": "Symposium européen pour le numérique et l'électronique durables",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Grenoble",
-"town": "Grenoble",
-"genre": "Symposium",
-"url": "https://www.echosciences-grenoble.fr/evenements/symposium-europeen-pour-le-numerique-l-electronique-durables"
-},
-{
-"category": "autre",
-"title": "Atelier : pratique DJing",
-"start": "2026-12-15",
-"time": "18h30",
-"venue": "L'Aquarium",
-"town": "Saint-Martin-d'Hères",
-"genre": "Atelier",
-"price": "Gratuit",
-"url": "https://www.eventbrite.fr/e/atelier-pratique-djing-tickets-2004962412548"
-},
-{
-"category": "autre",
-"title": "Atelier et rencontre à L'Épicerie Comptoir",
-"start": "2026-12-15",
-"time": "12h30",
-"venue": "L'Épicerie Comptoir",
-"town": "Grenoble",
-"genre": "Atelier",
-"price": "Gratuit",
-"url": "https://www.eventbrite.fr/e/billets-grenoble-atelier-rencontre-2004584962585"
-},
-{
-"category": "autre",
-"title": "Camp de base - Soirée films d'aventure",
-"start": "2026-12-15",
-"time": "20h",
-"venue": "Le Club",
-"town": "Grenoble",
-"url": "https://www.eventbrite.fr/e/billets-camp-de-base-grenoble-soiree-films-daventure-2002931396725"
-},
-{
-"category": "autre",
-"title": "Install Party + rencontre Fairphone",
-"start": "2026-12-15",
-"venue": "La Turbine.coop",
-"town": "Grenoble",
-"url": "https://www.echosciences-grenoble.fr/evenements/install-party-rencontre-fairphone-4"
-},
-{
-"category": "autre",
-"title": "Rencontres montagnes et sciences",
-"start": "2026-12-15",
+"category": "spectacle",
+"title": "Point de bascule",
+"start": "2026-12-16",
 "time": "20h",
 "venue": "L'Hexagone",
 "town": "Meylan",
-"url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/montagnes-et-sciences"
+"url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/point-de-bascule"
+},
+{
+"category": "spectacle",
+"title": "Point de bascule (compagnie du Gravillon)",
+"start": "2026-12-16",
+"end": "2026-12-17",
+"time": "20h00",
+"venue": "Théâtre 145",
+"town": "Grenoble",
+"genre": "Conférence théâtralisée",
+"url": "https://www.echosciences-grenoble.fr/evenements/point-de-bascule-compagnie-du-gravillon"
+},
+{
+"category": "spectacle",
+"title": "Génération Mitterrand",
+"start": "2026-12-17",
+"time": "20h",
+"venue": "Le Grand Angle",
+"town": "Voiron",
+"price": "à partir de 20 €",
+"url": "https://billetterie-grandangle.mapado.com/event/752224-generation-mitterrand-cie-des-animaux-en-paradis"
+},
+{
+"category": "spectacle",
+"title": "La Bajon : Zen",
+"start": "2026-12-17",
+"time": "20h",
+"venue": "Le Prisme",
+"town": "Seyssins",
+"url": "https://detour.songkick.com/concerts/42869887-la-bajon-at-le-prisme"
+},
+{
+"category": "spectacle",
+"title": "On n'est pas assez nombreux pour jouer Shakespeare",
+"start": "2026-12-17",
+"time": "20h",
+"venue": "L'Heure Bleue",
+"town": "Saint-Martin-d'Hères",
+"url": "https://culture.saintmartindheres.fr/theatre-on-nest-pas-assez-nombreux-pour-jouer-shakespeare-cie-le-chat-du-desert%f0%9f%93%8dlheure-bleue/"
+},
+{
+"category": "spectacle",
+"title": "Point de bascule",
+"start": "2026-12-17",
+"time": "20h",
+"venue": "L'Hexagone",
+"town": "Meylan",
+"url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/point-de-bascule"
+},
+{
+"category": "spectacle",
+"title": "QG Comedy Club : jeudi spectacle",
+"start": "2026-12-17",
+"venue": "QG Comedy Club",
+"town": "Grenoble",
+"url": "https://www.jds.fr/grenoble/spectacles/humour/qg-comedy-club-jeudi-spectacle-1857508_A"
 },
 {
 "category": "autre",
-"title": "Superintelligence : l'IA peut-elle nous échapper ?",
-"start": "2026-12-15",
+"title": "Marché de Noël de Seyssinet-Pariset",
+"start": "2026-12-16",
+"venue": "Lieu à préciser",
+"town": "Seyssinet-Pariset",
+"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-seyssinet-pariset-5393949/"
+},
+{
+"category": "autre",
+"title": "Marché solidaire de Fontaine",
+"start": "2026-12-16",
+"time": "10h00",
+"venue": "Salle Edmond-Vigne",
+"town": "Fontaine",
+"genre": "Marché solidaire",
+"url": "https://www.grenoblealpesmetropole.fr/agenda/1857/915-marches-de-noel-de-la-metropole.htm"
+},
+{
+"category": "autre",
+"title": "Marché solidaire de Noël",
+"start": "2026-12-16",
+"time": "10h-18h",
+"venue": "Salle Edmond-Vigne",
+"town": "Fontaine",
+"genre": "Marché de Noël",
+"url": "https://www.grenoblealpesmetropole.fr/agenda/1857/915-marches-de-noel-de-la-metropole.htm"
+},
+{
+"category": "autre",
+"title": "Matinée de la culture scientifique",
+"start": "2026-12-16",
 "venue": "La Casemate",
 "town": "Grenoble",
-"genre": "Table ronde",
-"url": "https://www.echosciences-grenoble.fr/evenements/superintelligence-l-ia-peut-elle-nous-echapper-cycle-les-mardis-du-futur-l-ia-entre-science-et-fiction"
+"genre": "Rencontre",
+"url": "https://www.echosciences-grenoble.fr/evenements/matinee-de-la-culture-scientifique"
+},
+{
+"category": "autre",
+"title": "DJ set techno Radikal Collectif au marché de Noël",
+"start": "2026-12-17",
+"time": "18h30",
+"venue": "Place Victor-Hugo",
+"town": "Grenoble",
+"price": "Accès libre",
+"url": "https://www.alpes-isere.com/?p=23273"
+},
+{
+"category": "autre",
+"title": "Restitution d'étude : valorisation des co-produits et matériaux",
+"start": "2026-12-17",
+"time": "14h",
+"venue": "Green-ER",
+"town": "Grenoble",
+"genre": "Conférence",
+"price": "Gratuit",
+"url": "https://www.eventbrite.fr/e/restitution-etude-valorisation-des-co-produits-et-substitution-materiaux-tickets-2005263453971"
+},
+{
+"category": "autre",
+"title": "Talal El Salam : Soudan hier et aujourd'hui",
+"start": "2026-12-17",
+"time": "19h30",
+"venue": "Café des Arts",
+"town": "Grenoble",
+"price": "Entrée libre",
+"url": "https://www.fest.fr/talal-el-salam-soudan-hier-aujourdhui-2749819.html"
 },
 {
 "category": "sport",
-"title": "Brûleurs de Loups - Bordeaux (Coupe de France, quart de finale)",
-"start": "2026-12-15",
-"time": "20h",
-"venue": "Patinoire Pôle Sud",
-"town": "Grenoble",
-"genre": "Hockey sur glace",
-"url": "https://bruleursdeloups.fr/calendrier/"
-},
-{
-"category": "cinema",
-"title": "15/18",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Drame",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Casino Royale",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Action, Espionnage, Thriller",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
-},
-{
-"category": "cinema",
-"title": "Club Kid",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Comédie dramatique",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Il faut brûler Maman",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Comédie",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
-},
-{
-"category": "cinema",
-"title": "Le Père noël est une ordure",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Comédie",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
-},
-{
-"category": "cinema",
-"title": "Quelques mots d'amour",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Comédie dramatique",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
-},
-{
-"category": "cinema",
-"title": "Spider-Man: \"Brand New\" Brand New Day",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Pathé Échirolles",
-"town": "Échirolles",
-"genre": "Action, Aventure, Science-fiction",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
-},
-{
-"category": "cinema",
-"title": "Tanger blues",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Comédie dramatique, Thriller",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Trop chaud ! Le combat des Aînées pour le climat",
-"start": "2026-12-14",
-"end": "2026-12-15",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Documentaire",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+"title": "Pays Voironnais - Landerneau (Coupe de France féminine)",
+"start": "2026-12-16",
+"venue": "Voiron",
+"town": "Voiron",
+"genre": "Basket",
+"url": "https://www.jds.fr/grenoble/sports/matchs/pays-voironnais-landerneau-bretagne-basketball-french-cup-feminines-1873662_A"
 }
 ],
 "fusions": [
-"2027-04-25 · « Web » (Shotgun) fusionné avec « WEB » (L'Ampérage)"
+"2026-12-31 · « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (allevents.in) fusionné avec « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra)"
 ],
 "notes": [
-"Zaoui (17/12, La Belle Électrique) reporté au 05/03/2027 pour raison de santé, billets valables : ancienne date retirée, nouvelle ajoutée.",
-"Nouveau : festival jazz de l'Alpe du Grand Serre (Salle du Chardon Bleu, 5 au 13/03/2027, 9 soirées) et Big Band de Fontaine (05/02 Fontaine, 24/03 L'Ilyade), lus sur Jazz Rhône-Alpes.",
-"Annulés sur le site du Summum (déjà absents) : RFM Party 80, Putain de Renaud, Flashdance. Clément Viktorovitch (21/01) complet. Non ajoutés : « Goldman » du 02/04 à l'Auditorium (Songkick seul, absent du site du Summum, peut-être les 200 Voix), Eros Ramazzotti (dates contradictoires), Trail du Grésivaudan (20 ou 21/02), Concert de Noël de Charavines et gospels (chœurs), Aldebert Enfantillages (jeune public).",
-"À vérifier : Cyrano (13/03), Don Quichotte (25/03) et Marine (20/11/2027) toujours absents du site du Summum (à retirer le 31/12) ; disparus des programmes sans annulation lue : Gueule Ta Rage #1 (23/01) et Les Mécanos (08/04) à L'Ampérage, Alex Di Mambro et Marc Rougé à L'Ilyade, Alfio Origlio Quintet (18/02, absent de la brochure du Jazz Club mais sur Jazz Rhône-Alpes) ; Point de bascule (16-17/12) à L'Hexagone et au Théâtre 145 ; Requiem de Mozart (MC2, 10/03) peut-être avec chœur.",
-"Cinéma : Le Club et Pathé Échirolles à jour (16/12, horaires du jour) ; Méliès, Pathé Grenoble, La Nef, PASSr'L x2 et Espace Aragon au 15/12 (films gardés, horaires vides jusqu'au passage de 9h47) ; Mégarama vide.",
-"DATAtourisme : 8 fiches, toutes déjà présentes. Plusieurs pages servies en copies anciennes par l'outil de lecture (Songkick p.2-4, JDS danse/cirque, fest.fr spectacles et Échirolles)."
+"Publication partielle : relecture des pages restantes après l'attente du quota."
 ],
-"doublons_main": [
-"2027-01-20 · « Les Tablées - Cie Ariadne » (La Sure en Chartreuse) retiré : même événement que « Les Tablées - Cie Ariadne » (Pommiers-la-Placette)"
-],
+"doublons_main": [],
 "doublons_possibles": [
-"2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » (Salle des fêtes) et « Cinéma écran mobile \"le corset\" » (Salle des fêtes)"
+"2026-12-18 · « Cinéma écran mobile \"il faut brûler maman\" » (Salle des fêtes) et « Cinéma écran mobile \"le corset\" » (Salle des fêtes)",
+"2026-12-31 · « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra) et « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (Grimaldi Danse Club)"
 ],
 "synchro": {
-"debut": "2026-12-16T03:38:08+01:00",
-"fin": "2026-12-16T03:48:07.991720+00:00",
-"duree_min": 70,
-"pages_lues": 196,
-"refus": 21,
+"debut": "2026-12-18T03:37:46+01:00",
+"fin": "2026-12-18T02:48:45.986200+00:00",
+"duree_min": 11,
+"pages_lues": 107,
+"refus": 35,
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 41
+"pages": 21
 },
 {
 "type": "fest.fr",
-"pages": 25
+"pages": 10
 },
 {
 "type": "JDS",
-"pages": 31
+"pages": 24
 },
 {
 "type": "activités",
-"pages": 18
+"pages": 9
 },
 {
 "type": "sport",
-"pages": 10
+"pages": 9
 },
 {
 "type": "agendas concerts",
-"pages": 10
+"pages": 13
 },
 {
 "type": "cinéma",
-"pages": 15
+"pages": 9
 },
 {
 "type": "Fnac",
@@ -693,60 +1059,49 @@
 },
 {
 "type": "Voironnais",
-"pages": 9
+"pages": 8
 },
 {
 "type": "fiches",
-"pages": 37
+"pages": 4
 }
 ],
 "quota": {
 "atteint": true,
-"heure": "2026-12-16T03:43:08+01:00",
-"publication_partielle": "2026-12-16T03:44:43+01:00",
-"reprise": "2026-12-16T03:55:00+01:00",
-"attente_min": 12,
-"relues": [
-"Jazz Rhône-Alpes",
-"L'Amphithéâtre",
-"JDS concerts (10 pages)",
-"fest.fr 10 communes + Voiron (12 pages) et 4 fiches",
-"Office de tourisme du Pays voironnais (4 fiches)",
-"Salons, Noël, brocantes, AllEvents, Eventbrite, Echosciences, musées, JDS activités (29 pages)",
-"Sport (15 pages)"
-],
+"heure": "2026-12-18T03:41:40+01:00",
+"publication_partielle": "2026-12-18T03:48:45+01:00",
+"relues": [],
 "non_lues": [
-"La Vence Scène (erreur serveur)",
-"Fnac Spectacles Grenoble et Voiron (robots.txt inaccessible)"
+"Pages en attente du quota (relecture en cours) : L'Ilyade, La Source, Le Prisme, L'Hexagone, L'Amphithéâtre, Austra Rocks, Le Grand Angle, JDS jazz/chanson/reggae/rap, Fnac, fest.fr agenda général et communes, expositions, Eventbrite, AllEvents"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 196,
+"pages_lues": 107,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.63,
-"par_mois": 2.74
+"par_maj": 0.35,
+"par_mois": 1.5
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 7.83,
-"par_mois": 33.88
+"par_maj": 4.27,
+"par_mois": 18.5
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 15.65,
-"par_mois": 67.77
+"par_maj": 8.54,
+"par_mois": 36.99
 }
 ],
-"prudence_haiku_mois": 5.48,
-"kit_tel_quel_haiku_maj": 7.45,
+"prudence_haiku_mois": 3.0,
+"kit_tel_quel_haiku_maj": 4.07,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
