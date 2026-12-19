@@ -11166,204 +11166,6 @@
   },
   {
    "category": "cinema",
-   "title": "La Bola Negra",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Javier Calvo et Javier Ambrossi",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VOST 14h, 17h, 20h"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-07"
-  },
-  {
-   "category": "cinema",
-   "title": "Six mois dans la maison rose et bleue",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie dramatique de Bruno Santamaría Razo",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Comédie dramatique",
-   "seances": {
-    "2026-12-18": "VOST 15h45"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Carmen, l'oiseau rebelle",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Animation de Sébastien Laudenbach",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 17h45"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Demain je tombe amoureux",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie de Martin Provost",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 13h45"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Gabin",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Documentaire de Maxence Voiseux",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Documentaire",
-   "seances": {
-    "2026-12-18": "VF 13h45"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Viendra la révolution",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Documentaire de Pegah Ahangarani",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Documentaire",
-   "seances": {
-    "2026-12-18": "VOST 14h"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "cinema",
-   "title": "Mariage au goût d'orange",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie dramatique de Christophe Honoré",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Comédie dramatique",
-   "seances": {
-    "2026-12-18": "VF 15h50, 18h, 20h40"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "cinema",
-   "title": "Fatherland",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Pawel Pawlikowski",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VOST 15h50, 17h25, 19h"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "cinema",
-   "title": "Merci d'être venu",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Documentaire de Alain Cavalier",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Documentaire",
-   "seances": {
-    "2026-12-18": "VF 19h25"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Wildwood : La Prophétie de la forêt",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Animation de Travis Knight",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VOST 20h15"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "cinema",
-   "title": "Les Horizons disparus",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Documentaire de Julien Elie",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Documentaire",
-   "seances": {
-    "2026-12-18": "VOST 21h"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "cinema",
    "title": "Dune : Troisième partie",
    "venue": "Le Club",
    "town": "Grenoble",
@@ -11373,9 +11175,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Science-fiction",
-   "seances": {
-    "2026-12-18": "VOST 13h10, 18h10, 21h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -11391,9 +11191,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie dramatique",
-   "seances": {
-    "2026-12-18": "VOST 14h, 16h15, 18h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -11409,9 +11207,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VOST 15h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -11427,9 +11223,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-18": "VOST 11h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11445,9 +11239,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Biopic",
-   "seances": {
-    "2026-12-18": "VOST 11h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-12"
@@ -11463,9 +11255,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-18": "VOST 13h20, 19h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11481,9 +11271,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie dramatique",
-   "seances": {
-    "2026-12-18": "VOST 14h10"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-09"
@@ -11499,9 +11287,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie dramatique",
-   "seances": {
-    "2026-12-18": "VOST 21h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11517,9 +11303,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 9h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -11535,9 +11319,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 11h20, 16h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11553,9 +11335,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 11h30, 15h50, 18h30, 21h10"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-09"
@@ -11571,9 +11351,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 13h30, 18h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-03"
@@ -11589,9 +11367,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie dramatique",
-   "seances": {
-    "2026-12-18": "VF 16h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-03"
@@ -11607,9 +11383,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 17h20"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-03"
@@ -11625,9 +11399,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 21h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11643,9 +11415,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Science-fiction",
-   "seances": {
-    "2026-12-18": "VF 10h15, 13h, 16h45, 20h ; VOST 9h45, 13h30, 16h10, 19h20, 21h, 22h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -11661,9 +11431,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Action",
-   "seances": {
-    "2026-12-18": "VF 10h30, 15h, 17h15, 22h ; VOST 10h, 13h45, 18h30, 20h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -11679,9 +11447,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 10h30 ; VOST 14h, 17h30, 20h40"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -11697,9 +11463,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 14h30 ; VOST 10h, 17h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-09"
@@ -11715,9 +11479,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 10h30, 13h30, 16h30, 19h30, 22h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -11733,9 +11495,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 10h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11751,9 +11511,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 10h45, 13h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11769,9 +11527,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-18": "VF 11h, 22h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11787,9 +11543,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 13h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -11805,9 +11559,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 13h15, 15h30, 17h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11823,9 +11575,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 14h, 16h30, 19h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11841,9 +11591,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Action",
-   "seances": {
-    "2026-12-18": "VF 18h50 ; VOST 15h30, 22h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11859,9 +11607,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-18": "VOST 19h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11877,9 +11623,7 @@
    "source": "AlloCiné",
    "price": "16,10 €",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 21h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11895,9 +11639,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Science-fiction",
-   "seances": {
-    "2026-12-18": "VF 10h15, 13h45, 14h15, 16h10, 19h20, 20h15, 22h30 ; VOST 9h45, 13h, 17h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -11913,9 +11655,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Action",
-   "seances": {
-    "2026-12-18": "VF 10h, 10h45, 13h30, 14h30, 17h, 17h30, 18h, 19h, 20h30, 20h45, 21h30 ; VOST 10h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -11931,9 +11671,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 10h30, 15h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -11949,9 +11687,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Action",
-   "seances": {
-    "2026-12-18": "VF 10h45, 14h15, 17h45, 21h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11967,9 +11703,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 10h45, 13h30, 15h45, 17h45, 20h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-30"
@@ -11985,9 +11719,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 10h45, 13h25, 16h, 18h30, 21h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -12003,9 +11735,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 11h, 14h30, 16h, 18h15, 21h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -12021,9 +11751,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 11h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-09"
@@ -12039,9 +11767,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 11h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -12057,9 +11783,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 13h, 17h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-30"
@@ -12075,9 +11799,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 13h15, 19h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -12093,9 +11815,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 14h, 16h45, 22h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -12111,9 +11831,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-18": "VF 19h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -12129,9 +11847,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Fantastique",
-   "seances": {
-    "2026-12-18": "VF 22h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -12147,9 +11863,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Épouvante-horreur",
-   "seances": {
-    "2026-12-18": "VF 22h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -12165,9 +11879,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Action",
-   "seances": {
-    "2026-12-18": "VF 22h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-30"
@@ -12183,9 +11895,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Action",
-   "seances": {
-    "2026-12-18": "VF 15h15, 18h10, 21h ; VOST 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-17"
@@ -12201,9 +11911,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Science-fiction",
-   "seances": {
-    "2026-12-18": "VF 15h20, 18h10, 21h ; VOST 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-17"
@@ -12219,9 +11927,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 13h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-14"
@@ -12237,9 +11943,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 13h55"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-17"
@@ -12255,9 +11959,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Action",
-   "seances": {
-    "2026-12-18": "VF 17h ; VOST 14h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-29"
@@ -12273,9 +11975,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 14h, 15h45, 17h25, 19h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-03"
@@ -12291,9 +11991,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 14h05, 16h05, 18h05, 20h05"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-29"
@@ -12309,9 +12007,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 20h50"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-11-29"
@@ -12327,9 +12023,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VOST 13h40, 19h20"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12345,9 +12039,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie dramatique",
-   "seances": {
-    "2026-12-18": "VF 14h, 20h15"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -12363,9 +12055,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 14h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12381,9 +12071,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 17h30, 19h50"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12399,84 +12087,10 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-18": "VF 17h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-05"
-  },
-  {
-   "category": "cinema",
-   "title": "Avengers: Doomsday",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "description": "Action de Joe et Anthony Russo",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Action",
-   "seances": {
-    "2026-12-18": "VF 16h, 19h30"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-18"
-  },
-  {
-   "category": "cinema",
-   "title": "Jupiter",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "description": "Thriller de Alexandre Smia",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Thriller",
-   "seances": {
-    "2026-12-18": "VF 14h30"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-17"
-  },
-  {
-   "category": "cinema",
-   "title": "Ma toute petite école",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "description": "Documentaire de Pascal Plisson",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Documentaire",
-   "seances": {
-    "2026-12-18": "VF 15h, 17h30"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-17"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Chat chapeauté",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "description": "Animation de Alessandro Carloni et Erica Rivinoja",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Animation",
-   "seances": {
-    "2026-12-18": "VF 20h"
-   },
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "added": "2026-12-18"
   },
   {
    "category": "spectacle",
@@ -12870,9 +12484,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Action, Aventure",
-   "seances": {
-    "2026-12-18": "VF 13h40, 18h30, 19h50, 21h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12888,9 +12500,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Action, Aventure, Science-fiction",
-   "seances": {
-    "2026-12-18": "VF 13h40, 18h15, 20h10, 21h30"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12906,9 +12516,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Action, Aventure, Drame",
-   "seances": {
-    "2026-12-18": "VF 13h40, 20h"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12924,9 +12532,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-18": "VF 13h50"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -12942,9 +12548,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation, Aventure, Comédie",
-   "seances": {
-    "2026-12-18": "VF 14h, 17h45, 19h40"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12960,9 +12564,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Animation, Aventure, Comédie",
-   "seances": {
-    "2026-12-18": "VF 14h, 17h45"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12978,13 +12580,263 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-18": "VF 21h40"
-   },
+   "seances": {},
    "start": "2026-12-18",
    "end": "2026-12-22",
    "added": "2026-12-05"
+  },
+  {
+   "category": "cinema",
+   "title": "La Bola Negra",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Drame de Javier Calvo et Javier Ambrossi",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame",
+   "seances": {
+    "2026-12-19": "VOST 14h, 17h, 20h"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-07"
+  },
+  {
+   "category": "cinema",
+   "title": "Carmen, l'oiseau rebelle",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Animation de Sébastien Laudenbach",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Animation",
+   "seances": {
+    "2026-12-19": "VF 14h30, 16h15"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Six mois dans la maison rose et bleue",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Comédie dramatique de Bruno Santamaría Razo",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Comédie dramatique",
+   "seances": {
+    "2026-12-19": "VOST 18h45"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Mariage au goût d'orange",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Comédie dramatique de Christophe Honoré",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Comédie dramatique",
+   "seances": {
+    "2026-12-19": "VF 13h45, 18h10, 20h45"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "Wildwood : La Prophétie de la forêt",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Animation de Travis Knight",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Animation",
+   "seances": {
+    "2026-12-19": "VF 14h15 ; VOST 20h20"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "Fatherland",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Drame de Pawel Pawlikowski",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame",
+   "seances": {
+    "2026-12-19": "VOST 16h, 18h, 19h35"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-11-30"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Noël d'Ernest et Célestine",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Animation de Aurélie Raphaël",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Animation",
+   "seances": {
+    "2026-12-19": "VF 16h40"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Gruffalo, de père en fils",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Animation de Jakob Schuh, Max Lang et Johannes Weiland",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Animation",
+   "seances": {
+    "2026-12-19": "VF 17h35"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Viendra la révolution",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "description": "Documentaire de Pegah Ahangarani",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Documentaire",
+   "seances": {
+    "2026-12-19": "VOST 21h10"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "Avengers: Doomsday",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "description": "Action de Joe et Anthony Russo",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Action",
+   "seances": {
+    "2026-12-19": "VF 17h, 20h30"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "cinema",
+   "title": "La Bola Negra",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "description": "Drame de Javier Calvo et Javier Ambrossi",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame",
+   "seances": {
+    "2026-12-19": "VOST 20h"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-17"
+  },
+  {
+   "category": "cinema",
+   "title": "Billie, à la croisée des mondes",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Animation",
+   "seances": {
+    "2026-12-19": "VF 14h30"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Chat chapeauté",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "description": "Animation de Alessandro Carloni et Erica Rivinoja",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Animation",
+   "seances": {
+    "2026-12-19": "VF 15h"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "cinema",
+   "title": "Jupiter",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "description": "Thriller de Alexandre Smia",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Thriller",
+   "seances": {
+    "2026-12-19": "VF 17h30"
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "added": "2026-12-17"
   }
  ],
- "cinema_maj": "2026-12-18T08:53:47Z"
+ "cinema_maj": "2026-12-19T08:48:47Z"
 }
