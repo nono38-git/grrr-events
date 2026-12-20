@@ -1,931 +1,1114 @@
 {
-"updated": "2026-12-20T02:50:08Z",
-"jour": "2026-12-20",
-"avant": 871,
-"apres": 827,
-"categories": [
-{
-"cat": "concert",
-"avant": 337,
-"apres": 315,
-"plus": 5,
-"moins": 27
-},
-{
-"cat": "spectacle",
-"avant": 250,
-"apres": 244,
-"plus": 2,
-"moins": 8
-},
-{
-"cat": "autre",
-"avant": 92,
-"apres": 79,
-"plus": 5,
-"moins": 18
-},
-{
-"cat": "sport",
-"avant": 75,
-"apres": 74,
-"plus": 0,
-"moins": 1
-},
-{
-"cat": "exposition",
-"avant": 26,
-"apres": 25,
-"plus": 0,
-"moins": 1
-},
-{
-"cat": "salon",
-"avant": 12,
-"apres": 12,
-"plus": 0,
-"moins": 0
-},
-{
-"cat": "cinema",
-"avant": 79,
-"apres": 78,
-"plus": 3,
-"moins": 4
-}
-],
-"alerte": [
-{
-"category": "autre",
-"title": "Openmix4o4",
-"start": "2026-12-25",
-"time": "20h",
-"venue": "Le 404",
-"town": "Grenoble",
-"price": "Gratuit",
-"url": "https://shotgun.live/en/events/open-mix-4-o-12"
-}
-],
-"ajouts": [
-{
-"category": "concert",
-"title": "Festival Détours de Babel : A Mountain in a Mustard Seed",
-"start": "2027-03-16",
-"time": "20h",
-"venue": "La Belle Électrique (La Face B)",
-"town": "Grenoble",
-"genre": "World / Jazz",
-"price": "16 à 21 €",
-"url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-marthe"
-},
-{
-"category": "concert",
-"title": "C'est Francis BB",
-"start": "2027-03-31",
-"time": "20h",
-"venue": "Théâtre municipal de Grenoble",
-"town": "Grenoble",
-"genre": "World",
-"price": "5 à 16 €",
-"url": "https://www.infoconcert.com/concerts/concert-cest-francis-bb-grenoble-1941969"
-},
-{
-"category": "concert",
-"title": "Klone + Dirty Sound Magnet",
-"start": "2027-04-02",
-"time": "19h",
-"venue": "Austra Rocks",
-"town": "Saint-Martin-d'Hères",
-"genre": "Metal progressif",
-"price": "26 à 28 €",
-"url": "https://shotgun.live/en/events/klone-dirty-sound-magnet"
-},
-{
-"category": "concert",
-"title": "Changeline + 1re partie",
-"start": "2027-04-09",
-"time": "19h",
-"venue": "Austra Rocks",
-"town": "Saint-Martin-d'Hères",
-"genre": "Pop-rap",
-"price": "19 à 22 €",
-"url": "https://shotgun.live/en/events/changeline-1-ere-partie"
-},
-{
-"category": "concert",
-"title": "Ninho",
-"start": "2027-11-06",
-"time": "20h",
-"venue": "Palais des Sports",
-"town": "Grenoble",
-"genre": "Rap",
-"url": "https://concerts50.com/show/ninho-in-grenoble-tickets-nov-06-2027"
-},
-{
-"category": "spectacle",
-"title": "Zone critique - Le Vivant - Cie Le Gravillon",
-"start": "2027-03-11",
-"time": "19h30",
-"venue": "Maison de la Musique",
-"town": "Meylan",
-"url": "https://www.theatre-hexagone.eu/gestionnaire-des-evenements-soiree-double/zone-critique"
-},
-{
-"category": "spectacle",
-"title": "Melha Bedia",
-"start": "2028-10-06",
-"time": "20h",
-"venue": "Alpexpo (Auditorium)",
-"town": "Grenoble",
-"genre": "Humour",
-"price": "35,20 à 42,20 €",
-"url": "https://www.summum-grenoble.com/evenements/melha-bedia/"
-},
-{
-"category": "autre",
-"title": "Last Openmix4o4 2026",
-"start": "2026-12-23",
-"time": "20h",
-"venue": "Le 404",
-"town": "Grenoble",
-"genre": "Acid techno",
-"price": "Gratuit",
-"url": "https://shotgun.live/en/events/open-mix-4-o-13"
-},
-{
-"category": "autre",
-"title": "Cinéma écran mobile : A jamais les premières",
-"start": "2027-01-08",
-"time": "20h30",
-"venue": "Salle des fêtes",
-"town": "Saint-Laurent-en-Royans",
-"price": "6 à 7 €",
-"url": "https://asso-anim-slr.fr/"
-},
-{
-"category": "autre",
-"title": "Fenêtre Ouverte - Compagnie de l'ArroZoir",
-"start": "2027-01-21",
-"time": "11h",
-"venue": "Office du Tourisme",
-"town": "La Chapelle-en-Vercors",
-"url": "https://radioroyansvercors.fr/episodes/decouvrez-le-musee-des-objets-royans-vercors/"
-},
-{
-"category": "autre",
-"title": "Full Moon ski de fond",
-"start": "2027-01-23",
-"time": "17h",
-"venue": "Espace Nordique d'Herbouilly",
-"town": "Saint-Martin-en-Vercors",
-"price": "7 €",
-"url": "https://www.lesstationsdeladrome.fr/"
-},
-{
-"category": "autre",
-"title": "Fenêtre Ouverte - Compagnie de l'ArroZoir",
-"start": "2027-02-07",
-"time": "16h30",
-"venue": "grange Marcon",
-"town": "Saint-Julien-en-Vercors",
-"url": "https://radioroyansvercors.fr/episodes/decouvrez-le-musee-des-objets-royans-vercors/"
-},
-{
-"category": "cinema",
-"title": "Barça Zou",
-"start": "2026-12-20",
-"end": "2026-12-22",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Comédie",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Coup de foudre à Notting Hill",
-"start": "2026-12-20",
-"end": "2026-12-22",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Comédie romantique",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "La Vallée des loups",
-"start": "2026-12-20",
-"end": "2026-12-22",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Documentaire",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-}
-],
-"retires": [
-{
-"category": "spectacle",
-"title": "Melha Bedia",
-"start": "2028-02-17",
-"time": "20h",
-"venue": "Alpexpo (Auditorium)",
-"town": "Grenoble",
-"price": "35,20 € à 42,20 €",
-"url": "https://www.summum-grenoble.com/evenements/melha-bedia/"
-},
-{
-"category": "autre",
-"title": "Openmix4o4",
-"start": "2026-12-25",
-"time": "20h",
-"venue": "Le 404",
-"town": "Grenoble",
-"price": "Gratuit",
-"url": "https://shotgun.live/en/events/open-mix-4-o-12"
-},
-{
-"category": "autre",
-"title": "Apéromix : Moodfino",
-"start": "2027-01-05",
-"time": "20h",
-"venue": "La Belle Électrique (La Face B)",
-"town": "Grenoble",
-"genre": "DJ set",
-"url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-moodfino"
-},
-{
-"category": "cinema",
-"title": "Anatomie d'une chute",
-"start": "2026-12-18",
-"end": "2026-12-22",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Drame",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Everybody Digs Bill Evans",
-"start": "2026-12-18",
-"end": "2026-12-22",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Biopic",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Mon fils président",
-"start": "2026-12-18",
-"end": "2026-12-22",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Comédie",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Tanger blues",
-"start": "2026-12-18",
-"end": "2026-12-22",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Comédie dramatique",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-}
-],
-"passes": [
-{
-"category": "concert",
-"title": "128 BPM - Let There Be House (DJ set house)",
-"start": "2026-12-18",
-"time": "20h30",
-"venue": "Le Trankilou",
-"town": "Grenoble",
-"genre": "Électro",
-"price": "Prix libre",
-"url": "https://allevents.in/grenoble/128-bpm-let-there-be-house-⌜dj-set-house⌟/200031143953030"
-},
-{
-"category": "concert",
-"title": "Basement #8",
-"start": "2026-12-18",
-"time": "23h",
-"venue": "L'Ampérage",
-"town": "Grenoble",
-"genre": "Rap",
-"url": "https://www.amperage.fr/evenements/basement-8/"
-},
-{
-"category": "concert",
-"title": "Concerts de Noël 2026 – Harmonie d'Eybens-Poisat",
-"start": "2026-12-18",
-"end": "2026-12-19",
-"venue": "L'Odyssée",
-"town": "Eybens",
-"url": "https://allevents.in/grenoble/fine-arts"
-},
-{
-"category": "concert",
-"title": "Drum & Bass Xmas Party w/ Aphrodite",
-"start": "2026-12-18",
-"time": "23h",
-"venue": "Le Drak-Art",
-"town": "Grenoble",
-"genre": "Électro",
-"url": "https://allevents.in/grenoble/drum-and-bass-xmas-party-w-aphrodite-and-more/200031136397053"
-},
-{
-"category": "concert",
-"title": "Joey Gluten + Krav Boca + Tedaak + Ponderale",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "L'Ilyade",
-"town": "Seyssinet-Pariset",
-"genre": "Punk",
-"url": "https://www.lilyade.fr/evenements/joey-gluten-krav-boca-tedaak-ponderale/"
-},
-{
-"category": "concert",
-"title": "La Face B : Up Tight Xmas Party",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "La Belle Électrique (La Face B)",
-"town": "Grenoble",
-"genre": "Soul / Rock / Funk",
-"url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-up-tight-xmas-party"
-},
-{
-"category": "concert",
-"title": "Les banquets sauvages de Noël avec concert intimiste",
-"start": "2026-12-18",
-"time": "19h",
-"venue": "Le Café des Eaux Sauvages",
-"town": "Bilieu",
-"price": "à partir de 35 €",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-banquets-sauvages-de-noel-avec-concert-intimiste/"
-},
-{
-"category": "concert",
-"title": "Linh",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "Alpexpo (Auditorium)",
-"town": "Grenoble",
-"genre": "Pop",
-"price": "43 €",
-"url": "https://www.summum-grenoble.com/evenements/linh/"
-},
-{
-"category": "concert",
-"title": "Léman + Bouki",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "La Belle Électrique",
-"town": "Grenoble",
-"genre": "Pop",
-"url": "https://www.la-belle-electrique.com/fr/agenda/leman"
-},
-{
-"category": "concert",
-"title": "Pasha Disco Club fête Noël",
-"start": "2026-12-18",
-"time": "20h-23h",
-"venue": "La Salle Noire",
-"town": "Grenoble",
-"genre": "Disco funk",
-"price": "16 € (réduit 12 €)",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/pasha-disco-club-revient-pour-feter-noel-7970962/"
-},
-{
-"category": "concert",
-"title": "Quintette Nuages de Swing",
-"start": "2026-12-18",
-"time": "20h30",
-"venue": "L'Atrium",
-"town": "Le Fontanil-Cornillon",
-"genre": "Swing",
-"url": "https://www.jazz-rhone-alpes.com/events/le-quintette-nuages-de-swing/"
-},
-{
-"category": "concert",
-"title": "Soirée Santa's Ride",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "Titi Twister",
-"town": "Le Fontanil-Cornillon",
-"genre": "Funk",
-"url": "https://www.titi-twister.fr/evenement/santas-ride-avant-noel-tout-est-permis/"
-},
-{
-"category": "concert",
-"title": "Soirée techno : Cefyu Wizeucy + Paullisaak + Bark",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "Minimistant",
-"town": "Grenoble",
-"genre": "Électro",
-"price": "Gratuit",
-"url": "https://allevents.in/grenoble/soirée-techno-3-artistes-3-univers-techno/200031190912917"
-},
-{
-"category": "concert",
-"title": "Sound System Therapy #24 : Nick Manasseh / Woodblocks Sound",
-"start": "2026-12-18",
-"time": "18h",
-"venue": "EVE (Espace Vie Étudiante)",
-"town": "Saint-Martin-d'Hères",
-"genre": "Reggae",
-"url": "https://allevents.in/grenoble/sound-system-therapy-24-nick-manasseh-woodblocks-sound/200031150515335"
-},
-{
-"category": "concert",
-"title": "Walid Ben Selim",
-"start": "2026-12-18",
-"time": "20h30",
-"venue": "La Source",
-"town": "Fontaine",
-"genre": "Rap",
-"price": "11 €",
-"url": "https://shotgun.live/en/events/walid-ben-selim"
-},
-{
-"category": "concert",
-"title": "404 - High Voltage",
-"start": "2026-12-19",
-"time": "20h",
-"venue": "Le 404",
-"town": "Grenoble",
-"genre": "Psytrance",
-"price": "Gratuit",
-"url": "https://shotgun.live/en/events/404-high-voltage"
-},
-{
-"category": "concert",
-"title": "Apéromix Subzero Frequency : core, tekno, tribe",
-"start": "2026-12-19",
-"time": "20h",
-"venue": "Le Jungle Café",
-"town": "Grenoble",
-"genre": "Électro",
-"price": "Gratuit",
-"url": "https://allevents.in/grenoble/apéromix-subzero-frquency-core-tekno-tribe/200031235602300"
-},
-{
-"category": "concert",
-"title": "Beau Sexe + invité·es",
-"start": "2026-12-19",
-"time": "20h",
-"venue": "L'Ampérage",
-"town": "Grenoble",
-"genre": "Indie rock",
-"price": "10,50 €",
-"url": "https://www.amperage.fr/evenements/beau-sexe-invite-e-s/"
-},
-{
-"category": "concert",
-"title": "Big Easy",
-"start": "2026-12-19",
-"venue": "Voiron",
-"town": "Voiron",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-big-easy/"
-},
-{
-"category": "concert",
-"title": "Black Cat Bone",
-"start": "2026-12-19",
-"time": "20h30",
-"venue": "Café des Arts",
-"town": "Grenoble",
-"genre": "Blues",
-"url": "https://www.jazz-rhone-alpes.com/events/black-cat-bone/"
-},
-{
-"category": "concert",
-"title": "Concert de Noël : carte blanche à Sandra Chamoux",
-"start": "2026-12-19",
-"time": "16h00",
-"venue": "Musée dauphinois",
-"town": "Grenoble",
-"price": "Gratuit",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/concert-de-noel-carte-blanche-a-sandra-chamoux-7973017/"
-},
-{
-"category": "concert",
-"title": "Les concerts du samedi : Duo Davirco",
-"start": "2026-12-19",
-"time": "11h",
-"venue": "Moirans",
-"town": "Moirans",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-concerts-du-samedi-duo-davirco/"
-},
-{
-"category": "concert",
-"title": "Lou Mbithé, Laurent Courtois",
-"start": "2026-12-19",
-"time": "19h30",
-"venue": "Tullins",
-"town": "Tullins",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-lou-mbithe-laurent-courtois/"
-},
-{
-"category": "concert",
-"title": "Mecanik Skankers",
-"start": "2026-12-19",
-"time": "21h",
-"venue": "Titi Twister",
-"town": "Le Fontanil-Cornillon",
-"genre": "Ska reggae",
-"price": "12 à 14 €",
-"url": "https://www.titi-twister.fr/evenement/mecanik-skankers/"
-},
-{
-"category": "concert",
-"title": "Mister Mat : À ma façon",
-"start": "2026-12-19",
-"time": "16h",
-"venue": "Bilieu",
-"town": "Bilieu",
-"genre": "Chanson",
-"price": "à partir de 30 €",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/mister-mat-masterclass-et-ou-concert-a-ma-facon/"
-},
-{
-"category": "concert",
-"title": "OXIA + JANERET + YANNICK BAUDINO + SOPHIA BEN",
-"start": "2026-12-19",
-"time": "23h30",
-"venue": "La Belle Électrique",
-"town": "Grenoble",
-"genre": "House / Techno",
-"url": "https://www.la-belle-electrique.com/fr/agenda/oxia-janeret-yannick-baudino-sophia-ben"
-},
-{
-"category": "concert",
-"title": "Symphonie africaine",
-"start": "2026-12-19",
-"time": "20h",
-"venue": "MC2",
-"town": "Grenoble",
-"genre": "Musique du monde",
-"url": "https://www.jazz-rhone-alpes.com/events/symphonie-africaine/"
-},
-{
-"category": "spectacle",
-"title": "La Bouche",
-"start": "2026-12-17",
-"end": "2026-12-19",
-"venue": "MC2",
-"town": "Grenoble",
-"genre": "Cabaret",
-"url": "https://www.mc2grenoble.fr/spectacle/la-bouche/2026-12-17/"
-},
-{
-"category": "spectacle",
-"title": "Après nous l'déluge",
-"start": "2026-12-18",
-"time": "18h30",
-"venue": "L'Oriel",
-"town": "Varces-Allières-et-Risset",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/apres-nous-l-deluge-8056884/"
-},
-{
-"category": "spectacle",
-"title": "Carte blanche à Marie Aimée du Halgouët",
-"start": "2026-12-18",
-"time": "20h30",
-"venue": "Florilège Café-théâtre",
-"town": "Grenoble",
-"url": "https://www.fest.fr/carte-blanche-marie-aimee-du-halgouet-florilege-cafe-theatre-2748543.html"
-},
-{
-"category": "spectacle",
-"title": "Catch d'impro : Bars de Rires",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "Au Perchoir",
-"town": "Crolles",
-"genre": "Impro",
-"price": "Gratuit",
-"url": "https://www.eventbrite.com/e/billets-catch-dimpro-bars-de-rires-1998871980903"
-},
-{
-"category": "spectacle",
-"title": "Laurent Garbarino - Confidences gênantes",
-"start": "2026-12-18",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/laurent-garbarino-confidences-genantes-1787597_A"
-},
-{
-"category": "spectacle",
-"title": "Soirée contes : Sous l'arbre à histoires",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "Bibliothèque de Moirans",
-"town": "Moirans",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/soiree-contes/"
-},
-{
-"category": "spectacle",
-"title": "Spectacle de Noël du Conservatoire",
-"start": "2026-12-18",
-"time": "20h00",
-"venue": "L'Amphithéâtre",
-"town": "Le Pont-de-Claix",
-"price": "Gratuit",
-"url": "https://www.pontdeclaix.fr/sites/default/files/2026-08/AMPHI_plaquette_2026_WEB.pdf"
-},
-{
-"category": "autre",
-"title": "Vente de documents de la bibliothèque",
-"start": "2026-12-16",
-"end": "2026-12-19",
-"time": "aux heures d'ouverture (mer. 10h-12h et 14h-18h)",
-"venue": "Bibliothèque-ludothèque (La Pléiade)",
-"town": "Tullins",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/vente-de-documents/"
-},
-{
-"category": "autre",
-"title": "Carton plein sous le sapin : bingo scientifique de Noël",
-"start": "2026-12-18",
-"time": "18h30",
-"venue": "Nemeton - Biolab Café",
-"town": "Grenoble",
-"price": "13,50 à 15 €",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/carton-plein-sous-le-sapin-un-bingo-scientifique-de-noel-et-des-lots-a-gagner-8021815/"
-},
-{
-"category": "autre",
-"title": "Cinéma écran mobile \"il faut brûler maman\"",
-"start": "2026-12-18",
-"time": "20h30",
-"venue": "Salle des fêtes",
-"town": "Saint-Laurent-en-Royans",
-"price": "6 à 7 €",
-"url": "https://asso-anim-slr.fr/"
-},
-{
-"category": "autre",
-"title": "Cinéma écran mobile \"le corset\"",
-"start": "2026-12-18",
-"time": "18h30",
-"venue": "Salle des fêtes",
-"town": "Saint-Laurent-en-Royans",
-"price": "6 à 7 €",
-"url": "https://asso-anim-slr.fr/"
-},
-{
-"category": "autre",
-"title": "Concert de fin d'année - Midis by GIANT",
-"start": "2026-12-18",
-"venue": "Maison Minatec",
-"town": "Grenoble",
-"genre": "Concert",
-"url": "https://www.echosciences-grenoble.fr/evenements/concert-de-fin-d-annee-midis-by-giant"
-},
-{
-"category": "autre",
-"title": "DJ set disco-house Électro Gang au marché de Noël",
-"start": "2026-12-18",
-"time": "18h30",
-"venue": "Place Victor-Hugo",
-"town": "Grenoble",
-"price": "Accès libre",
-"url": "https://www.alpes-isere.com/?p=23273"
-},
-{
-"category": "autre",
-"title": "Le Marché Flaubert fête Noël",
-"start": "2026-12-18",
-"time": "16h",
-"venue": "La Bifurk",
-"town": "Grenoble",
-"url": "https://allevents.in/grenoble/le-marché-flaubert-fête-noël/200031137441453"
-},
-{
-"category": "autre",
-"title": "Le climat en images : formes et représentations visuelles",
-"start": "2026-12-18",
-"venue": "Gières",
-"town": "Gières",
-"genre": "Séminaire",
-"url": "https://www.echosciences-grenoble.fr/communautes/humagora/evenements/le-climat-en-images-formes-et-representations-visuelles"
-},
-{
-"category": "autre",
-"title": "Openmix4o4",
-"start": "2026-12-18",
-"time": "20h",
-"venue": "Le 404",
-"town": "Grenoble",
-"price": "Gratuit",
-"url": "https://shotgun.live/en/events/open-mix-4-o-11"
-},
-{
-"category": "autre",
-"title": "Spectacle sons et lumières des fêtes de Rives",
-"start": "2026-12-18",
-"time": "19h30",
-"venue": "Place de la Libération",
-"town": "Rives",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-sons-et-lumieres-des-fetes-de-rives/"
-},
-{
-"category": "autre",
-"title": "Fenêtre ouverte",
-"start": "2026-12-19",
-"time": "18h",
-"venue": "L'Artsolite",
-"town": "Saint-Jean-en-Royans",
-"url": "http://lartsolite.com/"
-},
-{
-"category": "autre",
-"title": "Festival Hotte de Notes",
-"start": "2026-12-19",
-"time": "11h30",
-"venue": "Voiron",
-"town": "Voiron",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/festival-hotte-de-notes/"
-},
-{
-"category": "autre",
-"title": "Marché aux livres et vinyles",
-"start": "2026-12-19",
-"venue": "Grenoble",
-"town": "Grenoble",
-"genre": "Marché aux livres",
-"url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles"
-},
-{
-"category": "autre",
-"title": "Soirée West Coast Swing",
-"start": "2026-12-19",
-"time": "21h30",
-"venue": "Grimaldi Danse Club",
-"town": "Sassenage",
-"price": "7 à 10 €",
-"url": "https://allevents.in/grenoble/soirée-west-coast-swing/200031131836319"
-},
-{
-"category": "autre",
-"title": "Spectacle pyrotechnique : Le secret d'Antovia",
-"start": "2026-12-19",
-"time": "19h30",
-"venue": "Voiron",
-"town": "Voiron",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-pyrotechnique-le-secret-dantovia/"
-},
-{
-"category": "autre",
-"title": "Visite guidée de l'exposition « Encordés, dans les pas des guides pionniers »",
-"start": "2026-12-19",
-"time": "10h",
-"venue": "Couvent Sainte-Cécile",
-"town": "Grenoble",
-"price": "à partir de 10 €",
-"url": "https://www.jds.fr/grenoble/expos/encordes-dans-les-pas-des-guides-pionniers-visite-guidee-de-l-exposition-sur-les-guides-de-montagne-au-couvent-sainte-cecile-a-grenoble-1894355_A"
-},
-{
-"category": "sport",
-"title": "Runrise Sassenage",
-"start": "2026-12-19",
-"venue": "Sassenage",
-"town": "Sassenage",
-"genre": "Course à pied",
-"url": "https://trainetic.io/courses/runrise-decembre"
-},
-{
-"category": "exposition",
-"title": "Exposition collective de fin d'année",
-"start": "2026-11-25",
-"end": "2026-12-19",
-"time": "dès 14h30",
-"venue": "Voiron",
-"town": "Voiron",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-collective-de-fin-dannee/"
-}
-],
-"fusions": [
-"2028-02-25 · « David Castello-Lopes » (Summum) fusionné avec « David Castello-Lopes » (Alpexpo (Auditorium))",
-"2027-02-04 · « Cataphonie » (L'Hexagone) fusionné avec « Cataphonie » (L'Hexagone)",
-"2027-01-30 · « Soa Bomba » (Titi Twister) fusionné avec « Soa Bomba » (Titi Twister)",
-"2027-01-09 · « Les Enfants du Rock – Night 80's » (Titi Twister) fusionné avec « Les Enfants du Rock – Night 80's » (Titi Twister)",
-"2027-01-16 · « Bande Originale » (Titi Twister) fusionné avec « Bande Originale » (Titi Twister)",
-"2027-01-22 · « Rock'N'Chair » (Titi Twister) fusionné avec « Rock'N'Chair » (Titi Twister)",
-"2027-01-15 · « La Papa Caliente » (Titi Twister) fusionné avec « La Papa Caliente » (Titi Twister)",
-"2027-02-05 · « Jozef Van Wissem + Funeste » (Le Ciel) fusionné avec « Jozef Van Wissem + Funeste » (Le Ciel)",
-"2027-01-08 · « Programme Tchaïkovski : Les Siècles » (Infoconcert) fusionné avec « Programme Tchaïkovski : Les Siècles » (MC2)",
-"2027-01-20 · « Stephan Eicher : seul en scène » (Infoconcert) fusionné avec « Stephan Eicher : seul en scène » (MC2)",
-"2027-01-21 · « Stephan Eicher : seul en scène » (Infoconcert) fusionné avec « Stephan Eicher : seul en scène » (MC2)",
-"2027-01-22 · « Stephan Eicher : seul en scène » (Infoconcert) fusionné avec « Stephan Eicher : seul en scène » (MC2)",
-"2027-01-21 · « Léon Phal » (Infoconcert) fusionné avec « Léon Phal » (La Source)",
-"2027-02-11 · « Vaudou Game » (Infoconcert) fusionné avec « Vaudou Game » (Austra Rocks)",
-"2027-03-31 · « Yael Naim : Solaire » (Infoconcert) fusionné avec « Yael Naim : Solaire » (MC2)",
-"2027-04-09 · « MPL : Bisou Magique » (Infoconcert) fusionné avec « MPL : Bisou Magique » (MC2)",
-"2027-05-12 · « Beethoven, Dvořák : Orchestre de Bâle » (Infoconcert) fusionné avec « Beethoven, Dvořák : Orchestre de Bâle » (MC2)",
-"2027-03-20 · « General Cluster + Charlie's Frontier Fun Town + Ormagoden » (Infoconcert) fusionné avec « General Cluster + Charlie's Frontier Fun Town + Ormagoden » (Austra Rocks)",
-"2027-05-12 · « Manon Lisa » (agendas concerts) fusionné avec « Manon Lisa » (La Source)"
-],
-"notes": [],
-"doublons_main": [],
-"doublons_possibles": [
-"2026-12-31 · « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra) et « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (Grimaldi Danse Club)"
-],
-"synchro": {
-"debut": "2026-12-20T03:38:15+01:00",
-"fin": "2026-12-20T02:50:16.397134+00:00",
-"duree_min": 12,
-"pages_lues": 114,
-"refus": 82,
-"pages_par_type": [
-{
-"type": "salles",
-"pages": 43
-},
-{
-"type": "fest.fr",
-"pages": 5
-},
-{
-"type": "JDS",
-"pages": 1
-},
-{
-"type": "activités",
-"pages": 5
-},
-{
-"type": "sport",
-"pages": 5
-},
-{
-"type": "agendas concerts",
-"pages": 18
-},
-{
-"type": "cinéma",
-"pages": 6
-},
-{
-"type": "Infoconcert",
-"pages": 8
-},
-{
-"type": "Voironnais",
-"pages": 0
-},
-{
-"type": "fiches",
-"pages": 23
-}
-],
-"quota": {
-"atteint": true,
-"heure": "2026-12-20T03:48:43+01:00",
-"publication_partielle": "2026-12-20T03:50:16+01:00",
-"relues": [],
-"non_lues": [
-"JDS (21 rubriques), fest.fr (catégories et communes), Office de tourisme du Pays voironnais, activités (Noël, brocantes, AllEvents, Eventbrite, musées), courses et sport divers, 3 cinémas (Voiron, Espace Aragon) : relecture après l'attente"
-],
-"complete": false
-}
-},
-"cout_api": {
-"pages_lues": 114,
-"maj_par_mois": 4.33,
-"modeles": [
-{
-"modele": "Haiku",
-"note": "conseillé",
-"par_maj": 0.37,
-"par_mois": 1.6
-},
-{
-"modele": "Sonnet",
-"note": "plus fort",
-"par_maj": 4.55,
-"par_mois": 19.71
-},
-{
-"modele": "Opus",
-"note": "le plus fort",
-"par_maj": 9.1,
-"par_mois": 39.41
-}
-],
-"prudence_haiku_mois": 3.2,
-"kit_tel_quel_haiku_maj": 4.33,
-"base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
-}
+ "updated": "2026-12-20T03:48:25Z",
+ "jour": "2026-12-20",
+ "avant": 871,
+ "apres": 838,
+ "categories": [
+  {
+   "cat": "concert",
+   "avant": 337,
+   "apres": 318,
+   "plus": 8,
+   "moins": 27
+  },
+  {
+   "cat": "spectacle",
+   "avant": 250,
+   "apres": 247,
+   "plus": 5,
+   "moins": 8
+  },
+  {
+   "cat": "autre",
+   "avant": 92,
+   "apres": 81,
+   "plus": 10,
+   "moins": 21
+  },
+  {
+   "cat": "sport",
+   "avant": 75,
+   "apres": 75,
+   "plus": 1,
+   "moins": 1
+  },
+  {
+   "cat": "exposition",
+   "avant": 26,
+   "apres": 25,
+   "plus": 0,
+   "moins": 1
+  },
+  {
+   "cat": "salon",
+   "avant": 12,
+   "apres": 12,
+   "plus": 0,
+   "moins": 0
+  },
+  {
+   "cat": "cinema",
+   "avant": 79,
+   "apres": 80,
+   "plus": 6,
+   "moins": 5
+  }
+ ],
+ "alerte": [
+  {
+   "category": "autre",
+   "title": "Openmix4o4",
+   "start": "2026-12-25",
+   "time": "20h",
+   "venue": "Le 404",
+   "town": "Grenoble",
+   "price": "Gratuit",
+   "url": "https://shotgun.live/en/events/open-mix-4-o-12"
+  }
+ ],
+ "ajouts": [
+  {
+   "category": "concert",
+   "title": "Dimanche en musique : Schubert et Weber",
+   "start": "2026-12-20",
+   "time": "11h",
+   "venue": "Salle Émile Fontanet (Espace Jacques Barfety)",
+   "town": "Moirans",
+   "genre": "Classique",
+   "price": "5 € (gratuit moins de 18 ans)",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/dimanche-en-musique/"
+  },
+  {
+   "category": "concert",
+   "title": "Fanfare L'Attraction à vents au marché de Noël",
+   "start": "2026-12-24",
+   "time": "14h",
+   "venue": "Place Victor-Hugo",
+   "town": "Grenoble",
+   "genre": "Fanfare",
+   "price": "Gratuit",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/grenoble-3014728/marche-de-noel-de-grenoble-258480/"
+  },
+  {
+   "category": "concert",
+   "title": "Before Réveillon surprise : Rock & plus",
+   "start": "2026-12-31",
+   "time": "20h",
+   "venue": "Barbarins Fourchus (19 rue des Arts-et-Métiers)",
+   "town": "Grenoble",
+   "genre": "Rock",
+   "price": "25 €",
+   "url": "https://barbarins.com/before-reveillon/"
+  },
+  {
+   "category": "concert",
+   "title": "Festival Détours de Babel : A Mountain in a Mustard Seed",
+   "start": "2027-03-16",
+   "time": "20h",
+   "venue": "La Belle Électrique (La Face B)",
+   "town": "Grenoble",
+   "genre": "World / Jazz",
+   "price": "16 à 21 €",
+   "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-marthe"
+  },
+  {
+   "category": "concert",
+   "title": "C'est Francis BB",
+   "start": "2027-03-31",
+   "time": "20h",
+   "venue": "Théâtre municipal de Grenoble",
+   "town": "Grenoble",
+   "genre": "World",
+   "price": "5 à 16 €",
+   "url": "https://www.infoconcert.com/concerts/concert-cest-francis-bb-grenoble-1941969"
+  },
+  {
+   "category": "concert",
+   "title": "Klone + Dirty Sound Magnet",
+   "start": "2027-04-02",
+   "time": "19h",
+   "venue": "Austra Rocks",
+   "town": "Saint-Martin-d'Hères",
+   "genre": "Metal progressif",
+   "price": "26 à 28 €",
+   "url": "https://shotgun.live/en/events/klone-dirty-sound-magnet"
+  },
+  {
+   "category": "concert",
+   "title": "Changeline + 1re partie",
+   "start": "2027-04-09",
+   "time": "19h",
+   "venue": "Austra Rocks",
+   "town": "Saint-Martin-d'Hères",
+   "genre": "Pop-rap",
+   "price": "19 à 22 €",
+   "url": "https://shotgun.live/en/events/changeline-1-ere-partie"
+  },
+  {
+   "category": "concert",
+   "title": "Ninho",
+   "start": "2027-11-06",
+   "time": "20h",
+   "venue": "Palais des Sports",
+   "town": "Grenoble",
+   "genre": "Rap",
+   "url": "https://concerts50.com/show/ninho-in-grenoble-tickets-nov-06-2027"
+  },
+  {
+   "category": "spectacle",
+   "title": "Catch impro : Deux Autruches vs L'Abeille et le Rhinocéros",
+   "start": "2026-12-20",
+   "time": "20h",
+   "venue": "18 rue Colbert",
+   "town": "Grenoble",
+   "genre": "Improvisation",
+   "url": "https://allevents.in/grenoble/catch-impro-deux-autruches-vs-labeille-et-le-rhinocÉros/200031163407025"
+  },
+  {
+   "category": "spectacle",
+   "title": "Zone critique - Le Vivant - Cie Le Gravillon",
+   "start": "2027-03-11",
+   "time": "19h30",
+   "venue": "Maison de la Musique",
+   "town": "Meylan",
+   "url": "https://www.theatre-hexagone.eu/gestionnaire-des-evenements-soiree-double/zone-critique"
+  },
+  {
+   "category": "spectacle",
+   "title": "Charleston Fatal",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "venue": "Comédie de Grenoble",
+   "town": "Grenoble",
+   "genre": "Théâtre",
+   "url": "https://www.jds.fr/grenoble/spectacles/theatre/charleston-fatal-1726549_A"
+  },
+  {
+   "category": "spectacle",
+   "title": "Comment rater sa vie amoureuse",
+   "start": "2027-04-22",
+   "end": "2027-04-25",
+   "venue": "Comédie de Grenoble",
+   "town": "Grenoble",
+   "genre": "Théâtre",
+   "url": "https://www.jds.fr/grenoble/spectacles/theatre/comment-rater-sa-vie-amoureuse-tournee-1788922_A"
+  },
+  {
+   "category": "spectacle",
+   "title": "Melha Bedia",
+   "start": "2028-10-06",
+   "time": "20h",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "genre": "Humour",
+   "price": "35,20 à 42,20 €",
+   "url": "https://www.summum-grenoble.com/evenements/melha-bedia/"
+  },
+  {
+   "category": "autre",
+   "title": "Soirée années 80 et tartiflette",
+   "start": "2026-12-21",
+   "time": "18h30",
+   "venue": "Voiron",
+   "town": "Voiron",
+   "genre": "Soirée",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/soiree-annees-80-et-tartiflette/"
+  },
+  {
+   "category": "autre",
+   "title": "Last Openmix4o4 2026",
+   "start": "2026-12-23",
+   "time": "20h",
+   "venue": "Le 404",
+   "town": "Grenoble",
+   "genre": "Acid techno",
+   "price": "Gratuit",
+   "url": "https://shotgun.live/en/events/open-mix-4-o-13"
+  },
+  {
+   "category": "autre",
+   "title": "Cinéma écran mobile : A jamais les premières",
+   "start": "2027-01-08",
+   "time": "20h30",
+   "venue": "Salle des fêtes",
+   "town": "Saint-Laurent-en-Royans",
+   "price": "6 à 7 €",
+   "url": "https://asso-anim-slr.fr/"
+  },
+  {
+   "category": "autre",
+   "title": "Conférence Midis by GIANT",
+   "start": "2027-01-08",
+   "time": "12h30",
+   "venue": "Maison Minatec (amphithéâtre)",
+   "town": "Grenoble",
+   "genre": "Conférence",
+   "url": "https://www.echosciences-grenoble.fr/evenements/conference-midis-by-giant-1"
+  },
+  {
+   "category": "autre",
+   "title": "Visite flash : Drowning World, Gideon Mendel",
+   "start": "2027-01-08",
+   "time": "12h",
+   "venue": "Musée de la Résistance et de la Déportation de l'Isère",
+   "town": "Grenoble",
+   "genre": "Visite",
+   "url": "https://www.eventbrite.fr/e/billets-drowning-world-gideon-mendel-visite-flash-2007207162656"
+  },
+  {
+   "category": "autre",
+   "title": "Conférence de Caroline Ibos : Hull House, Jane Addams et l'enquête engagée",
+   "start": "2027-01-19",
+   "time": "12h15",
+   "venue": "MSH Alpes (amphithéâtre Andrée Michel)",
+   "town": "Saint-Martin-d'Hères",
+   "genre": "Conférence",
+   "price": "Gratuit",
+   "url": "https://www.echosciences-grenoble.fr/communautes/humagora/evenements/hull-house-jane-addams-et-l-enquete-engagee-les-origines-feministes-de-l-ecole-de-chicago"
+  },
+  {
+   "category": "autre",
+   "title": "Fenêtre Ouverte - Compagnie de l'ArroZoir",
+   "start": "2027-01-21",
+   "time": "11h",
+   "venue": "Office du Tourisme",
+   "town": "La Chapelle-en-Vercors",
+   "url": "https://radioroyansvercors.fr/episodes/decouvrez-le-musee-des-objets-royans-vercors/"
+  },
+  {
+   "category": "autre",
+   "title": "Full Moon ski de fond",
+   "start": "2027-01-23",
+   "time": "17h",
+   "venue": "Espace Nordique d'Herbouilly",
+   "town": "Saint-Martin-en-Vercors",
+   "price": "7 €",
+   "url": "https://www.lesstationsdeladrome.fr/"
+  },
+  {
+   "category": "autre",
+   "title": "Fenêtre Ouverte - Compagnie de l'ArroZoir",
+   "start": "2027-02-07",
+   "time": "16h30",
+   "venue": "grange Marcon",
+   "town": "Saint-Julien-en-Vercors",
+   "url": "https://radioroyansvercors.fr/episodes/decouvrez-le-musee-des-objets-royans-vercors/"
+  },
+  {
+   "category": "autre",
+   "title": "Parlons Parkinson : des causes aux traitements",
+   "start": "2027-02-09",
+   "time": "18h30",
+   "venue": "Grenoble Institut des Neurosciences",
+   "town": "La Tronche",
+   "genre": "Conférence",
+   "price": "Gratuit",
+   "url": "https://www.jds.fr/grenoble/manifestations/conferences/maladie-de-parkinson-actualites-de-la-recherche-tout-public-1894424_A"
+  },
+  {
+   "category": "sport",
+   "title": "FC Grenoble Amazones - Montpellier (Élite 1 féminine)",
+   "start": "2027-03-21",
+   "venue": "Lieu à préciser",
+   "town": "Grenoble",
+   "genre": "Rugby",
+   "url": "https://www.jds.fr/grenoble/sports/matchs/grenoble-montpellier-rugby-elite-1-feminines-1867104_A"
+  },
+  {
+   "category": "cinema",
+   "title": "Angry Birds - La grande envolée",
+   "start": "2026-12-20",
+   "end": "2026-12-22",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Barça Zou",
+   "start": "2026-12-20",
+   "end": "2026-12-22",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Coup de foudre à Notting Hill",
+   "start": "2026-12-20",
+   "end": "2026-12-22",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Comédie romantique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "La Vallée des loups",
+   "start": "2026-12-20",
+   "end": "2026-12-22",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Documentaire",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Noël d'Ernest et Célestine",
+   "start": "2026-12-20",
+   "end": "2026-12-22",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Wild Horse Nine",
+   "start": "2026-12-20",
+   "end": "2026-12-22",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "genre": "Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html"
+  }
+ ],
+ "retires": [
+  {
+   "category": "spectacle",
+   "title": "Melha Bedia",
+   "start": "2028-02-17",
+   "time": "20h",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "price": "35,20 € à 42,20 €",
+   "url": "https://www.summum-grenoble.com/evenements/melha-bedia/"
+  },
+  {
+   "category": "autre",
+   "title": "Openmix4o4",
+   "start": "2026-12-25",
+   "time": "20h",
+   "venue": "Le 404",
+   "town": "Grenoble",
+   "price": "Gratuit",
+   "url": "https://shotgun.live/en/events/open-mix-4-o-12"
+  },
+  {
+   "category": "autre",
+   "title": "Apéromix : Moodfino",
+   "start": "2027-01-05",
+   "time": "20h",
+   "venue": "La Belle Électrique (La Face B)",
+   "town": "Grenoble",
+   "genre": "DJ set",
+   "url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-moodfino"
+  },
+  {
+   "category": "cinema",
+   "title": "Anatomie d'une chute",
+   "start": "2026-12-18",
+   "end": "2026-12-22",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Everybody Digs Bill Evans",
+   "start": "2026-12-18",
+   "end": "2026-12-22",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Biopic",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Mon fils président",
+   "start": "2026-12-18",
+   "end": "2026-12-22",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Tanger blues",
+   "start": "2026-12-18",
+   "end": "2026-12-22",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+  },
+  {
+   "category": "cinema",
+   "title": "Jupiter",
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "genre": "Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+  }
+ ],
+ "passes": [
+  {
+   "category": "concert",
+   "title": "128 BPM - Let There Be House (DJ set house)",
+   "start": "2026-12-18",
+   "time": "20h30",
+   "venue": "Le Trankilou",
+   "town": "Grenoble",
+   "genre": "Électro",
+   "price": "Prix libre",
+   "url": "https://allevents.in/grenoble/128-bpm-let-there-be-house-⌜dj-set-house⌟/200031143953030"
+  },
+  {
+   "category": "concert",
+   "title": "Basement #8",
+   "start": "2026-12-18",
+   "time": "23h",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "genre": "Rap",
+   "url": "https://www.amperage.fr/evenements/basement-8/"
+  },
+  {
+   "category": "concert",
+   "title": "Concerts de Noël 2026 – Harmonie d'Eybens-Poisat",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "venue": "L'Odyssée",
+   "town": "Eybens",
+   "url": "https://allevents.in/grenoble/fine-arts"
+  },
+  {
+   "category": "concert",
+   "title": "Drum & Bass Xmas Party w/ Aphrodite",
+   "start": "2026-12-18",
+   "time": "23h",
+   "venue": "Le Drak-Art",
+   "town": "Grenoble",
+   "genre": "Électro",
+   "url": "https://allevents.in/grenoble/drum-and-bass-xmas-party-w-aphrodite-and-more/200031136397053"
+  },
+  {
+   "category": "concert",
+   "title": "Joey Gluten + Krav Boca + Tedaak + Ponderale",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "L'Ilyade",
+   "town": "Seyssinet-Pariset",
+   "genre": "Punk",
+   "url": "https://www.lilyade.fr/evenements/joey-gluten-krav-boca-tedaak-ponderale/"
+  },
+  {
+   "category": "concert",
+   "title": "La Face B : Up Tight Xmas Party",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "La Belle Électrique (La Face B)",
+   "town": "Grenoble",
+   "genre": "Soul / Rock / Funk",
+   "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-up-tight-xmas-party"
+  },
+  {
+   "category": "concert",
+   "title": "Les banquets sauvages de Noël avec concert intimiste",
+   "start": "2026-12-18",
+   "time": "19h",
+   "venue": "Le Café des Eaux Sauvages",
+   "town": "Bilieu",
+   "price": "à partir de 35 €",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-banquets-sauvages-de-noel-avec-concert-intimiste/"
+  },
+  {
+   "category": "concert",
+   "title": "Linh",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "genre": "Pop",
+   "price": "43 €",
+   "url": "https://www.summum-grenoble.com/evenements/linh/"
+  },
+  {
+   "category": "concert",
+   "title": "Léman + Bouki",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "La Belle Électrique",
+   "town": "Grenoble",
+   "genre": "Pop",
+   "url": "https://www.la-belle-electrique.com/fr/agenda/leman"
+  },
+  {
+   "category": "concert",
+   "title": "Pasha Disco Club fête Noël",
+   "start": "2026-12-18",
+   "time": "20h-23h",
+   "venue": "La Salle Noire",
+   "town": "Grenoble",
+   "genre": "Disco funk",
+   "price": "16 € (réduit 12 €)",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/pasha-disco-club-revient-pour-feter-noel-7970962/"
+  },
+  {
+   "category": "concert",
+   "title": "Quintette Nuages de Swing",
+   "start": "2026-12-18",
+   "time": "20h30",
+   "venue": "L'Atrium",
+   "town": "Le Fontanil-Cornillon",
+   "genre": "Swing",
+   "url": "https://www.jazz-rhone-alpes.com/events/le-quintette-nuages-de-swing/"
+  },
+  {
+   "category": "concert",
+   "title": "Soirée Santa's Ride",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "Titi Twister",
+   "town": "Le Fontanil-Cornillon",
+   "genre": "Funk",
+   "url": "https://www.titi-twister.fr/evenement/santas-ride-avant-noel-tout-est-permis/"
+  },
+  {
+   "category": "concert",
+   "title": "Soirée techno : Cefyu Wizeucy + Paullisaak + Bark",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "Minimistant",
+   "town": "Grenoble",
+   "genre": "Électro",
+   "price": "Gratuit",
+   "url": "https://allevents.in/grenoble/soirée-techno-3-artistes-3-univers-techno/200031190912917"
+  },
+  {
+   "category": "concert",
+   "title": "Sound System Therapy #24 : Nick Manasseh / Woodblocks Sound",
+   "start": "2026-12-18",
+   "time": "18h",
+   "venue": "EVE (Espace Vie Étudiante)",
+   "town": "Saint-Martin-d'Hères",
+   "genre": "Reggae",
+   "url": "https://allevents.in/grenoble/sound-system-therapy-24-nick-manasseh-woodblocks-sound/200031150515335"
+  },
+  {
+   "category": "concert",
+   "title": "Walid Ben Selim",
+   "start": "2026-12-18",
+   "time": "20h30",
+   "venue": "La Source",
+   "town": "Fontaine",
+   "genre": "Rap",
+   "price": "11 €",
+   "url": "https://shotgun.live/en/events/walid-ben-selim"
+  },
+  {
+   "category": "concert",
+   "title": "404 - High Voltage",
+   "start": "2026-12-19",
+   "time": "20h",
+   "venue": "Le 404",
+   "town": "Grenoble",
+   "genre": "Psytrance",
+   "price": "Gratuit",
+   "url": "https://shotgun.live/en/events/404-high-voltage"
+  },
+  {
+   "category": "concert",
+   "title": "Apéromix Subzero Frequency : core, tekno, tribe",
+   "start": "2026-12-19",
+   "time": "20h",
+   "venue": "Le Jungle Café",
+   "town": "Grenoble",
+   "genre": "Électro",
+   "price": "Gratuit",
+   "url": "https://allevents.in/grenoble/apéromix-subzero-frquency-core-tekno-tribe/200031235602300"
+  },
+  {
+   "category": "concert",
+   "title": "Beau Sexe + invité·es",
+   "start": "2026-12-19",
+   "time": "20h",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "genre": "Indie rock",
+   "price": "10,50 €",
+   "url": "https://www.amperage.fr/evenements/beau-sexe-invite-e-s/"
+  },
+  {
+   "category": "concert",
+   "title": "Big Easy",
+   "start": "2026-12-19",
+   "venue": "Voiron",
+   "town": "Voiron",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-big-easy/"
+  },
+  {
+   "category": "concert",
+   "title": "Black Cat Bone",
+   "start": "2026-12-19",
+   "time": "20h30",
+   "venue": "Café des Arts",
+   "town": "Grenoble",
+   "genre": "Blues",
+   "url": "https://www.jazz-rhone-alpes.com/events/black-cat-bone/"
+  },
+  {
+   "category": "concert",
+   "title": "Concert de Noël : carte blanche à Sandra Chamoux",
+   "start": "2026-12-19",
+   "time": "16h00",
+   "venue": "Musée dauphinois",
+   "town": "Grenoble",
+   "price": "Gratuit",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/concert-de-noel-carte-blanche-a-sandra-chamoux-7973017/"
+  },
+  {
+   "category": "concert",
+   "title": "Les concerts du samedi : Duo Davirco",
+   "start": "2026-12-19",
+   "time": "11h",
+   "venue": "Moirans",
+   "town": "Moirans",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/les-concerts-du-samedi-duo-davirco/"
+  },
+  {
+   "category": "concert",
+   "title": "Lou Mbithé, Laurent Courtois",
+   "start": "2026-12-19",
+   "time": "19h30",
+   "venue": "Tullins",
+   "town": "Tullins",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-lou-mbithe-laurent-courtois/"
+  },
+  {
+   "category": "concert",
+   "title": "Mecanik Skankers",
+   "start": "2026-12-19",
+   "time": "21h",
+   "venue": "Titi Twister",
+   "town": "Le Fontanil-Cornillon",
+   "genre": "Ska reggae",
+   "price": "12 à 14 €",
+   "url": "https://www.titi-twister.fr/evenement/mecanik-skankers/"
+  },
+  {
+   "category": "concert",
+   "title": "Mister Mat : À ma façon",
+   "start": "2026-12-19",
+   "time": "16h",
+   "venue": "Bilieu",
+   "town": "Bilieu",
+   "genre": "Chanson",
+   "price": "à partir de 30 €",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/mister-mat-masterclass-et-ou-concert-a-ma-facon/"
+  },
+  {
+   "category": "concert",
+   "title": "OXIA + JANERET + YANNICK BAUDINO + SOPHIA BEN",
+   "start": "2026-12-19",
+   "time": "23h30",
+   "venue": "La Belle Électrique",
+   "town": "Grenoble",
+   "genre": "House / Techno",
+   "url": "https://www.la-belle-electrique.com/fr/agenda/oxia-janeret-yannick-baudino-sophia-ben"
+  },
+  {
+   "category": "concert",
+   "title": "Symphonie africaine",
+   "start": "2026-12-19",
+   "time": "20h",
+   "venue": "MC2",
+   "town": "Grenoble",
+   "genre": "Musique du monde",
+   "url": "https://www.jazz-rhone-alpes.com/events/symphonie-africaine/"
+  },
+  {
+   "category": "spectacle",
+   "title": "La Bouche",
+   "start": "2026-12-17",
+   "end": "2026-12-19",
+   "venue": "MC2",
+   "town": "Grenoble",
+   "genre": "Cabaret",
+   "url": "https://www.mc2grenoble.fr/spectacle/la-bouche/2026-12-17/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Après nous l'déluge",
+   "start": "2026-12-18",
+   "time": "18h30",
+   "venue": "L'Oriel",
+   "town": "Varces-Allières-et-Risset",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/apres-nous-l-deluge-8056884/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Carte blanche à Marie Aimée du Halgouët",
+   "start": "2026-12-18",
+   "time": "20h30",
+   "venue": "Florilège Café-théâtre",
+   "town": "Grenoble",
+   "url": "https://www.fest.fr/carte-blanche-marie-aimee-du-halgouet-florilege-cafe-theatre-2748543.html"
+  },
+  {
+   "category": "spectacle",
+   "title": "Catch d'impro : Bars de Rires",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "Au Perchoir",
+   "town": "Crolles",
+   "genre": "Impro",
+   "price": "Gratuit",
+   "url": "https://www.eventbrite.com/e/billets-catch-dimpro-bars-de-rires-1998871980903"
+  },
+  {
+   "category": "spectacle",
+   "title": "Laurent Garbarino - Confidences gênantes",
+   "start": "2026-12-18",
+   "venue": "Comédie de Grenoble",
+   "town": "Grenoble",
+   "url": "https://www.jds.fr/grenoble/spectacles/humour/laurent-garbarino-confidences-genantes-1787597_A"
+  },
+  {
+   "category": "spectacle",
+   "title": "Soirée contes : Sous l'arbre à histoires",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "Bibliothèque de Moirans",
+   "town": "Moirans",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/soiree-contes/"
+  },
+  {
+   "category": "spectacle",
+   "title": "Spectacle de Noël du Conservatoire",
+   "start": "2026-12-18",
+   "time": "20h00",
+   "venue": "L'Amphithéâtre",
+   "town": "Le Pont-de-Claix",
+   "price": "Gratuit",
+   "url": "https://www.pontdeclaix.fr/sites/default/files/2026-08/AMPHI_plaquette_2026_WEB.pdf"
+  },
+  {
+   "category": "autre",
+   "title": "Vente de documents de la bibliothèque",
+   "start": "2026-12-16",
+   "end": "2026-12-19",
+   "time": "aux heures d'ouverture (mer. 10h-12h et 14h-18h)",
+   "venue": "Bibliothèque-ludothèque (La Pléiade)",
+   "town": "Tullins",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/vente-de-documents/"
+  },
+  {
+   "category": "autre",
+   "title": "Carton plein sous le sapin : bingo scientifique de Noël",
+   "start": "2026-12-18",
+   "time": "18h30",
+   "venue": "Nemeton - Biolab Café",
+   "town": "Grenoble",
+   "price": "13,50 à 15 €",
+   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/carton-plein-sous-le-sapin-un-bingo-scientifique-de-noel-et-des-lots-a-gagner-8021815/"
+  },
+  {
+   "category": "autre",
+   "title": "Cinéma écran mobile \"il faut brûler maman\"",
+   "start": "2026-12-18",
+   "time": "20h30",
+   "venue": "Salle des fêtes",
+   "town": "Saint-Laurent-en-Royans",
+   "price": "6 à 7 €",
+   "url": "https://asso-anim-slr.fr/"
+  },
+  {
+   "category": "autre",
+   "title": "Cinéma écran mobile \"le corset\"",
+   "start": "2026-12-18",
+   "time": "18h30",
+   "venue": "Salle des fêtes",
+   "town": "Saint-Laurent-en-Royans",
+   "price": "6 à 7 €",
+   "url": "https://asso-anim-slr.fr/"
+  },
+  {
+   "category": "autre",
+   "title": "Concert de fin d'année - Midis by GIANT",
+   "start": "2026-12-18",
+   "venue": "Maison Minatec",
+   "town": "Grenoble",
+   "genre": "Concert",
+   "url": "https://www.echosciences-grenoble.fr/evenements/concert-de-fin-d-annee-midis-by-giant"
+  },
+  {
+   "category": "autre",
+   "title": "DJ set disco-house Électro Gang au marché de Noël",
+   "start": "2026-12-18",
+   "time": "18h30",
+   "venue": "Place Victor-Hugo",
+   "town": "Grenoble",
+   "price": "Accès libre",
+   "url": "https://www.alpes-isere.com/?p=23273"
+  },
+  {
+   "category": "autre",
+   "title": "Le Marché Flaubert fête Noël",
+   "start": "2026-12-18",
+   "time": "16h",
+   "venue": "La Bifurk",
+   "town": "Grenoble",
+   "url": "https://allevents.in/grenoble/le-marché-flaubert-fête-noël/200031137441453"
+  },
+  {
+   "category": "autre",
+   "title": "Le climat en images : formes et représentations visuelles",
+   "start": "2026-12-18",
+   "venue": "Gières",
+   "town": "Gières",
+   "genre": "Séminaire",
+   "url": "https://www.echosciences-grenoble.fr/communautes/humagora/evenements/le-climat-en-images-formes-et-representations-visuelles"
+  },
+  {
+   "category": "autre",
+   "title": "Openmix4o4",
+   "start": "2026-12-18",
+   "time": "20h",
+   "venue": "Le 404",
+   "town": "Grenoble",
+   "price": "Gratuit",
+   "url": "https://shotgun.live/en/events/open-mix-4-o-11"
+  },
+  {
+   "category": "autre",
+   "title": "Spectacle sons et lumières des fêtes de Rives",
+   "start": "2026-12-18",
+   "time": "19h30",
+   "venue": "Place de la Libération",
+   "town": "Rives",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-sons-et-lumieres-des-fetes-de-rives/"
+  },
+  {
+   "category": "autre",
+   "title": "Fenêtre ouverte",
+   "start": "2026-12-19",
+   "time": "18h",
+   "venue": "L'Artsolite",
+   "town": "Saint-Jean-en-Royans",
+   "url": "http://lartsolite.com/"
+  },
+  {
+   "category": "autre",
+   "title": "Festival Hotte de Notes",
+   "start": "2026-12-19",
+   "time": "11h30",
+   "venue": "Voiron",
+   "town": "Voiron",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/festival-hotte-de-notes/"
+  },
+  {
+   "category": "autre",
+   "title": "Marché aux livres et vinyles",
+   "start": "2026-12-19",
+   "venue": "Grenoble",
+   "town": "Grenoble",
+   "genre": "Marché aux livres",
+   "url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles"
+  },
+  {
+   "category": "autre",
+   "title": "Soirée West Coast Swing",
+   "start": "2026-12-19",
+   "time": "21h30",
+   "venue": "Grimaldi Danse Club",
+   "town": "Sassenage",
+   "price": "7 à 10 €",
+   "url": "https://allevents.in/grenoble/soirée-west-coast-swing/200031131836319"
+  },
+  {
+   "category": "autre",
+   "title": "Spectacle pyrotechnique : Le secret d'Antovia",
+   "start": "2026-12-19",
+   "time": "19h30",
+   "venue": "Voiron",
+   "town": "Voiron",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/spectacle-pyrotechnique-le-secret-dantovia/"
+  },
+  {
+   "category": "autre",
+   "title": "Visite guidée de l'exposition « Encordés, dans les pas des guides pionniers »",
+   "start": "2026-12-19",
+   "time": "10h",
+   "venue": "Couvent Sainte-Cécile",
+   "town": "Grenoble",
+   "price": "à partir de 10 €",
+   "url": "https://www.jds.fr/grenoble/expos/encordes-dans-les-pas-des-guides-pionniers-visite-guidee-de-l-exposition-sur-les-guides-de-montagne-au-couvent-sainte-cecile-a-grenoble-1894355_A"
+  },
+  {
+   "category": "sport",
+   "title": "Runrise Sassenage",
+   "start": "2026-12-19",
+   "venue": "Sassenage",
+   "town": "Sassenage",
+   "genre": "Course à pied",
+   "url": "https://trainetic.io/courses/runrise-decembre"
+  },
+  {
+   "category": "exposition",
+   "title": "Exposition collective de fin d'année",
+   "start": "2026-11-25",
+   "end": "2026-12-19",
+   "time": "dès 14h30",
+   "venue": "Voiron",
+   "town": "Voiron",
+   "price": "Gratuit",
+   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-collective-de-fin-dannee/"
+  }
+ ],
+ "fusions": [
+  "2028-02-25 · « David Castello-Lopes » (Summum) fusionné avec « David Castello-Lopes » (Alpexpo (Auditorium))",
+  "2027-02-04 · « Cataphonie » (L'Hexagone) fusionné avec « Cataphonie » (L'Hexagone)",
+  "2027-01-30 · « Soa Bomba » (Titi Twister) fusionné avec « Soa Bomba » (Titi Twister)",
+  "2027-01-09 · « Les Enfants du Rock – Night 80's » (Titi Twister) fusionné avec « Les Enfants du Rock – Night 80's » (Titi Twister)",
+  "2027-01-16 · « Bande Originale » (Titi Twister) fusionné avec « Bande Originale » (Titi Twister)",
+  "2027-01-22 · « Rock'N'Chair » (Titi Twister) fusionné avec « Rock'N'Chair » (Titi Twister)",
+  "2027-01-15 · « La Papa Caliente » (Titi Twister) fusionné avec « La Papa Caliente » (Titi Twister)",
+  "2027-02-05 · « Jozef Van Wissem + Funeste » (Le Ciel) fusionné avec « Jozef Van Wissem + Funeste » (Le Ciel)",
+  "2027-01-08 · « Programme Tchaïkovski : Les Siècles » (Infoconcert) fusionné avec « Programme Tchaïkovski : Les Siècles » (MC2)",
+  "2027-01-20 · « Stephan Eicher : seul en scène » (Infoconcert) fusionné avec « Stephan Eicher : seul en scène » (MC2)",
+  "2027-01-21 · « Stephan Eicher : seul en scène » (Infoconcert) fusionné avec « Stephan Eicher : seul en scène » (MC2)",
+  "2027-01-22 · « Stephan Eicher : seul en scène » (Infoconcert) fusionné avec « Stephan Eicher : seul en scène » (MC2)",
+  "2027-01-21 · « Léon Phal » (Infoconcert) fusionné avec « Léon Phal » (La Source)",
+  "2027-02-11 · « Vaudou Game » (Infoconcert) fusionné avec « Vaudou Game » (Austra Rocks)",
+  "2027-03-31 · « Yael Naim : Solaire » (Infoconcert) fusionné avec « Yael Naim : Solaire » (MC2)",
+  "2027-04-09 · « MPL : Bisou Magique » (Infoconcert) fusionné avec « MPL : Bisou Magique » (MC2)",
+  "2027-05-12 · « Beethoven, Dvořák : Orchestre de Bâle » (Infoconcert) fusionné avec « Beethoven, Dvořák : Orchestre de Bâle » (MC2)",
+  "2027-03-20 · « General Cluster + Charlie's Frontier Fun Town + Ormagoden » (Infoconcert) fusionné avec « General Cluster + Charlie's Frontier Fun Town + Ormagoden » (Austra Rocks)",
+  "2027-05-12 · « Manon Lisa » (agendas concerts) fusionné avec « Manon Lisa » (La Source)"
+ ],
+ "notes": [
+  "Annulés ou reportés : Openmix4o4 du 25/12 au 404 annulé (remplacé par le Last Openmix du 23/12) ; Melha Bedia reportée du 17/02/2028 au 06/10/2028 (Auditorium) ; Apéromix Moodfino (05/01, La Face B) disparu du programme de La Belle Électrique. Bernard Lavilliers (29/01, Summum) désormais complet.",
+  "Nouveautés : Ninho au Palais des Sports le 06/11/2027 (concerts50 seul, à confirmer), Klone + Dirty Sound Magnet (02/04) et Changeline (09/04) à Austra Rocks, Détours de Babel à La Face B (16/03), C'est Francis BB au Théâtre municipal (31/03), 2 pièces à la Comédie de Grenoble, 3 conférences, Last Openmix au 404 (23/12).",
+  "À vérifier : Zaoui + Nava (05/03, Belle Électrique) marqué « reporté » sur le programme sans nouvelle date (gardé) ; Cyrano (13/03) et Don Quichotte (25/03) toujours absents du site du Summum (à retirer le 31/12), Marine (20/11/2027) a sa fiche de report ; FCG – Béziers : JDS et the-sports.org disent 08/01, l'appli 09/01 ; Atelier DJing, Gueule Ta Rage #1 et Les Mécanos absents du programme de L'Ampérage (Shotgun seul) ; fin de l'expo Alpins (Musée dauphinois) : 31/12/2026 ou 01/01/2028.",
+  "Non ajoutés : chœurs (500 Voix pour Johnny, Goldman 200 voix, Gospel Music Tour, Gospel Train, chorale de Voiron), jeune public (Aldebert, Lion, Fondre, Héroïque, Festival de magie du Versoud), Putain de Renaud (annulé au Summum, encore sur Songkick), Trail du Grésivaudan (20 ou 21/02, dates contradictoires), Eros Ramazzotti.",
+  "Gala de boxe du Ring Grenoblois confirmé au 09/01/2027 (Palais des Sports). DATAtourisme : 9 fiches, 4 ajoutées (Vercors, Royans). La Vence Scène illisible (erreur du site). Plusieurs pages servies en copie ancienne (Songkick, Shotgun p3, JDS salons, fest.fr spectacles p2, Vizille, Voiron).",
+  "Cinéma : 6 salles à jour (Méliès, Le Club, La Nef, Pathé Échirolles, PASSr'L Les Écrans, Espace Aragon) ; Pathé Grenoble et PASSr'L Le Mail restés au 19/12 (films gardés, sans horaires du jour) ; Mégarama vide."
+ ],
+ "doublons_main": [
+  "2026-12-20 · « Apéro de Noël de Chamrousse » et « Apéroset de Noël » (Chamrousse) retirés : même événement que « Marché de Noël de Chamrousse (L'Apéroset) »",
+  "2026-12-24 · « Marché de Noël de Chamrousse » (Chamrousse) retiré : même événement que « Marché de Noël des producteurs et artisans éco-responsables »"
+ ],
+ "doublons_possibles": [
+  "2026-12-31 · « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra) et « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (Grimaldi Danse Club)"
+ ],
+ "synchro": {
+  "debut": "2026-12-20T03:38:15+01:00",
+  "fin": "2026-12-20T03:48:40.334416+00:00",
+  "duree_min": 70,
+  "pages_lues": 209,
+  "refus": 98,
+  "pages_par_type": [
+   {
+    "type": "salles",
+    "pages": 45
+   },
+   {
+    "type": "fest.fr",
+    "pages": 24
+   },
+   {
+    "type": "JDS",
+    "pages": 22
+   },
+   {
+    "type": "activités",
+    "pages": 20
+   },
+   {
+    "type": "sport",
+    "pages": 15
+   },
+   {
+    "type": "agendas concerts",
+    "pages": 18
+   },
+   {
+    "type": "cinéma",
+    "pages": 14
+   },
+   {
+    "type": "Infoconcert",
+    "pages": 8
+   },
+   {
+    "type": "Voironnais",
+    "pages": 10
+   },
+   {
+    "type": "fiches",
+    "pages": 33
+   }
+  ],
+  "quota": {
+   "atteint": true,
+   "heure": "2026-12-20T03:48:43+01:00",
+   "publication_partielle": "2026-12-20T03:50:16+01:00",
+   "reprise": "2026-12-20T04:00:22+01:00",
+   "attente_min": 12,
+   "relues": [
+    "JDS (21 rubriques)",
+    "fest.fr (catégories, communes, Voiron)",
+    "Office de tourisme du Pays voironnais",
+    "Le Grand Angle (JDS, Songkick, fiche Fondre)",
+    "Noël, brocantes, AllEvents, Eventbrite, echosciences, musées",
+    "Sport (courses, JDS sports, AllEvents, galas de boxe)",
+    "Cinémas Pathé x2, La Nef, PASSr'L x2, Espace Aragon"
+   ],
+   "non_lues": [],
+   "complete": true
+  }
+ },
+ "cout_api": {
+  "pages_lues": 209,
+  "maj_par_mois": 4.33,
+  "modeles": [
+   {
+    "modele": "Haiku",
+    "note": "conseillé",
+    "par_maj": 0.68,
+    "par_mois": 2.92
+   },
+   {
+    "modele": "Sonnet",
+    "note": "plus fort",
+    "par_maj": 8.34,
+    "par_mois": 36.13
+   },
+   {
+    "modele": "Opus",
+    "note": "le plus fort",
+    "par_maj": 16.69,
+    "par_mois": 72.26
+   }
+  ],
+  "prudence_haiku_mois": 5.84,
+  "kit_tel_quel_haiku_maj": 7.95,
+  "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
+ }
 }
