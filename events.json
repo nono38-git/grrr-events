@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:48:25Z",
+ "updated": "2026-12-22T02:45:00Z",
  "events": [
   {
    "category": "exposition",
@@ -256,63 +256,6 @@
    "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
    "source": "Alti Mag",
    "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-20",
-   "title": "Vide-grenier et brocante des serres",
-   "venue": "Anciennes serres",
-   "town": "Tullins",
-   "distance_km": 24,
-   "genre": "Vide-grenier",
-   "description": "Vide-grenier à Tullins.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/tullins/1350263-vide-grenier-et-brocante-des-serres",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-20",
-   "title": "Vide-grenier place du marché",
-   "venue": "Place du marché",
-   "town": "Voiron",
-   "distance_km": 22,
-   "genre": "Vide-grenier",
-   "description": "Vide-grenier à Voiron.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/voiron/1339216-vide-grenier",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "sport",
-   "start": "2026-12-20",
-   "time": "18h",
-   "title": "Brûleurs de Loups – Amiens",
-   "venue": "Patinoire Pôle Sud",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Hockey sur glace",
-   "description": "Synerglace Ligue Magnus, 23e journée, match à domicile des Brûleurs de Loups.",
-   "price": "inconnu",
-   "url": "https://bruleursdeloups.fr/calendrier/",
-   "source": "Brûleurs de Loups",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "sport",
-   "title": "Compétition régionale de ski de fond",
-   "venue": "Parking du foyer de ski de fond",
-   "town": "Autrans-Méaudre-en-Vercors",
-   "description": "Le Ski Amical du Méaudret accueillent une manche de la Coupe du Dauphiné, Mass start classique et skating. catégorie U13…",
-   "url": "https://www.alpes-isere.com/sit/competition-regionale-de-ski-de-fond-4878209/",
-   "distance_km": 17,
-   "price": "inconnu",
-   "source": "Alpes Isère (DATAtourisme)",
-   "time": "9h",
-   "start": "2026-12-20",
-   "added": "2026-11-30"
   },
   {
    "category": "spectacle",
@@ -708,7 +651,7 @@
   },
   {
    "category": "sport",
-   "start": "2027-01-09",
+   "start": "2027-01-08",
    "title": "FC Grenoble – AS Béziers Hérault",
    "venue": "Stade des Alpes",
    "town": "Grenoble",
@@ -2125,20 +2068,6 @@
    "time": "20h00"
   },
   {
-   "category": "spectacle",
-   "start": "2027-02-05",
-   "title": "G.T. Thomas",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Spectacle : G.T. Thomas.",
-   "price": "inconnu",
-   "url": "https://www.songkick.com/concerts/43467623",
-   "source": "Songkick",
-   "genre": "Humour",
-   "added": "2026-11-28"
-  },
-  {
    "category": "concert",
    "start": "2027-02-05",
    "title": "Louis Mezzasoma",
@@ -2506,19 +2435,6 @@
    "source": "Fnac Spectacles",
    "genre": "Baroque",
    "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2027-02-11",
-   "title": "Portraits de famille",
-   "venue": "L'Hexagone",
-   "town": "Meylan",
-   "distance_km": 5,
-   "description": "Théâtre et conférence d'Hortense Belhôte.",
-   "url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/portraits-de-famille",
-   "price": "inconnu",
-   "source": "L'Hexagone",
-   "added": "2026-11-29"
   },
   {
    "category": "spectacle",
@@ -3297,20 +3213,6 @@
    "url": "https://www.eventseye.com/fairs/f-salon-de-l-habitat-de-grenoble-34375-0.html",
    "source": "EventsEye",
    "end": "2027-03-07",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "concert",
-   "start": "2027-03-05",
-   "title": "Djal",
-   "venue": "Le Prisme",
-   "town": "Seyssins",
-   "distance_km": 5,
-   "description": "Concert : Djal.",
-   "price": "inconnu",
-   "url": "https://www.songkick.com/concerts/43537259",
-   "source": "Songkick",
-   "genre": "Électro",
    "added": "2026-11-28"
   },
   {
@@ -4225,20 +4127,6 @@
    "genre": "Rock",
    "added": "2026-11-28",
    "time": "19h"
-  },
-  {
-   "category": "concert",
-   "start": "2027-03-20",
-   "title": "Soirée stoner metal",
-   "venue": "Austra Rocks",
-   "town": "Saint-Martin-d'Hères",
-   "distance_km": 4,
-   "description": "Plusieurs groupes de stoner metal à l'Austra Rocks.",
-   "url": "https://www.jds.fr/grenoble/concerts/rock/soiree-stoner-metal-1763522_A",
-   "price": "inconnu",
-   "source": "JDS",
-   "genre": "Metal",
-   "added": "2026-11-29"
   },
   {
    "category": "concert",
@@ -6700,21 +6588,6 @@
   },
   {
    "category": "spectacle",
-   "start": "2027-01-08",
-   "title": "Libérée Divorcée",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie sur le divorce à la Comédie de Grenoble.",
-   "time": "21h00",
-   "price": "inconnu",
-   "url": "https://www.fnacspectacles.com/en/event/liberee-divorcee-la-comedie-de-grenoble-grenoble-comedie-de-grenoble-22244460/",
-   "source": "Fnac Spectacles",
-   "genre": "Théâtre",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "spectacle",
    "start": "2027-02-01",
    "title": "Mon Brel Préféré",
    "venue": "Comédie de Grenoble",
@@ -6724,21 +6597,6 @@
    "time": "20h00",
    "price": "inconnu",
    "url": "https://www.fnacspectacles.com/en/event/mon-brel-prefere-tournee-comedie-de-grenoble-21756275/",
-   "source": "Fnac Spectacles",
-   "genre": "Théâtre",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "spectacle",
-   "start": "2027-02-05",
-   "title": "Les Hommes sont des Femmes Comme les Autres",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie à la Comédie de Grenoble.",
-   "time": "21h00",
-   "price": "inconnu",
-   "url": "https://www.fnacspectacles.com/en/event/les-hommes-sont-des-femmes-comme-les-autres-comedie-de-grenoble-21633844/",
    "source": "Fnac Spectacles",
    "genre": "Théâtre",
    "added": "2026-12-05"
@@ -6771,35 +6629,6 @@
    "url": "https://www.fnacspectacles.com/en/event/mars-venus-comedie-de-grenoble-comedie-de-grenoble-21868006/",
    "source": "Fnac Spectacles",
    "genre": "Théâtre",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "spectacle",
-   "start": "2027-02-19",
-   "title": "Un Ado Peut en Cacher un Autre",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie sur l'adolescence en tournée.",
-   "time": "18h00",
-   "price": "inconnu",
-   "url": "https://www.fnacspectacles.com/en/event/un-ado-peut-en-cacher-un-autre-tournee-comedie-de-grenoble-22364882/",
-   "source": "Fnac Spectacles",
-   "genre": "Théâtre",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "sport",
-   "start": "2026-12-20",
-   "title": "FC Grenoble Amazones - Toulouse (Élite 1 féminine)",
-   "venue": "Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Rugby Élite 1 féminine : Grenoble reçoit Toulouse.",
-   "url": "https://www.jds.fr/grenoble/sports/matchs/grenoble-toulouse-rugby-elite-1-feminines-1867082_A",
-   "source": "JDS",
-   "genre": "Rugby",
-   "price": "inconnu",
    "added": "2026-12-05"
   },
   {
@@ -7008,21 +6837,6 @@
   },
   {
    "category": "exposition",
-   "start": "2026-12-08",
-   "end": "2026-12-20",
-   "title": "De Bric et de Broc",
-   "venue": "Galerie Collberg",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Travaux d'un artiste autodidacte mêlant peinture, dessin et collage sur toile et papier.",
-   "price": "Gratuit",
-   "url": "https://www.jds.fr/grenoble/expos/de-bric-et-de-broc-1875620_A",
-   "source": "JDS",
-   "added": "2026-12-05",
-   "time": "14h30-18h30 sauf lundi"
-  },
-  {
-   "category": "exposition",
    "start": "2026-12-05",
    "end": "2027-04-25",
    "title": "Drowning World - Gideon Mendel",
@@ -7144,48 +6958,6 @@
    "url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/robert-henke",
    "source": "L'Hexagone",
    "genre": "Électro",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-20",
-   "title": "Marché de Noël de Chamrousse (L'Apéroset)",
-   "venue": "L'Apéroset",
-   "town": "Chamrousse",
-   "distance_km": 30,
-   "description": "Marché de Noël à Chamrousse.",
-   "time": "12h00",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "salon",
-   "start": "2027-01-30",
-   "title": "Salon de l'apprentissage, de l'alternance et des métiers",
-   "venue": "Alpexpo",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Salon pour découvrir les formations en alternance et les métiers qui recrutent.",
-   "time": "09h30",
-   "price": "Gratuit",
-   "url": "https://www.eventseye.com/fairs/f-salon-de-l-apprentissage-de-l-alternance-et-des-metiers-de-grenoble-29610-0.html",
-   "source": "EventsEye",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-21",
-   "title": "Visites guidées des vacances",
-   "venue": "Musée de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Visite guidée des collections du Musée de Grenoble pendant les vacances.",
-   "time": "12h30",
-   "price": "inconnu",
-   "url": "https://www.alpes-isere.com/sit/visites-guidees-des-vacances-7725610/",
-   "source": "Alpes Isère Tourisme",
    "added": "2026-12-05"
   },
   {
@@ -7828,19 +7600,6 @@
   },
   {
    "category": "autre",
-   "start": "2026-12-20",
-   "title": "AFRIKA : le marché de Noël africain",
-   "venue": "Lieu à préciser",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Marché de Noël consacré à l'artisanat et aux produits africains.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/afrika-le-marche-de-noel-africain-8080766/",
-   "price": "inconnu",
-   "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
    "start": "2026-12-24",
    "title": "Marché de Noël des producteurs et artisans éco-responsables",
    "venue": "Place de Belledonne",
@@ -7852,34 +7611,6 @@
    "source": "Grenoble Tourisme",
    "added": "2026-12-05",
    "time": "10h-18h"
-  },
-  {
-   "category": "exposition",
-   "start": "2026-12-05",
-   "end": "2027-02-02",
-   "title": "17e exposition « La crèche provençale »",
-   "venue": "Lieu à préciser",
-   "town": "Saint-Christophe-sur-Guiers",
-   "distance_km": 35,
-   "description": "Exposition d'une grande crèche provençale et de santons.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/17eme-exposition-de-la-creche-provencale-2995557/",
-   "price": "inconnu",
-   "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-05",
-   "end": "2026-12-20",
-   "title": "À Noël, chaque week-end est une fête",
-   "venue": "Centre historique",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Animations de rue chaque week-end dans le centre historique, commerces ouverts le dimanche, tram gratuit certains samedis.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/a-noel-chaque-week-end-est-une-fete-8074067/",
-   "price": "Gratuit",
-   "source": "Grenoble Tourisme",
-   "added": "2026-12-05"
   },
   {
    "category": "spectacle",
@@ -8065,20 +7796,6 @@
    "town": "Grenoble",
    "description": "Spectacle d'humour présenté régulièrement à la Comédie de Grenoble.",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/le-narvalo-1573020_A",
-   "distance_km": 0,
-   "price": "inconnu",
-   "source": "JDS",
-   "added": "2026-12-06"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "title": "Papa je ne veux pas me marier",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "description": "Comédie familiale autour d'un mariage arrangé.",
-   "url": "https://www.jds.fr/grenoble/spectacles/humour/papa-je-ne-veux-pas-me-marier-1417450_A",
    "distance_km": 0,
    "price": "inconnu",
    "source": "JDS",
@@ -9369,19 +9086,6 @@
    "added": "2026-12-10"
   },
   {
-   "category": "autre",
-   "start": "2026-12-20",
-   "title": "Vide-maison à Châbons",
-   "venue": "109 chemin des 4 Routes",
-   "town": "Châbons",
-   "description": "Vide-maison chez un particulier.",
-   "url": "https://brocabrac.fr/38/chabons/1421656-vide-maison",
-   "distance_km": 36,
-   "price": "inconnu",
-   "source": "Brocabrac",
-   "added": "2026-12-10"
-  },
-  {
    "category": "spectacle",
    "start": "2027-12-08",
    "end": "2027-12-12",
@@ -9454,20 +9158,6 @@
    "price": "45 €",
    "source": "Summum",
    "genre": "Électro",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "title": "Vide-maison à Longechenal",
-   "venue": "48 rue de la Soierie",
-   "town": "Longechenal",
-   "description": "Vide-maison chez un particulier, deux jours.",
-   "url": "https://brocabrac.fr/38/longechenal/1420938-vide-maison",
-   "distance_km": 38,
-   "price": "inconnu",
-   "source": "Brocabrac",
    "added": "2026-12-10"
   },
   {
@@ -10277,20 +9967,6 @@
    "time": "21h"
   },
   {
-   "category": "autre",
-   "start": "2026-12-20",
-   "title": "Visite guidée de l'exposition « Bateaux sous l'eau »",
-   "venue": "Villages du Lac de Paladru",
-   "town": "Villages du Lac de Paladru",
-   "description": "Visite guidée de l'exposition sur l'archéologie des sites immergés du lac de Paladru.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/visite-guidee-de-lexposition-bateaux-sous-leau-archeologie-des-sites-immerges/",
-   "time": "10h30",
-   "distance_km": 35,
-   "price": "à partir de 7 €",
-   "source": "Office de tourisme du Pays voironnais",
-   "added": "2026-12-18"
-  },
-  {
    "category": "sport",
    "start": "2027-02-23",
    "title": "Ours de Villard-de-Lans – Morzine-Avoriaz (hockey D1)",
@@ -10963,21 +10639,6 @@
    "added": "2026-12-20"
   },
   {
-   "category": "spectacle",
-   "start": "2026-12-20",
-   "title": "Catch impro : Deux Autruches vs L'Abeille et le Rhinocéros",
-   "venue": "18 rue Colbert",
-   "town": "Grenoble",
-   "description": "Match de catch d'improvisation théâtrale entre deux équipes.",
-   "url": "https://allevents.in/grenoble/catch-impro-deux-autruches-vs-labeille-et-le-rhinocÉros/200031163407025",
-   "time": "20h",
-   "distance_km": 0,
-   "price": "inconnu",
-   "source": "AllEvents",
-   "genre": "Improvisation",
-   "added": "2026-12-20"
-  },
-  {
    "category": "autre",
    "start": "2027-01-08",
    "title": "Visite flash : Drowning World, Gideon Mendel",
@@ -11049,36 +10710,6 @@
    "price": "inconnu",
    "source": "JDS",
    "genre": "Rugby",
-   "added": "2026-12-20"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-20",
-   "title": "Dimanche en musique : Schubert et Weber",
-   "venue": "Salle Émile Fontanet (Espace Jacques Barfety)",
-   "town": "Moirans",
-   "description": "Concert de musique romantique : Quatuor n° 14 de Schubert et Quintette avec clarinette de Weber.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/dimanche-en-musique/",
-   "time": "11h",
-   "distance_km": 20,
-   "price": "5 € (gratuit moins de 18 ans)",
-   "source": "Office de tourisme du Pays voironnais",
-   "genre": "Classique",
-   "added": "2026-12-20"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-21",
-   "title": "Soirée années 80 et tartiflette",
-   "venue": "Voiron",
-   "town": "Voiron",
-   "description": "Soirée festive gratuite sur les tubes des années 80, avec tartiflette.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/soiree-annees-80-et-tartiflette/",
-   "time": "18h30",
-   "distance_km": 22,
-   "price": "Gratuit",
-   "source": "Office de tourisme du Pays voironnais",
-   "genre": "Soirée",
    "added": "2026-12-20"
   },
   {
@@ -11732,9 +11363,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h30, 14h15, 16h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -11750,9 +11379,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VOST 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -11768,9 +11395,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VOST 21h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-16"
@@ -11786,9 +11411,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-29"
@@ -11804,9 +11427,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11822,9 +11443,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11840,9 +11459,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 11h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11858,9 +11475,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 12h10"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11876,9 +11491,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 12h15"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11894,9 +11507,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 12h15"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -11912,9 +11523,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 12h15"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-30"
@@ -11930,9 +11539,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VOST 14h, 17h45, 19h20"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-30"
@@ -11948,9 +11555,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 14h15 ; VOST 18h15"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -11966,9 +11571,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VOST 15h40"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-04"
@@ -11984,9 +11587,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 16h40, 18h50, 20h40"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -12002,9 +11603,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VOST 21h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -12020,9 +11619,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 10h15, 13h, 16h45, 19h20 ; VOST 9h45, 10h15, 13h30, 16h10, 20h, 22h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12038,9 +11635,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 10h30, 15h, 17h15, 20h45 ; VOST 10h, 13h45, 18h30, 21h, 22h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12056,9 +11651,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 14h ; VOST 10h30, 17h30, 20h40"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12074,9 +11667,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 9h45, 10h, 13h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12092,9 +11683,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 10h15, 11h30, 14h, 16h30, 19h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12110,9 +11699,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 10h30, 13h30, 16h30, 19h30, 22h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -12128,9 +11715,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 10h45"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12146,9 +11731,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 11h, 13h15, 15h30, 17h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12164,9 +11747,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 14h30 ; VOST 10h, 11h15"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-09"
@@ -12182,9 +11763,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 13h15"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12200,9 +11779,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 18h50 ; VOST 15h30, 22h15"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12218,9 +11795,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VOST 17h45"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-21"
@@ -12236,9 +11811,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VOST 19h45"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12254,9 +11827,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 21h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12272,9 +11843,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html",
    "source": "AlloCiné",
    "price": "16,10 €",
-   "seances": {
-    "2026-12-21": "VF 22h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12290,9 +11859,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VOST 14h, 19h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12308,9 +11875,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 13h40"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12326,9 +11891,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 13h50, 16h50, 19h55"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12344,9 +11907,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 15h30, 20h10"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -12362,9 +11923,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 17h15"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12380,9 +11939,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 18h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12398,9 +11955,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h30, 13h40, 16h40, 18h40, 20h20, 21h45"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12416,9 +11971,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 13h30, 17h, 18h20, 19h50, 21h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12434,9 +11987,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h40"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-10"
@@ -12452,9 +12003,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h50, 13h50, 16h, 17h40"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12470,9 +12019,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h50, 13h40, 16h10"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-07"
@@ -12488,9 +12035,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 11h, 13h50, 15h50, 17h45, 19h40"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12506,9 +12051,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 11h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12524,9 +12067,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 14h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12542,9 +12083,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 21h40"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-05"
@@ -12560,9 +12099,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12578,9 +12115,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VOST 17h30, 20h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-17"
@@ -12596,9 +12131,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 14h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-11-28"
@@ -12614,9 +12147,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 15h"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-18"
@@ -12632,12 +12163,97 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-21": "VF 10h30"
-   },
+   "seances": {},
    "start": "2026-12-21",
    "end": "2026-12-22",
    "added": "2026-12-21"
+  },
+  {
+   "category": "spectacle",
+   "start": "2027-11-18",
+   "time": "20h",
+   "title": "Kheiron",
+   "venue": "Alpexpo (Auditorium)",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "genre": "Humour",
+   "description": "Spectacle de l'humoriste Kheiron à l'Auditorium d'Alpexpo.",
+   "price": "36 à 42 €",
+   "url": "https://www.songkick.com/concerts/43581611-kheiron-at-lauditorium-alpexpo",
+   "source": "Songkick",
+   "added": "2026-12-22"
+  },
+  {
+   "category": "concert",
+   "start": "2028-04-18",
+   "time": "20h",
+   "title": "Eros Ramazzotti",
+   "venue": "Palais des Sports",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "genre": "Pop",
+   "description": "Una Storia Importante World Tour ; date reportée du 22/04/2027 au 18/04/2028.",
+   "price": "inconnu",
+   "url": "https://www.jds.fr/grenoble/concerts/rock/eros-ramazzotti-una-storia-importante-world-tour-1379644_A",
+   "source": "Infoconcert + JDS",
+   "added": "2026-12-22"
+  },
+  {
+   "category": "sport",
+   "start": "2027-03-21",
+   "title": "Aquathlon du Néron",
+   "venue": "Saint-Égrève",
+   "town": "Saint-Égrève",
+   "distance_km": 7,
+   "genre": "Aquathlon",
+   "description": "Épreuve de natation et course à pied à Saint-Égrève.",
+   "price": "inconnu",
+   "url": "https://trainetic.io/courses/aquathlon-du-neron-saint-egreve",
+   "source": "Trainetic",
+   "added": "2026-12-22"
+  },
+  {
+   "category": "sport",
+   "start": "2027-03-21",
+   "title": "Trail des Grenouilles",
+   "venue": "Valencogne",
+   "town": "Valencogne",
+   "distance_km": 37,
+   "genre": "Trail",
+   "description": "Trail jusqu'à 18 km et 354 m de dénivelé.",
+   "price": "inconnu",
+   "url": "https://trainetic.io/courses/trail-des-grenouilles-valencogne",
+   "source": "Trainetic",
+   "added": "2026-12-22"
+  },
+  {
+   "category": "autre",
+   "start": "2026-12-31",
+   "time": "20h",
+   "title": "Nouvel An avec Rockypop",
+   "venue": "Rockypop",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "genre": "Soirée",
+   "description": "Soirée du Nouvel An au Rockypop.",
+   "price": "Gratuit",
+   "url": "https://shotgun.live/en/events/nouvel-an-avec-rockypop-rocky-pop-grenoble",
+   "source": "Shotgun",
+   "added": "2026-12-22"
+  },
+  {
+   "category": "autre",
+   "start": "2027-01-06",
+   "title": "Festival Les saisons Hanabi (cinéma japonais)",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "distance_km": 22,
+   "genre": "Festival de cinéma",
+   "description": "Festival de films japonais remarqués ou primés à Cannes, Locarno, Reims et Tribeca.",
+   "price": "inconnu",
+   "url": "https://www.fest.fr/festival-les-saisons-hanabi-2780788.html",
+   "source": "Fest.fr",
+   "added": "2026-12-22"
   }
  ],
  "cinema_maj": "2026-12-21T08:49:02Z"
