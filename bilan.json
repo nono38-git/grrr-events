@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-22T02:45:00Z",
+"updated": "2026-12-22T03:16:10Z",
 "jour": "2026-12-22",
 "avant": 849,
-"apres": 829,
+"apres": 843,
 "categories": [
 {
 "cat": "concert",
@@ -21,8 +21,8 @@
 {
 "cat": "autre",
 "avant": 81,
-"apres": 73,
-"plus": 2,
+"apres": 86,
+"plus": 15,
 "moins": 10
 },
 {
@@ -49,9 +49,9 @@
 {
 "cat": "cinema",
 "avant": 91,
-"apres": 91,
-"plus": 0,
-"moins": 0
+"apres": 92,
+"plus": 5,
+"moins": 4
 }
 ],
 "alerte": [],
@@ -79,6 +79,47 @@
 },
 {
 "category": "autre",
+"title": "Rencontre d'échecs",
+"start": "2026-12-23",
+"time": "19h",
+"venue": "Le Chat Qui Dort",
+"town": "Grenoble",
+"genre": "Jeux",
+"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-le-chat-qui-dort-tickets-2005909954672"
+},
+{
+"category": "autre",
+"title": "Repas de Noël au Bar Radis",
+"start": "2026-12-24",
+"time": "12h",
+"venue": "Le Bar Radis",
+"town": "Grenoble",
+"genre": "Repas",
+"price": "Gratuit",
+"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/repas-de-noel-au-bar-radis-8100466/"
+},
+{
+"category": "autre",
+"title": "Rencontre d'échecs",
+"start": "2026-12-27",
+"time": "18h",
+"venue": "L'Arrosoir",
+"town": "Grenoble",
+"genre": "Jeux",
+"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2006067887052"
+},
+{
+"category": "autre",
+"title": "Rencontre d'échecs",
+"start": "2026-12-30",
+"time": "19h",
+"venue": "Le Chat Qui Dort",
+"town": "Grenoble",
+"genre": "Jeux",
+"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-le-chat-qui-dort-tickets-2007034598512"
+},
+{
+"category": "autre",
 "title": "Nouvel An avec Rockypop",
 "start": "2026-12-31",
 "time": "20h",
@@ -90,12 +131,108 @@
 },
 {
 "category": "autre",
+"title": "Rencontre d'échecs",
+"start": "2027-01-03",
+"time": "18h",
+"venue": "L'Arrosoir",
+"town": "Grenoble",
+"genre": "Jeux",
+"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2007457330916"
+},
+{
+"category": "autre",
+"title": "Atelier : initiation DJing à L'Aquarium",
+"start": "2027-01-05",
+"time": "18h30",
+"venue": "L'Aquarium",
+"town": "Saint-Martin-d'Hères",
+"genre": "Atelier",
+"url": "https://www.eventbrite.fr/e/atelier-initiation-djing-tickets-2004574688856"
+},
+{
+"category": "autre",
+"title": "Exposition Risques & Dragons",
+"start": "2027-01-06",
+"end": "2027-01-27",
+"time": "9h-17h",
+"venue": "Maison des Habitant·es Le Patio",
+"town": "Grenoble",
+"genre": "Exposition",
+"price": "Gratuit",
+"url": "https://www.echosciences-grenoble.fr/evenements/exposition-risques-dragons"
+},
+{
+"category": "autre",
 "title": "Festival Les saisons Hanabi (cinéma japonais)",
 "start": "2027-01-06",
 "venue": "PASSr'L Les Écrans",
 "town": "Voiron",
 "genre": "Festival de cinéma",
 "url": "https://www.fest.fr/festival-les-saisons-hanabi-2780788.html"
+},
+{
+"category": "autre",
+"title": "Café sciences : Prochaine pandémie, serons-nous prêts ?",
+"start": "2027-01-12",
+"time": "18h30",
+"venue": "Café des Arts",
+"town": "Grenoble",
+"genre": "Débat",
+"price": "Gratuit",
+"url": "https://www.echosciences-grenoble.fr/communautes/cafe-sciences-et-citoyens-de-l-agglomeration-grenobloise/evenements/prochaine-pandemie-serons-nous-prets"
+},
+{
+"category": "autre",
+"title": "Conférence : adaptation des stations de montagne au changement climatique",
+"start": "2027-01-12",
+"time": "13h",
+"venue": "BU Joseph-Fourier",
+"town": "Saint-Martin-d'Hères",
+"genre": "Conférence",
+"price": "Gratuit",
+"url": "https://www.echosciences-grenoble.fr/evenements/atelier-science-infuse-adaptations-des-stations-de-montagne-au-changement-climatique-quelles-strategies"
+},
+{
+"category": "autre",
+"title": "Atelier d'écriture de l'Attrape-mots",
+"start": "2027-01-14",
+"time": "18h30",
+"venue": "Salle des fêtes",
+"town": "Saint-Pierre-de-Chartreuse",
+"genre": "Atelier",
+"url": "https://www.eventbrite.com/e/atelier-decriture-de-lattrape-mots-jeudi-14-janvier-18h30-salle-des-fete-tickets-2006669489461"
+},
+{
+"category": "autre",
+"title": "Petit-déjeuner économique Grenoble",
+"start": "2027-01-14",
+"time": "9h",
+"venue": "Café de la Table Ronde",
+"town": "Grenoble",
+"genre": "Rencontre",
+"url": "https://www.eventbrite.fr/e/petit-dejeuner-economique-grenoble-tickets-2006122326883"
+},
+{
+"category": "autre",
+"title": "PIXEL 2027 : festival de jeux vidéo",
+"start": "2027-01-22",
+"end": "2027-02-06",
+"time": "expo tous les jours 14h-20h30",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Festival",
+"price": "Gratuit (Ciné-J payant)",
+"url": "https://www.echosciences-grenoble.fr/evenements/pixel-2027-festival-de-jeux-video"
+},
+{
+"category": "autre",
+"title": "Club VIP Business Grenoble",
+"start": "2027-02-09",
+"time": "19h",
+"venue": "ICI",
+"town": "Grenoble",
+"genre": "Rencontre",
+"url": "https://www.eventbrite.fr/e/club-vip-business-grenoble-tickets-2005010330873"
 },
 {
 "category": "sport",
@@ -124,6 +261,56 @@
 "town": "Valencogne",
 "genre": "Trail",
 "url": "https://trainetic.io/courses/trail-des-grenouilles-valencogne"
+},
+{
+"category": "cinema",
+"title": "Congo Boy",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "L'Affaire Marie-Claire",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Historique, Thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Les Horizons disparus",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Ma toute petite école",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Notre salut",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Drame, Historique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
 }
 ],
 "retires": [
@@ -220,6 +407,46 @@
 "town": "Grenoble",
 "price": "Gratuit",
 "url": "https://www.eventseye.com/fairs/f-salon-de-l-apprentissage-de-l-alternance-et-des-metiers-de-grenoble-29610-0.html"
+},
+{
+"category": "cinema",
+"title": "Camembert",
+"start": "2026-12-20",
+"end": "2026-12-22",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Gabin",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Merci d'être venu",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Documentaire",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
+},
+{
+"category": "cinema",
+"title": "Minotaure",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"venue": "Le Méliès",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html"
 }
 ],
 "passes": [
@@ -386,97 +613,106 @@
 }
 ],
 "fusions": [],
-"notes": [],
-"doublons_main": [],
+"notes": [
+"Cinéma : horaires du 22/12 pour Le Méliès, La Nef et Espace Aragon. Les 5 autres salles n'affichaient pas encore la journée : films gardés, sans horaires.",
+"FC Grenoble – Béziers est avancé au vendredi 8 janvier 2027 (il était noté le 9).",
+"Nouvelles grandes dates : Kheiron le 18/11/2027 à Alpexpo, Eros Ramazzotti le 18/04/2028 au Palais des Sports.",
+"DATAtourisme : le fichier du jour ne contient aucun événement en Isère, rien n'en a été repris."
+],
+"doublons_main": [
+"Libérée Divorcée (08/01/2027)",
+"Les Hommes sont des Femmes… (05/02/2027)",
+"Un Ado Peut en Cacher un Autre (19/02/2027)",
+"G.T. Thomas = Thomas GT (05/02/2027)",
+"Djal = D'Jal (05/03/2027)",
+"Soirée stoner metal = General Cluster (20/03/2027)",
+"Portraits de famille, L'Hexagone (11/02/2027)",
+"17e exposition La crèche provençale",
+"Salon de l'apprentissage = Salon de l'Étudiant alternance (30/01/2027)"
+],
 "doublons_possibles": [
 "2026-12-31 · « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra) et « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (Grimaldi Danse Club)"
 ],
 "synchro": {
 "debut": "2026-12-22T03:37:59+01:00",
-"fin": "2026-12-22T02:45:16.625852+00:00",
-"duree_min": 7,
-"pages_lues": 107,
-"refus": 15,
+"fin": "2026-12-22T03:16:25.957979+00:00",
+"duree_min": 38,
+"pages_lues": 160,
+"refus": 27,
 "pages_par_type": [
 {
-"type": "salles",
-"pages": 43
+"type": "première lecture (salles, agendas, sport, cinéma)",
+"pages": 107
 },
 {
-"type": "fest.fr",
-"pages": 16
+"type": "activités",
+"pages": 24
+},
+{
+"type": "cinéma (relecture)",
+"pages": 12
 },
 {
 "type": "JDS",
 "pages": 11
 },
 {
-"type": "activités",
+"type": "sport",
+"pages": 3
+},
+{
+"type": "fest.fr",
 "pages": 2
 },
 {
-"type": "sport",
-"pages": 8
-},
-{
-"type": "agendas concerts",
-"pages": 8
-},
-{
-"type": "cinéma",
-"pages": 10
-},
-{
-"type": "Infoconcert",
-"pages": 5
-},
-{
 "type": "Voironnais",
-"pages": 6
-},
-{
-"type": "fiches",
-"pages": 3
+"pages": 1
 }
 ],
 "quota": {
 "atteint": true,
 "heure": "2026-12-22T03:44:28+01:00",
 "publication_partielle": "2026-12-22T03:45:16+01:00",
-"relues": [],
-"non_lues": [
-"activités diverses (AllEvents, Eventbrite, Echosciences, Brocabrac)",
+"reprise": "2026-12-22T03:55:50+01:00",
+"attente_min": 11,
+"relues": [
+"activités (AllEvents, Eventbrite, Echosciences, Brocabrac)",
 "sport (runrun, milesrepublic, galas de boxe)",
-"fest.fr conférences et expositions"
+"fest.fr conférences et expositions",
+"JDS par genre",
+"cinémas"
+],
+"non_lues": [
+"La Vence Scène (site en erreur)"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 107,
+"pages_lues": 160,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.35,
-"par_mois": 1.5
+"par_maj": 0.52,
+"par_mois": 2.24
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 4.27,
-"par_mois": 18.5
+"par_maj": 6.39,
+"par_mois": 27.66
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 8.54,
-"par_mois": 36.99
+"par_maj": 12.78,
+"par_mois": 55.32
 }
 ],
-"prudence_haiku_mois": 3.0,
-"kit_tel_quel_haiku_maj": 4.07,
+"prudence_haiku_mois": 4.48,
+"kit_tel_quel_haiku_maj": 6.08,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
