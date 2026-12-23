@@ -10714,518 +10714,6 @@
   },
   {
    "category": "cinema",
-   "title": "Route Algéricaine",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Rabah Ameur-Zaïmeche",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Dune : Troisième partie",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Science-fiction de Denis Villeneuve",
-   "genre": "Science-fiction",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Je vois des immeubles tomber comme la foudre",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie dramatique de Clio Barnard",
-   "genre": "Comédie dramatique",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Changer l'eau des fleurs",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Jean-Pierre Jeunet",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-09"
-  },
-  {
-   "category": "cinema",
-   "title": "Paper Tiger",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Thriller de James Gray",
-   "genre": "Thriller",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "La Gradiva",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie dramatique de Marine Atlan",
-   "genre": "Comédie dramatique",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Un bon petit soldat",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Stéphane Brizé",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Un peu avant minuit",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie dramatique de Nicolas Pariser",
-   "genre": "Comédie dramatique",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-03"
-  },
-  {
-   "category": "cinema",
-   "title": "Du fioul dans les artères",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Pierre Le Gall",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-03"
-  },
-  {
-   "category": "cinema",
-   "title": "La Vallée des loups",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Documentaire de Jean-Michel Bertrand",
-   "genre": "Documentaire",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-20"
-  },
-  {
-   "category": "cinema",
-   "title": "Barça Zou",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie de Paul Nouhet",
-   "genre": "Comédie",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "cinema",
-   "title": "Wild Horse Nine",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Thriller de Martin McDonagh",
-   "genre": "Thriller",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Coup de foudre à Notting Hill",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie romantique de Roger Michell",
-   "genre": "Comédie romantique",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-20"
-  },
-  {
-   "category": "cinema",
-   "title": "Club Kid",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie dramatique de Jordan Firstman",
-   "genre": "Comédie dramatique",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Angry Birds - La grande envolée",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Animation de John Rice",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-20"
-  },
-  {
-   "category": "cinema",
-   "title": "Dune : Troisième partie",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Science-fiction de Denis Villeneuve",
-   "genre": "Science-fiction",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Avengers: Doomsday",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Action de Joe et Anthony Russo",
-   "genre": "Action",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Léo, le chant des océans",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Animation de Reza Memari, Steven Majaury et Pavel Hrubos",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Hunger Games : Lever de soleil sur la moisson",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Action de Francis Lawrence",
-   "genre": "Action",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Astérix - Le Royaume de Nubie",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Animation de Alexandre Heboyan",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "cinema",
-   "title": "Billie, à la croisée des mondes",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Chat chapeauté",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Animation de Alessandro Carloni et Erica Rivinoja",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-09"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Noël d'Ernest et Célestine",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Animation de Aurélie Raphaël",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Changer l'eau des fleurs",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Drame de Jean-Pierre Jeunet",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "cinema",
-   "title": "Claude",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Comédie de Clément Michel",
-   "genre": "Comédie",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "cinema",
-   "title": "Wild Horse Nine",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Thriller de Martin McDonagh",
-   "genre": "Thriller",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-12-17"
-  },
-  {
-   "category": "cinema",
-   "title": "Jupiter",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Drame de Alexandre Smia",
-   "genre": "Drame",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Camembert",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Comédie de Matthieu Rumani et Nicolas Slomka",
-   "genre": "Comédie",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Scrooge",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Fantastique de Ti West",
-   "genre": "Fantastique",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Mon beau-père, ma belle-fille et moi",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Comédie de John Hamburg",
-   "genre": "Comédie",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Malfaisante",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Épouvante-horreur de Rob Savage",
-   "genre": "Épouvante-horreur",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Violent Night 2",
-   "venue": "Pathé Échirolles",
-   "town": "Échirolles",
-   "distance_km": 5,
-   "description": "Action de Tommy Wirkola",
-   "genre": "Action",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-20",
-   "end": "2026-12-22",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "cinema",
    "title": "Dune : Troisième partie",
    "venue": "Pathé Grenoble",
    "town": "Grenoble",
@@ -11759,9 +11247,7 @@
    "price": "inconnu",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html",
    "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 15h15, 18h, 21h ; VOST 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-12-17"
@@ -11777,9 +11263,7 @@
    "price": "inconnu",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html",
    "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 15h20, 18h10, 21h ; VOST 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-12-17"
@@ -11795,9 +11279,7 @@
    "price": "inconnu",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html",
    "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 13h30"
-   },
+   "seances": {},
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -11813,9 +11295,7 @@
    "price": "inconnu",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html",
    "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 13h55"
-   },
+   "seances": {},
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-12-17"
@@ -11831,9 +11311,7 @@
    "price": "inconnu",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html",
    "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 14h, 15h45, 17h25, 19h15"
-   },
+   "seances": {},
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-12-03"
@@ -11849,9 +11327,7 @@
    "price": "inconnu",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html",
    "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 17h ; VOST 14h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-11-29"
@@ -11867,9 +11343,7 @@
    "price": "inconnu",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html",
    "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 14h05, 16h05, 18h05, 20h05"
-   },
+   "seances": {},
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-11-29"
@@ -11885,426 +11359,10 @@
    "price": "inconnu",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html",
    "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 20h50"
-   },
+   "seances": {},
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-11-29"
-  },
-  {
-   "category": "cinema",
-   "title": "Avengers: Doomsday",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "genre": "Action",
-   "description": "Action de Joe et Anthony Russo",
-   "price": "inconnu",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 17h, 20h"
-   },
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-18"
-  },
-  {
-   "category": "cinema",
-   "title": "La Bola Negra",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "genre": "Drame",
-   "description": "Drame de Javier Calvo et Javier Ambrossi",
-   "price": "inconnu",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VOST 19h30"
-   },
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-17"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Noël d'Ernest et Célestine",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "genre": "Animation",
-   "description": "Animation de Aurélie Raphaël",
-   "price": "inconnu",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 10h30"
-   },
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-21"
-  },
-  {
-   "category": "cinema",
-   "title": "Billie, à la croisée des mondes",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "genre": "Animation",
-   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
-   "price": "inconnu",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 14h30"
-   },
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Chat chapeauté",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "genre": "Animation",
-   "description": "Animation de Alessandro Carloni et Erica Rivinoja",
-   "price": "inconnu",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 15h"
-   },
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-18"
-  },
-  {
-   "category": "cinema",
-   "title": "Ma toute petite école",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "genre": "Documentaire",
-   "description": "Documentaire de Pascal Plisson",
-   "price": "inconnu",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "seances": {
-    "2026-12-22": "VF 17h30"
-   },
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-17"
-  },
-  {
-   "category": "cinema",
-   "title": "Carmen, l'oiseau rebelle",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Animation",
-   "description": "Animation de Sébastien Laudenbach",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h30, 14h15, 16h"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "À la poursuite de l'Affreunard",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Animation",
-   "description": "Animation de Benjamin Botella et Zoltan Horvath",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-29"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Noël d'Ernest et Célestine",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Animation",
-   "description": "Animation de Aurélie Raphaël",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h30"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Corset",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Animation",
-   "description": "Animation de Louis Clichy",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h30"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Gruffalo, de père en fils",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Animation",
-   "description": "Animation de Jakob Schuh, Max Lang et Johannes Weiland",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 11h"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Demain je tombe amoureux",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Comédie",
-   "description": "Comédie de Martin Provost",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 12h10"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "27 ans et demi",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Drame",
-   "description": "Drame de Léonor Serraille",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 12h15"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "cinema",
-   "title": "Wildwood : La Prophétie de la forêt",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Animation",
-   "description": "Animation de Travis Knight",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 14h15 ; VOST 18h40"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "cinema",
-   "title": "Notre salut",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Drame, Historique",
-   "description": "Drame, Historique de Emmanuel Marre",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 15h45"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Mariage au goût d'orange",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Comédie dramatique",
-   "description": "Comédie dramatique de Christophe Honoré",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 16h40, 18h50, 21h"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "cinema",
-   "title": "Dernier coup de chapeau pour Capelito",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Animation",
-   "description": "Animation de Rodolfo Pastor",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-22"
-  },
-  {
-   "category": "cinema",
-   "title": "La Bola Negra",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Drame",
-   "description": "Drame de Javier Calvo et Javier Ambrossi",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VOST 14h, 17h, 20h"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-07"
-  },
-  {
-   "category": "cinema",
-   "title": "Six mois dans la maison rose et bleue",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Comédie dramatique",
-   "description": "Comédie dramatique de Bruno Santamaría Razo",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VOST 10h30, 21h"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Congo Boy",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Drame",
-   "description": "Drame de Rafiki Fariala",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VOST 12h15"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Les Horizons disparus",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Documentaire",
-   "description": "Documentaire de Julien Elie",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VOST 12h15"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "cinema",
-   "title": "Fatherland",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Drame",
-   "description": "Drame de Pawel Pawlikowski",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VOST 14h, 17h45, 19h20"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "cinema",
-   "title": "Viendra la révolution",
-   "venue": "Le Méliès",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Documentaire",
-   "description": "Documentaire de Pegah Ahangarani",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VOST 21h"
-   },
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
-   "source": "AlloCiné",
-   "start": "2026-12-22",
-   "end": "2026-12-29",
-   "added": "2026-12-10"
   },
   {
    "category": "cinema",
@@ -12315,9 +11373,7 @@
    "genre": "Drame",
    "description": "Drame de Javier Calvo et Javier Ambrossi",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 14h ; VOST 19h30"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12333,9 +11389,7 @@
    "genre": "Animation",
    "description": "Animation de Aurélie Raphaël",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 13h40"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12351,9 +11405,7 @@
    "genre": "Drame",
    "description": "Drame de Jean-Pierre Jeunet",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 13h50, 16h50, 19h55"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12369,9 +11421,7 @@
    "genre": "Comédie dramatique",
    "description": "Comédie dramatique de Christophe Honoré",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 15h30, 20h10"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12387,9 +11437,7 @@
    "genre": "Comédie",
    "description": "Comédie de Clément Michel",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 17h15"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12405,9 +11453,7 @@
    "genre": "Thriller",
    "description": "Thriller de Alexandre Smia",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 18h"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12423,9 +11469,7 @@
    "genre": "Action, Aventure",
    "description": "Action de Joe et Anthony Russo",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h30, 13h30, 17h, 18h40, 20h20, 21h45"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12441,9 +11485,7 @@
    "genre": "Action, Aventure, Science-fiction",
    "description": "Action de Denis Villeneuve",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 13h40, 16h40, 18h20, 19h50 ; VOST 21h30"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12459,9 +11501,7 @@
    "genre": "Action, Aventure, Comédie",
    "description": "Action de Jake Kasdan",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h50"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12477,9 +11517,7 @@
    "genre": "Animation",
    "description": "Animation de John Rice",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 11h"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12495,9 +11533,7 @@
    "genre": "Drame",
    "description": "Drame de Jean-Pierre Jeunet",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h40"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12513,9 +11549,7 @@
    "genre": "Animation, Aventure, Comédie",
    "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h50, 11h, 13h50, 16h, 17h40"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12531,9 +11565,7 @@
    "genre": "Animation, Aventure, Comédie",
    "description": "Animation de Alessandro Carloni et Erica Rivinoja",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 10h50, 13h40, 16h10"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12549,9 +11581,7 @@
    "genre": "Animation, Aventure, Comédie",
    "description": "Animation de Alexandre Heboyan",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 11h, 13h50, 15h50, 17h45, 19h40"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12567,9 +11597,7 @@
    "genre": "Animation",
    "description": "Animation de Aurélie Raphaël",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 11h"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12585,9 +11613,7 @@
    "genre": "Action, Aventure, Drame",
    "description": "Action de Francis Lawrence",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 14h, 20h"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
@@ -12603,15 +11629,949 @@
    "genre": "Comédie",
    "description": "Comédie de John Hamburg",
    "price": "inconnu",
-   "seances": {
-    "2026-12-22": "VF 21h40"
-   },
+   "seances": {},
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "start": "2026-12-22",
    "end": "2026-12-29",
    "added": "2026-12-05"
+  },
+  {
+   "category": "cinema",
+   "title": "Dernier coup de chapeau pour Capelito",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Animation de Rodolfo Pastor",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h, 15h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-22"
+  },
+  {
+   "category": "cinema",
+   "title": "Carmen, l'oiseau rebelle",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Animation de Sébastien Laudenbach",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h30, 11h15, 16h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Corset",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Animation de Louis Clichy",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Gruffalo, de père en fils",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Animation de Jakob Schuh, Max Lang et Johannes Weiland",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 11h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Noël d'Ernest et Célestine",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Animation de Aurélie Raphaël",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 11h, 14h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Merci d'être venu",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Documentaire de Alain Cavalier",
+   "genre": "Documentaire",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 12h10"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Gabin",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Documentaire de Maxence Voiseux",
+   "genre": "Documentaire",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 12h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Wildwood : La Prophétie de la forêt",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Animation de Travis Knight",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 14h15 ; VOST 18h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "Mariage au goût d'orange",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie dramatique de Christophe Honoré",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 16h40, 18h50, 20h40"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "Une famille de Singapour",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie dramatique de Anthony Chen",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 11h, 14h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Six mois dans la maison rose et bleue",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie dramatique de Bruno Santamaría Razo",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 10h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Congo Boy",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Rafiki Fariala",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 12h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Les Horizons disparus",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Documentaire de Julien Elie",
+   "genre": "Documentaire",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 12h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-30"
+  },
+  {
+   "category": "cinema",
+   "title": "La Bola Negra",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Javier Calvo et Javier Ambrossi",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 11h, 14h, 17h, 20h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-07"
+  },
+  {
+   "category": "cinema",
+   "title": "Fatherland",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Pawel Pawlikowski",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 17h25, 19h, 20h35"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-30"
+  },
+  {
+   "category": "cinema",
+   "title": "Viendra la révolution",
+   "venue": "Le Méliès",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Documentaire de Pegah Ahangarani",
+   "genre": "Documentaire",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 21h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "Changer l'eau des fleurs",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Jean-Pierre Jeunet",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 12h, 15h, 18h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-09"
+  },
+  {
+   "category": "cinema",
+   "title": "Un bon petit soldat",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Stéphane Brizé",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 12h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Du fioul dans les artères",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Pierre Le Gall",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 14h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-03"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Procès",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Kai Stänicke",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 14h10, 18h40"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "The Education Of Jane Cumming",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Sophie Heldman",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 14h20, 18h45"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Roma Elastica",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Bertrand Mandico",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 14h40, 18h20"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Solo Mamma",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Janicke Askevold",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 16h40"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "The Baltimorons - Noël à Baltimore",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie de Jay Duplass",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 16h45, 21h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Mysterious Skin",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Gregg Araki",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 20h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Dune : Troisième partie",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Science-fiction de Denis Villeneuve",
+   "genre": "Science-fiction",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 12h, 18h50, 20h45"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Wild Horse Nine",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Thriller de Martin McDonagh",
+   "genre": "Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 12h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Everybody Digs Bill Evans",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Biopic de Grant Gee",
+   "genre": "Biopic",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 12h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-12"
+  },
+  {
+   "category": "cinema",
+   "title": "Paper Tiger",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Thriller de James Gray",
+   "genre": "Thriller",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 16h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Je vois des immeubles tomber comme la foudre",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie dramatique de Clio Barnard",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VOST 16h30, 21h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "I Play Rocky",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Biopic de Peter Farrelly",
+   "genre": "Biopic",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h30, 13h15, 16h30, 19h30, 22h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Angry Birds - La grande envolée",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Animation de John Rice",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h45, 13h15, 15h30, 17h45"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-20"
+  },
+  {
+   "category": "cinema",
+   "title": "Jumanji : Bienvenue dans notre monde",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Action de Jake Kasdan",
+   "genre": "Action, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 11h, 14h, 15h30, 16h45, 18h15, 19h30, 22h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Dune : Troisième partie",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Science-fiction de Denis Villeneuve",
+   "genre": "Science-fiction",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h15, 11h, 13h45, 16h10, 19h20, 20h15, 22h30 ; VOST 9h45, 17h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Avengers: Doomsday",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Action de Joe et Anthony Russo",
+   "genre": "Action",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h, 11h, 13h30, 14h30, 15h, 17h, 18h, 18h30, 20h30, 21h, 21h30, 22h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Billie, à la croisée des mondes",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h45, 13h45, 16h15, 20h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Chat chapeauté",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Animation de Alessandro Carloni et Erica Rivinoja",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h45"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-09"
+  },
+  {
+   "category": "cinema",
+   "title": "Astérix - Le Royaume de Nubie",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Animation de Alexandre Heboyan",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 11h, 13h15, 15h30, 17h45, 20h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-30"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Noël d'Ernest et Célestine",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Animation de Aurélie Raphaël",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 11h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Hunger Games : Lever de soleil sur la moisson",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Action de Francis Lawrence",
+   "genre": "Action",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 13h, 18h45, 22h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Changer l'eau des fleurs",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Drame de Jean-Pierre Jeunet",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 13h15, 16h15, 19h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "Léo, le chant des océans",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Animation de Reza Memari, Steven Majaury et Pavel Hrubos",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 13h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Mon beau-père, ma belle-fille et moi",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Comédie de John Hamburg",
+   "genre": "Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 22h15"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Violent Night 2",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Action de Tommy Wirkola",
+   "genre": "Action",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 22h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-30"
+  },
+  {
+   "category": "cinema",
+   "title": "Malfaisante",
+   "venue": "Pathé Échirolles",
+   "town": "Échirolles",
+   "distance_km": 5,
+   "description": "Épouvante-horreur de Rob Savage",
+   "genre": "Épouvante-horreur",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 22h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Gruffalo, de père en fils",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "description": "Animation de Jakob Schuh, Max Lang et Johannes Weiland",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Merveilleux hiver de Tom le chat",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "description": "Animation de Joost Van Den Bosch, Erick Verkerk",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 10h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-06"
+  },
+  {
+   "category": "cinema",
+   "title": "Billie, à la croisée des mondes",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 14h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Astérix - Le Royaume de Nubie",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "description": "Animation de Alexandre Heboyan",
+   "genre": "Animation",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 15h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-14"
+  },
+  {
+   "category": "cinema",
+   "title": "Changer l'eau des fleurs",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "description": "Drame de Jean-Pierre Jeunet",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 17h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-14"
+  },
+  {
+   "category": "cinema",
+   "title": "Hunger Games : Lever de soleil sur la moisson",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "description": "Action de Francis Lawrence",
+   "genre": "Action",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 17h30, 20h30"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-14"
+  },
+  {
+   "category": "cinema",
+   "title": "Dune : Troisième partie",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "description": "Science-fiction de Denis Villeneuve",
+   "genre": "Science-fiction",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-23": "VF 20h"
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "added": "2026-12-23"
   }
  ],
- "cinema_maj": "2026-12-22T08:48:59Z"
+ "cinema_maj": "2026-12-23T08:49:02Z"
 }
