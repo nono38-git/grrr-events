@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-24T02:43:46Z",
+"updated": "2026-12-24T03:10:43Z",
 "jour": "2026-12-24",
 "avant": 843,
-"apres": 859,
+"apres": 864,
 "categories": [
 {
 "cat": "concert",
@@ -14,22 +14,22 @@
 {
 "cat": "spectacle",
 "avant": 241,
-"apres": 241,
-"plus": 1,
+"apres": 245,
+"plus": 5,
 "moins": 1
 },
 {
 "cat": "autre",
 "avant": 86,
-"apres": 90,
-"plus": 7,
+"apres": 92,
+"plus": 9,
 "moins": 3
 },
 {
 "cat": "sport",
 "avant": 74,
-"apres": 76,
-"plus": 3,
+"apres": 77,
+"plus": 4,
 "moins": 1
 },
 {
@@ -49,9 +49,9 @@
 {
 "cat": "cinema",
 "avant": 92,
-"apres": 92,
-"plus": 0,
-"moins": 0
+"apres": 90,
+"plus": 8,
+"moins": 10
 }
 ],
 "alerte": [],
@@ -153,6 +153,59 @@
 "url": "http://cc-royans-vercors.org/"
 },
 {
+"category": "spectacle",
+"title": "Elles pardonnent mais n'oublient jamais",
+"start": "2027-03-12",
+"time": "20h30",
+"venue": "Le Prisme",
+"town": "Seyssins",
+"genre": "Comédie",
+"price": "31,90 €",
+"url": "https://www.fest.fr/elles-pardonnent-mais-n-oublient-jamais---tournee-2781346.html"
+},
+{
+"category": "spectacle",
+"title": "Ayrton Gomes - P'tit con",
+"start": "2027-03-19",
+"time": "19h",
+"venue": "Comédie de Grenoble",
+"town": "Grenoble",
+"genre": "Humour",
+"price": "22 €",
+"url": "https://www.fest.fr/ayrton-gomes---ptit-con-2759871.html"
+},
+{
+"category": "spectacle",
+"title": "Les Galets au Tilleul sont plus petits qu'au Havre",
+"start": "2027-03-25",
+"venue": "L'Hexagone",
+"town": "Meylan",
+"genre": "Théâtre, danse",
+"url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/les-galets-au-tilleul-sont-plus-petits-qu-au-havre-ce-qui-rend-la-baignade-bien-plus-agreable"
+},
+{
+"category": "spectacle",
+"title": "Moulay Belkhayat - Dysfonctionnel",
+"start": "2027-03-26",
+"time": "19h",
+"venue": "Comédie de Grenoble",
+"town": "Grenoble",
+"genre": "Humour",
+"price": "22 €",
+"url": "https://www.fest.fr/moulay-belkhayat---dysfonctionnel-2783890.html"
+},
+{
+"category": "autre",
+"title": "MégaBrunch de Noël",
+"start": "2026-12-27",
+"time": "11h30",
+"venue": "Le Café des Eaux Sauvages",
+"town": "Bilieu",
+"genre": "Repas",
+"price": "27 €",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/megabrunch-de-noel-3-3-with-surprise/"
+},
+{
 "category": "autre",
 "title": "À la rencontre de nos fascias : séance d'essai",
 "start": "2027-01-06",
@@ -168,7 +221,7 @@
 "title": "Atelier de danse et sens",
 "start": "2027-01-16",
 "time": "9h30",
-"venue": "Salle Vu d'ici",
+"venue": "Vu d'ici",
 "town": "La Chapelle-en-Vercors",
 "genre": "Atelier",
 "price": "20 €",
@@ -183,6 +236,18 @@
 "town": "La Chapelle-en-Vercors",
 "genre": "Lecture",
 "url": "https://www.facebook.com/VentsduVercors"
+},
+{
+"category": "autre",
+"title": "Grande vente de plantes",
+"start": "2027-01-22",
+"end": "2027-01-24",
+"time": "9h-19h (dim. 10h-17h)",
+"venue": "La Capsule",
+"town": "Grenoble",
+"genre": "Vente",
+"price": "Gratuit",
+"url": "https://www.eventbrite.fr/e/inscription-grande-vente-de-plantes-grenoble-2007702323696"
 },
 {
 "category": "autre",
@@ -244,6 +309,15 @@
 },
 {
 "category": "sport",
+"title": "Gala amateur de boxe du Ring Grenoblois",
+"start": "2027-02-13",
+"venue": "Palais des Sports",
+"town": "Grenoble",
+"genre": "Boxe",
+"url": "https://www.boxe-auvergne-rhone-alpes.org/event-type/gala/"
+},
+{
+"category": "sport",
 "title": "BangingBees Top To Bottom (snowpark)",
 "start": "2027-03-20",
 "end": "2027-03-21",
@@ -283,9 +357,142 @@
 "town": "Saint-Jean-en-Royans",
 "genre": "Bande dessinée",
 "url": "http://lartsolite.com/"
+},
+{
+"category": "cinema",
+"title": "Angry Birds - La grande envolée",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Billie, à la croisée des mondes",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "I Play Rocky",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Biopic",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "I Play Rocky",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Biopic",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Jumanji : Bienvenue dans notre monde",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Action, Aventure, Comédie",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Jumanji : Bienvenue dans notre monde",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Action, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Route Algéricaine",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
 }
 ],
-"retires": [],
+"retires": [
+{
+"category": "cinema",
+"title": "Claude",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Jupiter",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "L'Affaire Marie-Claire",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Historique, Thriller",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Le Noël d'Ernest et Célestine",
+"start": "2026-12-22",
+"end": "2026-12-29",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+}
+],
 "passes": [
 {
 "category": "concert",
@@ -348,24 +555,84 @@
 "town": "Villard-de-Lans",
 "genre": "Hockey sur glace",
 "url": "https://www.jds.fr/grenoble/sports/matchs/villard-valenciennes-hockey-d1-1884196_A"
+},
+{
+"category": "cinema",
+"title": "Camembert",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Comédie",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Jupiter",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Thriller",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Marie Antoinette",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Drame",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Paper Tiger",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Thriller",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
+},
+{
+"category": "cinema",
+"title": "Un bon petit soldat",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"venue": "Pathé Grenoble",
+"town": "Grenoble",
+"genre": "Drame",
+"price": "16,10 €",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P1032.html"
 }
 ],
 "fusions": [],
-"notes": [],
+"notes": [
+"Cinéma : à 4h08, seul Espace Aragon affichait les séances du 24/12. Films de la semaine mis à jour pour Pathé Grenoble, La Nef, Le Club et PASSr'L Les Écrans (page du 23/12), sans horaires du jour. Le Méliès, Pathé Échirolles et PASSr'L Le Mail gardent leurs films, sans horaires du jour.",
+"Plusieurs agendas (Songkick, Le Prisme, Austra Rocks, La Source, AllEvents « ce week-end ») n'ont été servis qu'en copies anciennes, parfois d'octobre ou novembre.",
+"Non ajoutés : spectacles pour enfants ou familles (Lion à l'Auditorium, Héroïque à La Source, PANI, Aldebert, Festival de magie du Versoud, Amy London dès 10 ans), chœurs et gospels, Trail du Grésivaudan (20 ou 21/02, dates contradictoires).",
+"DATAtourisme : 34 fiches retenues par le filtre (les fiches de l'Isère sont revenues), 17 ajoutées après tri."
+],
 "doublons_main": [],
 "doublons_possibles": [
 "2026-12-31 · « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra) et « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (Grimaldi Danse Club)"
 ],
 "synchro": {
 "debut": "2026-12-24T03:37:51+01:00",
-"fin": "2026-12-24T02:44:02.488810+00:00",
-"duree_min": 6,
-"pages_lues": 107,
-"refus": 12,
+"fin": "2026-12-24T03:10:43.689803+00:00",
+"duree_min": 33,
+"pages_lues": 152,
+"refus": 35,
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 30
+"pages": 31
 },
 {
 "type": "fest.fr",
@@ -373,19 +640,19 @@
 },
 {
 "type": "JDS",
-"pages": 11
+"pages": 18
 },
 {
 "type": "activités",
-"pages": 13
+"pages": 18
 },
 {
 "type": "sport",
-"pages": 1
+"pages": 15
 },
 {
 "type": "agendas concerts",
-"pages": 10
+"pages": 11
 },
 {
 "type": "Infoconcert",
@@ -393,53 +660,68 @@
 },
 {
 "type": "Voironnais",
-"pages": 11
+"pages": 12
 },
 {
 "type": "fiches",
-"pages": 7
+"pages": 14
+},
+{
+"type": "cinéma",
+"pages": 9
 }
 ],
 "quota": {
 "atteint": true,
 "heure": "2026-12-24T03:42:30+01:00",
 "publication_partielle": "2026-12-24T03:44:02+01:00",
-"relues": [],
-"non_lues": [
-"Cinéma",
-"Sport",
-"Grenoble Tourisme",
+"reprise": "2026-12-24T03:51:33+01:00",
+"attente_min": 9,
+"relues": [
+"fiches de spectacles",
+"JDS visites, salons et sports",
 "Evous",
-"JDS visites et salons"
+"Grenoble Tourisme",
+"Voironnais (fin)",
+"hockey, football, rugby, roller hockey",
+"courses et trails",
+"galas de boxe",
+"AllEvents",
+"Eventbrite",
+"L'Amphithéâtre",
+"cinéma"
+],
+"non_lues": [
+"La Vence Scène (erreur du site)"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 107,
+"pages_lues": 152,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.35,
-"par_mois": 1.5
+"par_maj": 0.49,
+"par_mois": 2.13
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 4.27,
-"par_mois": 18.5
+"par_maj": 6.07,
+"par_mois": 26.28
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 8.54,
-"par_mois": 36.99
+"par_maj": 12.14,
+"par_mois": 52.55
 }
 ],
-"prudence_haiku_mois": 3.0,
-"kit_tel_quel_haiku_maj": 4.07,
+"prudence_haiku_mois": 4.26,
+"kit_tel_quel_haiku_maj": 5.78,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
