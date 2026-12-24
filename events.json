@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:16:10Z",
+ "updated": "2026-12-24T02:43:46Z",
  "events": [
   {
    "category": "exposition",
@@ -240,37 +240,6 @@
    "start": "2026-12-19",
    "end": "2026-12-27",
    "added": "2026-11-29"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-20",
-   "end": "2026-12-23",
-   "title": "Village de Noël de La Mure",
-   "venue": "Centre-ville et place Pérouzat",
-   "town": "La Mure",
-   "distance_km": 28,
-   "time": "dim. 20 dès 14h, 21-23 déc. 10h-17h",
-   "genre": "Marché de Noël",
-   "description": "Village de Noël avec parade et feu d'artifice le dimanche 20.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-21",
-   "end": "2026-12-22",
-   "title": "La Thérapie de la connerie",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "time": "20h",
-   "description": "Comédie absurde où un psychothérapeute affronte son patient le plus redoutable.",
-   "price": "inconnu",
-   "url": "https://www.fnacspectacles.com/en/event/la-therapie-de-la-connerie-comedie-de-grenoble-comedie-de-grenoble-21704871/",
-   "source": "Fnac Spectacles",
-   "added": "2026-11-28"
   },
   {
    "category": "spectacle",
@@ -8872,20 +8841,6 @@
   },
   {
    "category": "sport",
-   "start": "2026-12-22",
-   "title": "Ours de Villard-de-Lans – Valenciennes (hockey D1)",
-   "venue": "Patinoire de Villard-de-Lans",
-   "town": "Villard-de-Lans",
-   "distance_km": 25,
-   "price": "inconnu",
-   "description": "Match à domicile de hockey sur glace, Division 1, contre Valenciennes ; horaire non communiqué.",
-   "url": "https://www.jds.fr/grenoble/sports/matchs/villard-valenciennes-hockey-d1-1884196_A",
-   "source": "JDS",
-   "genre": "Hockey sur glace",
-   "added": "2026-12-09"
-  },
-  {
-   "category": "sport",
    "start": "2027-01-09",
    "title": "Ours de Villard-de-Lans – Chambéry (hockey D1)",
    "venue": "Patinoire de Villard-de-Lans",
@@ -9246,21 +9201,6 @@
    "price": "18 €",
    "source": "Fest.fr",
    "genre": "Jazz",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-22",
-   "title": "Apéromix : Undergre",
-   "venue": "La Belle Électrique (La Face B)",
-   "town": "Grenoble",
-   "description": "Apéro DJ gratuit avec le collectif UnderGre : rap, shatta et afrobeat.",
-   "url": "https://www.la-belle-electrique.com/fr/agenda/aperomix-undergre",
-   "time": "19h30",
-   "distance_km": 0,
-   "price": "Gratuit",
-   "source": "La Belle Électrique",
-   "genre": "Rap / Shatta / Afrobeat",
    "added": "2026-12-12"
   },
   {
@@ -10478,21 +10418,6 @@
    "added": "2026-12-20"
   },
   {
-   "category": "autre",
-   "start": "2026-12-23",
-   "title": "Last Openmix4o4 2026",
-   "venue": "Le 404",
-   "town": "Grenoble",
-   "description": "Dernière soirée open mix de l'année : platines en libre-service, inscriptions sur place dès 20h.",
-   "url": "https://shotgun.live/en/events/open-mix-4-o-13",
-   "time": "20h",
-   "distance_km": 0,
-   "price": "Gratuit",
-   "source": "agendas concerts",
-   "genre": "Acid techno",
-   "added": "2026-12-20"
-  },
-  {
    "category": "concert",
    "start": "2027-04-02",
    "title": "Klone + Dirty Sound Magnet",
@@ -11034,10 +10959,11 @@
    "distance_km": 22,
    "genre": "Festival de cinéma",
    "description": "Festival de films japonais remarqués ou primés à Cannes, Locarno, Reims et Tribeca.",
-   "price": "inconnu",
+   "price": "9 €",
    "url": "https://www.fest.fr/festival-les-saisons-hanabi-2780788.html",
    "source": "Fest.fr",
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "end": "2027-01-12"
   },
   {
    "category": "autre",
@@ -11159,21 +11085,6 @@
    "url": "https://www.eventbrite.com/e/atelier-decriture-de-lattrape-mots-jeudi-14-janvier-18h30-salle-des-fete-tickets-2006669489461",
    "source": "Eventbrite",
    "price": "inconnu",
-   "added": "2026-12-22"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-23",
-   "time": "19h",
-   "title": "Rencontre d'échecs",
-   "venue": "Le Chat Qui Dort",
-   "genre": "Jeux",
-   "description": "Rencontre d'échecs ouverte aux joueurs.",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-le-chat-qui-dort-tickets-2005909954672",
-   "source": "Eventbrite",
-   "price": "inconnu",
-   "distance_km": 0,
-   "town": "Grenoble",
    "added": "2026-12-22"
   },
   {
@@ -11647,9 +11558,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h, 15h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-22"
@@ -11665,9 +11574,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h30, 11h15, 16h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-16"
@@ -11683,9 +11590,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -11701,9 +11606,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 11h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -11719,9 +11622,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 11h, 14h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -11737,9 +11638,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 12h10"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -11755,9 +11654,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 12h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -11773,9 +11670,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 14h15 ; VOST 18h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-10"
@@ -11791,9 +11686,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 16h40, 18h50, 20h40"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-10"
@@ -11809,9 +11702,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 11h, 14h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -11827,9 +11718,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 10h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-16"
@@ -11845,9 +11734,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 12h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -11863,9 +11750,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 12h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-30"
@@ -11881,9 +11766,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 11h, 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-07"
@@ -11899,9 +11782,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 17h25, 19h, 20h35"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-30"
@@ -11917,9 +11798,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0070.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 21h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-10"
@@ -11935,9 +11814,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 12h, 15h, 18h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-09"
@@ -11953,9 +11830,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 12h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -11971,9 +11846,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 14h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-03"
@@ -11989,9 +11862,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 14h10, 18h40"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12007,9 +11878,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 14h20, 18h45"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12025,9 +11894,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 14h40, 18h20"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12043,9 +11910,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 16h40"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12061,9 +11926,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 16h45, 21h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12079,9 +11942,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 20h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12097,9 +11958,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 12h, 18h50, 20h45"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-16"
@@ -12115,9 +11974,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 12h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -12133,9 +11990,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 12h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-12"
@@ -12151,9 +12006,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 16h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -12169,9 +12022,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VOST 16h30, 21h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-16"
@@ -12187,9 +12038,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h30, 13h15, 16h30, 19h30, 22h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12205,9 +12054,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h45, 13h15, 15h30, 17h45"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-20"
@@ -12223,9 +12070,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 11h, 14h, 15h30, 16h45, 18h15, 19h30, 22h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12241,9 +12086,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h15, 11h, 13h45, 16h10, 19h20, 20h15, 22h30 ; VOST 9h45, 17h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-16"
@@ -12259,9 +12102,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h, 11h, 13h30, 14h30, 15h, 17h, 18h, 18h30, 20h30, 21h, 21h30, 22h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-16"
@@ -12277,9 +12118,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h45, 13h45, 16h15, 20h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -12295,9 +12134,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h45"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-09"
@@ -12313,9 +12150,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 11h, 13h15, 15h30, 17h45, 20h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-30"
@@ -12331,9 +12166,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 11h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-16"
@@ -12349,9 +12182,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 13h, 18h45, 22h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -12367,9 +12198,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 13h15, 16h15, 19h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-10"
@@ -12385,9 +12214,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 13h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-16"
@@ -12403,9 +12230,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 22h15"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -12421,9 +12246,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 22h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-30"
@@ -12439,9 +12262,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0657.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 22h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -12457,9 +12278,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -12475,9 +12294,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 10h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-06"
@@ -12493,9 +12310,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 14h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-11-28"
@@ -12511,9 +12326,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 15h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -12529,9 +12342,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 17h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -12547,9 +12358,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 17h30, 20h30"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -12565,12 +12374,339 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-23": "VF 20h"
-   },
+   "seances": {},
    "start": "2026-12-23",
    "end": "2026-12-29",
    "added": "2026-12-23"
+  },
+  {
+   "category": "sport",
+   "title": "BangingBees Top To Bottom (snowpark)",
+   "venue": "Sunset Park - Snowpark",
+   "town": "Chamrousse",
+   "description": "Grande session freestyle ski et snowboard sur le Sunset Park de Chamrousse 1750.",
+   "url": "https://www.alpes-isere.com/sit/bangingbees-top-to-bottom-505372/",
+   "distance_km": 15,
+   "price": "inconnu",
+   "source": "Alpes Isère (DATAtourisme)",
+   "time": "10h",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "genre": "Ski freestyle",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "autre",
+   "title": "Atelier de danse et sens",
+   "venue": "Salle Vu d'ici",
+   "town": "La Chapelle-en-Vercors",
+   "description": "Atelier mensuel de danse et sens pour adultes, avec Patricia Olive.",
+   "url": "https://www.danseetsens.com/",
+   "distance_km": 35,
+   "price": "20 €",
+   "source": "DATAtourisme",
+   "time": "9h30",
+   "start": "2027-01-16",
+   "genre": "Atelier",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "concert",
+   "title": "Mini concert Shaker - Violons du Royans",
+   "venue": "L'Artsolite",
+   "town": "Saint-Jean-en-Royans",
+   "description": "Airs traditionnels du Vercors, de France et d'ailleurs.",
+   "url": "http://lartsolite.com/",
+   "distance_km": 39,
+   "price": "inconnu",
+   "source": "DATAtourisme",
+   "time": "19h",
+   "start": "2027-03-18",
+   "genre": "Musique traditionnelle",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "autre",
+   "title": "Café lecture",
+   "venue": "rue du tram",
+   "town": "Saint-Laurent-en-Royans",
+   "description": "Échange de coups de cœur de lecture autour d'un café, sur le thème de l'enfance.",
+   "url": "https://asso-anim-slr.fr/",
+   "distance_km": 36,
+   "price": "inconnu",
+   "source": "DATAtourisme",
+   "time": "10h",
+   "start": "2027-01-23",
+   "genre": "Lecture",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "exposition",
+   "title": "Voyages de papier, de Maël (dessinateur de BD)",
+   "venue": "L'Artsolite",
+   "town": "Saint-Jean-en-Royans",
+   "description": "Planches et dessins de Maël, dessinateur de BD, à la Maison du Canal.",
+   "url": "http://lartsolite.com/",
+   "distance_km": 39,
+   "price": "inconnu",
+   "source": "DATAtourisme",
+   "start": "2026-12-24",
+   "end": "2027-04-04",
+   "genre": "Bande dessinée",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "sport",
+   "title": "Trans'Vercors Nordic",
+   "venue": "Villard-de-Lans",
+   "town": "Villard-de-Lans",
+   "description": "Traversée du Vercors à ski de fond, course de longue distance créée en 1968.",
+   "url": "https://www.alpes-isere.com/sit/trans-vercors-nordic-279504/",
+   "distance_km": 22,
+   "price": "inconnu",
+   "source": "Alpes Isère (DATAtourisme)",
+   "start": "2027-02-07",
+   "genre": "Ski nordique",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "concert",
+   "title": "Lada Soul",
+   "venue": "L'Artsolite",
+   "town": "Saint-Jean-en-Royans",
+   "description": "Concert gratuit de Lada Soul avec captation vidéo.",
+   "url": "http://lartsolite.com/",
+   "distance_km": 39,
+   "price": "Gratuit",
+   "source": "DATAtourisme",
+   "time": "19h",
+   "start": "2027-01-30",
+   "genre": "Soul",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "sport",
+   "title": "La Grande Odyssée Royal Canin - Étape 7 : Villard-de-Lans",
+   "venue": "Bois Barbu",
+   "town": "Villard-de-Lans",
+   "description": "Étape de la course internationale de chiens de traîneau, à Bois Barbu.",
+   "url": "https://www.alpes-isere.com/sit/la-grande-odyssee-royal-canin-etape-7-villard-de-lans-6258008/",
+   "distance_km": 22,
+   "price": "inconnu",
+   "source": "Alpes Isère (DATAtourisme)",
+   "start": "2027-01-14",
+   "genre": "Chiens de traîneau",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "exposition",
+   "title": "Arcabas Rétrospective",
+   "venue": "Musée Hébert",
+   "town": "La Tronche",
+   "description": "Rétrospective du peintre Arcabas (1926-2018) pour le centenaire de sa naissance.",
+   "url": "https://www.alpes-isere.com/sit/arcabas-retrospective-7887404/",
+   "distance_km": 3,
+   "price": "inconnu",
+   "source": "Alpes Isère (DATAtourisme)",
+   "time": "10h",
+   "start": "2026-12-24",
+   "end": "2027-01-31",
+   "genre": "Peinture",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "autre",
+   "title": "Fête de la Coquille Saint Jacques",
+   "venue": "Place Mure Ravaud",
+   "town": "Villard-de-Lans",
+   "description": "Fête gastronomique autour de la coquille Saint-Jacques, au centre de Villard-de-Lans.",
+   "url": "https://www.alpes-isere.com/sit/fete-de-la-coquille-saint-jacques-263287/",
+   "distance_km": 19,
+   "price": "inconnu",
+   "source": "Alpes Isère (DATAtourisme)",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "genre": "Fête gastronomique",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "spectacle",
+   "title": "La Folie Elisa",
+   "venue": "Salle des fêtes",
+   "town": "La Chapelle-en-Vercors",
+   "description": "Seul en scène musical et littéraire de la musicienne et comédienne Léopoldine HH.",
+   "url": "http://cc-royans-vercors.org/",
+   "distance_km": 34,
+   "price": "15 €",
+   "source": "DATAtourisme",
+   "time": "20h",
+   "start": "2027-01-18",
+   "genre": "Théâtre musical",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "exposition",
+   "title": "Luminescences, peintures d'Antoine Favre",
+   "venue": "L'Artsolite",
+   "town": "Saint-Jean-en-Royans",
+   "description": "Peintures d'Antoine Favre à la Maison du Canal.",
+   "url": "http://lartsolite.com/",
+   "distance_km": 39,
+   "price": "inconnu",
+   "source": "DATAtourisme",
+   "start": "2026-12-24",
+   "end": "2027-04-04",
+   "genre": "Peinture",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "autre",
+   "title": "Soirée jeux à la ludothèque",
+   "venue": "rue du tram",
+   "town": "Saint-Laurent-en-Royans",
+   "description": "Soirée jeux de société classiques et originaux à la ludothèque, avec grignotages.",
+   "url": "https://asso-anim-slr.fr/",
+   "distance_km": 36,
+   "price": "inconnu",
+   "source": "DATAtourisme",
+   "time": "20h",
+   "start": "2027-01-23",
+   "genre": "Jeux",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "autre",
+   "title": "À la rencontre de nos fascias : séance d'essai",
+   "venue": "Vu d'ici",
+   "town": "La Chapelle-en-Vercors",
+   "description": "Atelier de mouvement et d'écoute du corps pour adultes, séance d'essai.",
+   "url": "https://www.danseetsens.com/",
+   "distance_km": 34,
+   "price": "15 €",
+   "source": "DATAtourisme",
+   "time": "10h",
+   "start": "2027-01-06",
+   "genre": "Atelier",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "autre",
+   "title": "Conférence ANENA - Nivologie Pratique et risque d'avalanches",
+   "venue": "Salle des fêtes",
+   "town": "La Chapelle-en-Vercors",
+   "description": "Conférence sur la neige, le manteau neigeux et le risque d'avalanche.",
+   "url": "https://cafvercorssud.fr/conference-anena/",
+   "distance_km": 35,
+   "price": "inconnu",
+   "source": "DATAtourisme",
+   "time": "19h",
+   "start": "2027-02-05",
+   "genre": "Conférence",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "concert",
+   "title": "Mini Concert Shaker - Duo en Solo",
+   "venue": "L'Artsolite",
+   "town": "Saint-Jean-en-Royans",
+   "description": "Concert à deux, mais tout seul, dans le format mini-concert de L'Artsolite.",
+   "url": "http://lartsolite.com/",
+   "distance_km": 39,
+   "price": "inconnu",
+   "source": "DATAtourisme",
+   "time": "19h",
+   "start": "2027-01-21",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "autre",
+   "title": "Nuits de la lecture",
+   "venue": "Salle des fêtes",
+   "town": "La Chapelle-en-Vercors",
+   "description": "Rencontres autour des livres et des souvenirs d'enfance, proposées par Vents du Vercors.",
+   "url": "https://www.facebook.com/VentsduVercors",
+   "distance_km": 34,
+   "price": "inconnu",
+   "source": "DATAtourisme",
+   "start": "2027-01-21",
+   "genre": "Lecture",
+   "end": "2027-01-22",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "concert",
+   "start": "2027-01-15",
+   "title": "Neotekk : DRYMK + Asil + Del Rayo + Kickheart b2b Urva Estreva",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "time": "minuit",
+   "price": "8 à 12 €",
+   "genre": "Électro",
+   "description": "Nuit rave, tekno et gabber de minuit à 6h (nuit du jeudi 14 au vendredi 15).",
+   "url": "https://www.amperage.fr/evenements/neotekk/",
+   "source": "L'Ampérage",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "concert",
+   "start": "2027-01-21",
+   "title": "Zéro Degré #3 avec La Fièvre",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "time": "19h30",
+   "price": "7 à 15 €",
+   "genre": "Hip-hop / afro",
+   "description": "Soirée hip-hop et afro-caribéenne sans alcool, programmée par La Fièvre.",
+   "url": "https://www.amperage.fr/evenements/zero-degre-3-w-la-fievre/",
+   "source": "L'Ampérage",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "concert",
+   "start": "2027-02-20",
+   "title": "MoE et Xavier Quérel + Shantidas + Inselberg",
+   "venue": "Le Ciel",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "time": "20h30",
+   "price": "11 à 14 €",
+   "genre": "Noise expérimental",
+   "description": "Noise rock norvégien et projections 16 mm en direct ; ouverture des portes à 20h.",
+   "url": "https://le-ciel.fr/event/moe-et-xavier-querel-shantidas-inselberg/",
+   "source": "Le Ciel",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "concert",
+   "start": "2027-03-04",
+   "title": "Berry",
+   "venue": "L'Ampérage",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "time": "20h",
+   "price": "25 €",
+   "genre": "Chanson",
+   "description": "Concert de la chanteuse Berry, entre chanson, pop et folk.",
+   "url": "https://www.fest.fr/berry-2784602.html",
+   "source": "Fest.fr",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "concert",
+   "start": "2027-04-02",
+   "title": "Festival Détours de Babel à La Source",
+   "venue": "La Source",
+   "town": "Fontaine",
+   "distance_km": 4,
+   "time": "20h30",
+   "price": "à partir de 22 €",
+   "genre": "Musiques du monde",
+   "description": "Soirée du festival Détours de Babel ; artistes pas encore annoncés sur la page.",
+   "url": "https://www.jds.fr/grenoble/manifestations/festival/festival-detours-de-babel-1908196_A",
+   "source": "JDS",
+   "added": "2026-12-24"
   }
  ],
  "cinema_maj": "2026-12-23T08:49:02Z"
