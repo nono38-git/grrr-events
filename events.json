@@ -6061,7 +6061,7 @@
    "distance_km": 22,
    "description": "Nouveau spectacle d'humour d'Alex Vizorek.",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/alex-vizorek-deux-1-2-tournee-1872144_A",
-   "price": "inconnu",
+   "price": "à partir de 42 €",
    "source": "JDS",
    "added": "2026-12-04"
   },
@@ -6075,7 +6075,7 @@
    "distance_km": 22,
    "description": "Bénabar en tournée.",
    "url": "https://www.jds.fr/grenoble/concerts/chanson-francaise/benabar-tournee-1877460_A",
-   "price": "inconnu",
+   "price": "à partir de 45 €",
    "source": "JDS",
    "genre": "Chanson",
    "added": "2026-12-04"
@@ -6163,7 +6163,7 @@
    "town": "Voiron",
    "distance_km": 22,
    "description": "Concert : Marc Lavoine.",
-   "price": "inconnu",
+   "price": "à partir de 50 €",
    "url": "https://www.songkick.com/concerts/43525699",
    "source": "Songkick",
    "genre": "Chanson",
@@ -6357,9 +6357,9 @@
    "town": "Voiron",
    "distance_km": 22,
    "description": "Spectacle d'humour de Jérôme Commandeur.",
-   "url": "https://www.jds.fr/grenoble/spectacles/humour/jerome-commandeur-apres-soleil-tournee-1872976_A",
-   "price": "inconnu",
-   "source": "JDS",
+   "url": "https://billetterie-grandangle.mapado.com/event/879852-jerome-commandeur-apres-soleil",
+   "price": "49 à 59 €",
+   "source": "Le Grand Angle",
    "added": "2026-12-04"
   },
   {
@@ -9049,9 +9049,9 @@
    "town": "Voiron",
    "description": "Spectacle de clown et mime sans paroles dans l'univers neigeux de Slava, 1h30 (conseillé dès 8 ans).",
    "url": "https://billetterie-grandangle.mapado.com/event/876380-slavas-snowshow",
-   "time": "20h",
+   "time": "mer.-ven. 20h, sam. 15h et 20h, dim. 15h et 19h",
    "distance_km": 22,
-   "price": "inconnu",
+   "price": "30 € en prévente, 20 € moins de 18 ans",
    "source": "Le Grand Angle",
    "added": "2026-12-10"
   },
@@ -12787,6 +12787,20 @@
    "start": "2026-12-24",
    "end": "2026-12-29",
    "added": "2026-12-14"
+  },
+  {
+   "category": "spectacle",
+   "start": "2027-02-09",
+   "time": "20h",
+   "title": "Fondre - Cie Infini Dehors",
+   "venue": "Le Grand Angle",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Marionnettes de papier et musique : une fable poétique du big bang à aujourd'hui, 1h05, dès 9 ans.",
+   "url": "https://billetterie-grandangle.mapado.com/event/753162-fondre-cie-infini-dehors",
+   "price": "20 €",
+   "source": "Le Grand Angle",
+   "added": "2026-12-24"
   }
  ],
  "cinema_maj": "2026-12-24T03:09:07Z"
