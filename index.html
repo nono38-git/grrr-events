@@ -401,6 +401,7 @@ button.updated:focus-visible{outline:3px solid #ff5a4e;outline-offset:2px}
 .bilan details>summary::before{content:"▸ ";display:inline-block}
 .bilan details[open]>summary::before{content:"▾ "}
 .bilan details[open]>summary{margin-bottom:8px}
+.bilan details.petit{margin-top:8px}.bilan details.petit>summary{font:800 14px var(--body);letter-spacing:0;text-decoration:underline}
 .bilan .sous{font:800 13px var(--body);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.05em}
 .bilan .vide{color:#3a3a3a;font-weight:700;margin:0}
 html.bilan-ouvert{overflow:hidden}
@@ -530,7 +531,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
         <ul>
           <li><b>Un jour sur deux</b> (depuis le samedi 12/12/2026 : samedi, lundi, mercredi…, vers 5h du matin) : mise à jour complète, événements passés retirés, nouveaux ajoutés, horaires de cinéma du jour. Si la limite de lecture (100 pages par heure) est atteinte, une première version est publiée, puis l'appli est complétée après l'attente avec toutes les sources restantes (détail dans le bilan « MAJ … »).</li>
           <li><b>Cinéma, chaque matin vers 10h</b> (à l'essai depuis le 16/12/2026) : les horaires du jour de chaque cinéma sont relus, même les jours sans mise à jour complète. Une salle dont la page n'est pas encore à jour garde ses films avec « horaires pas encore connus ».</li>
-          <li><b>Bilan</b> : touchez « MAJ … » en haut à gauche (annulations des 7 prochains jours en tête, puis <b>temps de synchro</b> : début, fin, durée et pages lues, et <b>quota de lecture</b> (si la limite de 100 pages par heure est atteinte : heure, 1re publication, temps d'attente, reprise, sources lues après la reprise, et confirmation que tout a été lu), chiffres, coût estimé en euros d'une clé API Claude pour 1 synchronisation par semaine, le vendredi à 5h, <b>détail des ajouts et des suppressions</b>, et <b>doublons</b> fusionnés, retirés ou à vérifier).</li>
+          <li><b>Bilan</b> : touchez « MAJ … » en haut à gauche (annulations des 7 prochains jours en tête, puis <b>« Tout a-t-il été lu ? »</b> : la réponse d'abord, avec les sources qui manquent s'il y en a, puis la pause due à la limite d'environ 100 pages par heure et les essais refusés, qui ne sont pas des pages manquantes ; <b>temps de synchro</b> : début, fin, durée et pages lues ; chiffres, coût estimé en euros d'une clé API Claude pour 1 synchronisation par semaine, le vendredi à 5h, <b>détail des ajouts et des suppressions</b>, et <b>doublons</b> fusionnés, retirés ou à vérifier).</li>
           <li><b>Clé API Claude (option)</b> : coût estimé pour <b>1 synchronisation complète par semaine, le vendredi à 5h</b>. Repère pour une synchro complète (≈ 263 pages) : Haiku ≈ 0,85 € par semaine, soit ≈ 3,70 € par mois (conseillé) ; Sonnet ≈ 46 € par mois ; Opus ≈ 91 € par mois. Le bilan recalcule ce coût à chaque mise à jour selon les pages réellement lues.</li>
           <li><b>Horizon</b> : 3 mois pour toutes les activités, 1 an pour les concerts.</li>
           <li><b>Exceptions</b> : le <b>Summum</b> et son Auditorium en entier (toutes les dates annoncées) ; <b>La Belle Électrique</b>, <b>Alpexpo</b>, le <b>Palais des Sports</b> et <b>Le Grand Angle</b> (Voiron) sur 1 an pour toutes les activités.</li>
@@ -1009,21 +1010,30 @@ function renderBilan() {
   // Temps de synchronisation : début, fin, durée, pages lues (demande d'Ad, 06/12/2026, à chaque mise à jour)
   const sy = b.synchro, hm = x => new Date(x).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).replace(":", "h");
   const duree = m => m >= 60 ? `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}` : `${m} min`;
-  let hs = `<div class="case"><h3>⏱️ Temps de synchro</h3>`;
+  // « Tout a-t-il été lu ? » : la réponse d'abord, les chiffres ensuite (demande d'Ad, 24/12/2026 : « 35 lectures refusées » laissait croire à 35 pages manquantes)
+  const q = sy && sy.quota, pl = (n, m) => `${n} ${m}${n > 1 ? "s" : ""}`;
+  let hs = "";
+  if (q) {
+    const nl = q.non_lues || [], rl = q.relues || [], attend = q.atteint && !q.reprise && nl.length;
+    const liste = nl.length ? `<ul style="margin-top:8px">${nl.map(x => `<li style="--cc:#e8231f">${esc(x)}</li>`).join("")}</ul>` : "";
+    hs += `<div class="case"><h3>📖 Tout a-t-il été lu ?</h3>` +
+      (!nl.length ? `<p class="ok">✅ Oui, toutes les sources ont été lues.</p>`
+        : attend ? `<p class="ok">⏳ Pas encore : ceci est une première version. ${nl.length > 1 ? `${nl.length} sources restent` : "1 source reste"} à lire, l'appli sera complétée après une pause.</p>${liste}`
+        : `<p class="ok">⚠️ Oui, sauf ${pl(nl.length, "source")} :</p>${liste}`) +
+      (b.notes && b.notes.length ? `<p class="vide" style="margin-top:8px">Une page lue peut être ancienne ou incomplète : voir les Remarques plus bas.</p>` : "") +
+      (q.atteint ? `<p class="sous">La pause pendant la lecture</p><p class="vide">Je peux lire environ 100 pages par heure. Cette limite a été atteinte à <b>${hm(q.heure)}</b>.` +
+        (q.publication_partielle ? ` Une première version de l'appli a été publiée à <b>${hm(q.publication_partielle)}</b>.` : "") +
+        (q.reprise ? ` La lecture a repris à <b>${hm(q.reprise)}</b>, après <b>${duree(q.attente_min || 0)}</b> d'attente.` : "") + `</p>` +
+        (rl.length ? `<details class="petit"><summary>${rl.length > 1 ? `Les ${rl.length} sources lues` : "La source lue"} après la pause</summary><ul>${rl.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>` : "")
+        : `<p class="vide" style="margin-top:8px">La limite d'environ 100 pages par heure n'a pas été atteinte : lecture sans pause.</p>`) +
+      (sy.refus ? `<p class="sous">Essais refusés : ${sy.refus}</p><p class="vide">Ce ne sont pas des pages manquantes. Un essai est refusé quand la limite est atteinte ou quand un site bloque. La page est alors réessayée, et une même page peut compter plusieurs fois. ${nl.length ? "Ce qui n'a pas pu être lu est indiqué en haut de ce cadre." : "Rien ne manque au final."}</p>` +
+        (sy.refus_par_cause && sy.refus_par_cause.length ? `<ul style="margin-top:6px">${sy.refus_par_cause.map(r => `<li>${esc(r.cause)} : ${r.essais}</li>`).join("")}</ul>` : "") : "") + `</div>`;
+  }
+  hs += `<div class="case"><h3>⏱️ Temps de synchro</h3>`;
   if (sy && sy.debut) {
     hs += `<div class="chiffres"><div><b>${hm(sy.debut)}</b>début</div><div><b>${hm(sy.fin)}</b>fin</div><div><b>${duree(sy.duree_min)}</b>durée</div></div>` +
-      (sy.pages_lues ? `<p class="vide"><b>${sy.pages_lues} pages lues</b>${sy.refus ? ` · ${sy.refus} lectures refusées` : ""}</p>` : "") +
+      (sy.pages_lues ? `<p class="vide"><b>${sy.pages_lues} pages lues</b> au total${q && q.reprise ? ", avant et après la pause" : ""}.</p>` : "") +
       (sy.pages_par_type && sy.pages_par_type.length ? `<table style="margin-top:6px"><thead><tr><th>Pages lues par type</th><th>Pages</th></tr></thead><tbody>${sy.pages_par_type.map(t => `<tr><td>${esc(t.type)}</td><td>${t.pages}</td></tr>`).join("")}</tbody></table>` : "");
-    // Quota de lecture web (100 pages/heure) : heure atteinte, attente, sources relues après la reprise (demande d'Ad, 10/12/2026)
-    const q = sy.quota;
-    if (q) {
-      if (!q.atteint) hs += `<p class="vide" style="margin-top:6px">🚦 <b>Quota de lecture</b> (100 pages/heure) jamais atteint : tout a été lu d'une traite.</p>`;
-      else hs += `<div style="margin-top:8px"><b>🚦 Quota de lecture atteint</b> (100 pages/heure)</div><div class="chiffres"><div><b>${hm(q.heure)}</b>quota atteint</div>` +
-        (q.publication_partielle ? `<div><b>${hm(q.publication_partielle)}</b>1re publication</div>` : "") +
-        (q.reprise ? `<div><b>${duree(q.attente_min || 0)}</b>attente</div><div><b>${hm(q.reprise)}</b>reprise</div>` : "") + `</div>` +
-        (q.relues && q.relues.length ? `<p class="vide">Lu après la reprise (${q.relues.length}) : ${q.relues.map(esc).join(" · ")}</p>` : "");
-      hs += q.complete ? `<p class="ok">✅ Mise à jour complète : toutes les sources ont été lues.</p>` : `<p class="vide" style="color:#c00"><b>⚠️ Incomplète</b>, non lu : ${(q.non_lues || []).map(esc).join(" · ")}</p>`;
-    }
   } else hs += `<p class="vide">Temps de synchro non noté pour cette mise à jour (noté à chaque mise à jour du matin à partir du 7 décembre).</p>`;
   hs += `</div>`;
   let h = `<div class="case alerte"><h3>⚠️ Annulés ou retirés dans les 7 prochains jours (${al.length})</h3>` +

@@ -9,7 +9,7 @@ API Claude pour UNE synchronisation complète par semaine, le vendredi à 5h (�
 TEMPS DE SYNCHRO, DÉTAIL DES PAGES, DOUBLONS (demande d'Ad du 06/12/2026, à chaque mise à jour) :
 --debut "AAAA-MM-JJTHH:MM:SS+01:00" (heure notée au tout début de la mise à jour, `date -Iseconds` en TZ Europe/Paris),
 --fin (facultatif, par défaut maintenant), --pages-detail "salles=49;fest.fr=59;..." (pages lues par type),
---refus N (lectures refusées), --doublon "texte" (doublon retiré à la main, répétable).
+--refus N (essais refusés, pas des pages manquantes), --refus-detail "limite de lecture=30;site bloqué ou en erreur=5" (causes, somme = --refus), --doublon "texte" (doublon retiré à la main, répétable).
 QUOTA DE LECTURE (demande d'Ad du 10/12/2026 : « il faudra bien que tu me donnes le détail dans la mise à jour ») :
 --quota non  (limite de 100 lectures/heure jamais atteinte)  ou  --quota "AAAA-MM-JJTHH:MM:SS+01:00" (heure où elle a été atteinte),
 puis --publication-partielle "<heure>" (1re publication avec ce qui était lu), --reprise "<heure>" (reprise des lectures après attente),
@@ -101,7 +101,7 @@ def main():
     doublons_main = []
     while "--doublon" in a:
         i = a.index("--doublon"); doublons_main.append(a[i + 1]); del a[i:i + 2]
-    debut, fin, detail, refus = opt("--debut"), opt("--fin"), opt("--pages-detail"), opt("--refus")
+    debut, fin, detail, refus, refus_detail = opt("--debut"), opt("--fin"), opt("--pages-detail"), opt("--refus"), opt("--refus-detail")
     quota, pub1, reprise, relues, non_lues = opt("--quota"), opt("--publication-partielle"), opt("--reprise"), opt("--relues"), opt("--non-lues")
     pages_lues = None
     if "--pages-lues" in a:
@@ -142,6 +142,13 @@ def main():
         synchro = {"debut": d0.isoformat(), "fin": d1.isoformat(), "duree_min": mn}
         if pages_lues: synchro["pages_lues"] = pages_lues
         if refus: synchro["refus"] = int(refus)
+        if refus_detail:
+            synchro["refus_par_cause"] = [{"cause": k.strip(), "essais": int(v)} for k, v in
+                                          (x.split("=") for x in refus_detail.split(";") if "=" in x) if int(v)]
+            if sum(r["essais"] for r in synchro["refus_par_cause"]) != synchro.get("refus", 0):
+                print("ATTENTION : la somme de --refus-detail ne correspond pas à --refus")
+        elif synchro.get("refus"):
+            print("ATTENTION : pas de --refus-detail, la cause des essais refusés n'est pas dans le bilan (règle BILAN CLAIR dans MISE-A-JOUR.md)")
         if detail:
             synchro["pages_par_type"] = [{"type": k.strip(), "pages": int(v)} for k, v in
                                          (x.split("=") for x in detail.split(";") if "=" in x)]
