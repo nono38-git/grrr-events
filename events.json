@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:10:43Z",
+ "updated": "2026-12-26T02:43:08Z",
  "events": [
   {
    "category": "exposition",
@@ -75,21 +75,6 @@
    "time": "lun., mer.-dim. 10h-18h30",
    "added": "2026-11-28",
    "source": "Alpes Isère Tourisme"
-  },
-  {
-   "category": "autre",
-   "start": "2026-11-20",
-   "title": "Marché de Noël de Grenoble",
-   "venue": "Place Victor-Hugo",
-   "town": "Grenoble",
-   "description": "Chalets d'artisans, cadeaux et gourmandises. Ouvert 10h-20h (21h jeu-sam).",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-de-grenoble-258480/",
-   "distance_km": 0,
-   "end": "2026-12-24",
-   "price": "Accès libre",
-   "time": "tlj 10h-20h (jeu.-sam. jusqu'à 21h)",
-   "source": "Grenoble Tourisme",
-   "added": "2026-11-28"
   },
   {
    "category": "exposition",
@@ -196,22 +181,6 @@
   },
   {
    "category": "autre",
-   "start": "2026-12-16",
-   "end": "2026-12-24",
-   "title": "Marché de Noël de Voiron",
-   "venue": "Voiron",
-   "town": "Voiron",
-   "distance_km": 22,
-   "time": "11h-19h (sam. 19 déc. jusqu'à 21h, 24 déc. jusqu'à 16h)",
-   "genre": "Marché de Noël",
-   "description": "Marché de Noël de Voiron.",
-   "price": "inconnu",
-   "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
-   "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
    "start": "2026-12-18",
    "end": "2027-01-03",
    "title": "Marché de Noël de Villard-de-Lans",
@@ -239,19 +208,6 @@
    "time": "14h",
    "start": "2026-12-19",
    "end": "2026-12-27",
-   "added": "2026-11-29"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-25",
-   "title": "Christmas Impro",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Match d'improvisation sur le thème de Noël.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/christmas-impro-7930002/",
-   "price": "inconnu",
-   "source": "Grenoble Tourisme",
    "added": "2026-11-29"
   },
   {
@@ -723,7 +679,7 @@
    "category": "autre",
    "start": "2027-01-12",
    "title": "Tombola solidaire",
-   "venue": "Minimistant",
+   "venue": "Minimistan",
    "town": "Grenoble",
    "distance_km": 1,
    "time": "19h30",
@@ -2251,7 +2207,7 @@
    "venue": "Austra Rocks",
    "town": "Saint-Martin-d'Hères",
    "distance_km": 4,
-   "description": "Le groupe The Ocean en concert avec invités.",
+   "description": "Le groupe The Ocean en concert avec invités. Avec A.A. Williams en invitée.",
    "url": "https://shotgun.live/en/events/the-ocean-guests",
    "time": "19h",
    "price": "27,50 €",
@@ -2574,7 +2530,7 @@
    "distance_km": 1,
    "time": "20h",
    "genre": "Soul",
-   "description": "Concert soul des Lowland Brothers.",
+   "description": "Concert soul des Lowland Brothers. Avec aussi Alice Russell.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/la-face-b-lowland-brothers",
    "source": "La Belle Électrique",
@@ -2929,7 +2885,7 @@
    "distance_km": 0,
    "time": "20h",
    "genre": "Rap",
-   "description": "Programme officiel de La Belle Électrique.",
+   "description": "Programme officiel de La Belle Électrique. Avec Absolem.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/jeanjass",
    "source": "La Belle Électrique",
@@ -6833,20 +6789,6 @@
    "added": "2026-12-05"
   },
   {
-   "category": "autre",
-   "start": "2026-11-27",
-   "end": "2026-12-24",
-   "title": "Animations et fêtes de Noël à Grenoble",
-   "venue": "Centre historique",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Animations de Noël chaque week-end dans le centre historique de Grenoble.",
-   "price": "inconnu",
-   "url": "https://www.jds.fr/grenoble/manifestations/animations-et-fetes-de-noel-a-grenoble-chaque-week-end-devient-une-celebration-1864833_A",
-   "source": "JDS",
-   "added": "2026-12-05"
-  },
-  {
    "category": "exposition",
    "start": "2027-01-21",
    "end": "2027-02-10",
@@ -7566,20 +7508,6 @@
    "price": "inconnu",
    "source": "Evous",
    "added": "2026-12-05"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-24",
-   "title": "Marché de Noël des producteurs et artisans éco-responsables",
-   "venue": "Place de Belledonne",
-   "town": "Chamrousse",
-   "distance_km": 30,
-   "description": "Marché de Noël à Chamrousse.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-producteurs-et-artisans-eco-responsables-5653151/",
-   "price": "inconnu",
-   "source": "Grenoble Tourisme",
-   "added": "2026-12-05",
-   "time": "10h-18h"
   },
   {
    "category": "spectacle",
@@ -10609,21 +10537,6 @@
    "added": "2026-12-20"
   },
   {
-   "category": "concert",
-   "start": "2026-12-24",
-   "title": "Fanfare L'Attraction à vents au marché de Noël",
-   "venue": "Place Victor-Hugo",
-   "town": "Grenoble",
-   "description": "Fanfare déambulatoire gratuite pour le dernier jour du marché de Noël de Grenoble.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/grenoble-3014728/marche-de-noel-de-grenoble-258480/",
-   "time": "14h",
-   "distance_km": 0,
-   "price": "Gratuit",
-   "source": "Grenoble Tourisme",
-   "genre": "Fanfare",
-   "added": "2026-12-20"
-  },
-  {
    "category": "sport",
    "start": "2027-03-21",
    "title": "FC Grenoble Amazones - Montpellier (Élite 1 féminine)",
@@ -10890,21 +10803,6 @@
    "price": "inconnu",
    "distance_km": 0,
    "town": "Grenoble",
-   "added": "2026-12-22"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-24",
-   "time": "12h",
-   "title": "Repas de Noël au Bar Radis",
-   "venue": "Le Bar Radis",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Repas",
-   "description": "Déjeuner de Noël offert par la coopérative du bar, 40 places, inscription obligatoire.",
-   "price": "Gratuit",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/repas-de-noel-au-bar-radis-8100466/",
-   "source": "Grenoble Alpes Tourisme",
    "added": "2026-12-22"
   },
   {
@@ -12309,9 +12207,7 @@
    "title": "I Play Rocky",
    "description": "Biopic de Peter Farrelly",
    "genre": "Biopic",
-   "seances": {
-    "2026-12-25": "VF 13h30, 19h30, 22h30 ; VOST 16h30"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-24"
@@ -12327,9 +12223,7 @@
    "title": "Jumanji : Bienvenue dans notre monde",
    "description": "Action de Jake Kasdan",
    "genre": "Action, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 10h45, 14h, 16h45, 19h30 ; VOST 22h15"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-24"
@@ -12345,9 +12239,7 @@
    "title": "Dune : Troisième partie",
    "description": "Action de Denis Villeneuve",
    "genre": "Action, Aventure, Science-fiction",
-   "seances": {
-    "2026-12-25": "VF 9h45, 13h, 17h, 21h ; VOST 10h15, 13h30, 16h10, 19h20, 20h15, 22h30"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -12363,9 +12255,7 @@
    "title": "Changer l'eau des fleurs",
    "description": "Drame de Jean-Pierre Jeunet",
    "genre": "Drame",
-   "seances": {
-    "2026-12-25": "VF 13h15, 16h15, 19h15"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-10"
@@ -12381,9 +12271,7 @@
    "title": "Astérix - Le Royaume de Nubie",
    "description": "Animation de Alexandre Heboyan",
    "genre": "Animation, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 11h, 13h15, 15h30"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-07"
@@ -12399,9 +12287,7 @@
    "title": "Le Noël d'Ernest et Célestine",
    "description": "Animation de Aurélie Raphaël",
    "genre": "Animation",
-   "seances": {
-    "2026-12-25": "VF 10h45, 13h30"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -12417,9 +12303,7 @@
    "title": "Avengers: Doomsday",
    "description": "Action de Joe et Anthony Russo",
    "genre": "Action, Aventure",
-   "seances": {
-    "2026-12-25": "VF 10h, 15h, 17h15, 22h ; VOST 10h30, 13h45, 18h30, 20h45"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -12435,9 +12319,7 @@
    "title": "Billie, à la croisée des mondes",
    "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
    "genre": "Animation, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 10h45, 13h45, 16h15"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-07"
@@ -12453,9 +12335,7 @@
    "title": "La Bola Negra",
    "description": "Drame de Javier Calvo et Javier Ambrossi",
    "genre": "Drame",
-   "seances": {
-    "2026-12-25": "VF 10h30 ; VOST 14h, 17h30, 20h30"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -12471,9 +12351,7 @@
    "title": "Wildwood : La Prophétie de la forêt",
    "description": "Animation de Travis Knight",
    "genre": "Animation",
-   "seances": {
-    "2026-12-25": "VF 10h30, 17h45"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-09"
@@ -12489,9 +12367,7 @@
    "title": "Hunger Games : Lever de soleil sur la moisson",
    "description": "Action de Francis Lawrence",
    "genre": "Action, Aventure, Drame",
-   "seances": {
-    "2026-12-25": "VF 18h45 ; VOST 22h15"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-07"
@@ -12507,9 +12383,7 @@
    "title": "Mon beau-père, ma belle-fille et moi",
    "description": "Comédie de John Hamburg",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-25": "VOST 22h15"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-07"
@@ -12525,9 +12399,7 @@
    "title": "Angry Birds - La grande envolée",
    "description": "Animation de John Rice",
    "genre": "Animation, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 13h30, 17h25, 18h30"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-24"
@@ -12543,9 +12415,7 @@
    "title": "Jumanji : Bienvenue dans notre monde",
    "description": "Action de Jake Kasdan",
    "genre": "Action, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 14h05, 16h15, 18h25, 20h35 ; VOST 21h05"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-24"
@@ -12561,9 +12431,7 @@
    "title": "Le Chat chapeauté",
    "description": "Animation de Alessandro Carloni et Erica Rivinoja",
    "genre": "Animation, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 13h30"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -12579,9 +12447,7 @@
    "title": "Avengers: Doomsday",
    "description": "Action de Joe et Anthony Russo",
    "genre": "Action",
-   "seances": {
-    "2026-12-25": "VF 15h15, 18h, 21h ; VOST 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-17"
@@ -12597,9 +12463,7 @@
    "title": "Dune : Troisième partie",
    "description": "Science-fiction de Denis Villeneuve",
    "genre": "Science-fiction",
-   "seances": {
-    "2026-12-25": "VF 15h25, 18h10 ; VOST 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-17"
@@ -12615,9 +12479,7 @@
    "title": "Astérix - Le Royaume de Nubie",
    "description": "Animation de Alexandre Heboyan",
    "genre": "Animation",
-   "seances": {
-    "2026-12-25": "VF 14h, 15h45, 19h15"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-03"
@@ -12633,9 +12495,7 @@
    "title": "Billie, à la croisée des mondes",
    "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
    "genre": "Animation",
-   "seances": {
-    "2026-12-25": "VF 14h05, 16h05, 20h15"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-11-29"
@@ -12651,9 +12511,7 @@
    "title": "Hunger Games : Lever de soleil sur la moisson",
    "description": "Action de Francis Lawrence",
    "genre": "Action",
-   "seances": {
-    "2026-12-25": "VOST 21h"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-11-29"
@@ -12669,9 +12527,7 @@
    "title": "I Play Rocky",
    "description": "Biopic de Peter Farrelly",
    "genre": "Biopic",
-   "seances": {
-    "2026-12-25": "VF 16h20, 19h10"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-25"
@@ -12687,9 +12543,7 @@
    "title": "Jumanji : Bienvenue dans notre monde",
    "description": "Action de Jake Kasdan",
    "genre": "Action, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 10h50, 16h20, 19h10"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-22"
@@ -12705,9 +12559,7 @@
    "title": "Angry Birds - La grande envolée",
    "description": "Animation de John Rice",
    "genre": "Animation",
-   "seances": {
-    "2026-12-25": "VF 11h, 16h30, 19h"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-22"
@@ -12723,9 +12575,7 @@
    "title": "Avengers: Doomsday",
    "description": "Action de Joe et Anthony Russo",
    "genre": "Action, Aventure",
-   "seances": {
-    "2026-12-25": "VF 10h30, 16h, 18h50"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -12741,9 +12591,7 @@
    "title": "Dune : Troisième partie",
    "description": "Action de Denis Villeneuve",
    "genre": "Action, Aventure, Science-fiction",
-   "seances": {
-    "2026-12-25": "VF 16h10, 18h40"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -12759,9 +12607,7 @@
    "title": "Astérix - Le Royaume de Nubie",
    "description": "Animation de Alexandre Heboyan",
    "genre": "Animation, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 11h, 16h30"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-05"
@@ -12777,9 +12623,7 @@
    "title": "Changer l'eau des fleurs",
    "description": "Drame de Jean-Pierre Jeunet",
    "genre": "Drame",
-   "seances": {
-    "2026-12-25": "VF 10h40, 19h"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-10"
@@ -12795,12 +12639,101 @@
    "title": "Billie, à la croisée des mondes",
    "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
    "genre": "Animation, Aventure, Comédie",
-   "seances": {
-    "2026-12-25": "VF 11h"
-   },
+   "seances": {},
    "start": "2026-12-25",
    "end": "2026-12-29",
    "added": "2026-12-05"
+  },
+  {
+   "category": "spectacle",
+   "start": "2027-01-09",
+   "title": "Les Apprentis Dictateurs",
+   "venue": "Minimistan",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie satirique : deux coachs forment un homme ordinaire à devenir dictateur. Dès 16 ans, échange avec le public.",
+   "url": "https://www.fest.fr/les-apprentis-dictateurs-2786167.html",
+   "source": "Fest.fr",
+   "price": "Entrée libre (au chapeau)",
+   "time": "17h",
+   "genre": "Comédie",
+   "added": "2026-12-26"
+  },
+  {
+   "category": "spectacle",
+   "start": "2027-03-20",
+   "title": "Amy London - J'étais pas prête",
+   "venue": "Théâtre en Rond",
+   "town": "Sassenage",
+   "distance_km": 6,
+   "description": "Seule en scène drôle sur le courage de dire non, mis en scène par Pierre-François Martin-Laval.",
+   "url": "https://www.fest.fr/amy-london---j-etais-pas-prete---theatre-en-rond---sassenage-2571166.html",
+   "source": "Fest.fr",
+   "price": "24,20 €",
+   "time": "20h30",
+   "genre": "Humour",
+   "added": "2026-12-26"
+  },
+  {
+   "category": "autre",
+   "start": "2027-03-13",
+   "title": "Stage européen de théâtre d'objets et de marionnettes",
+   "venue": "Petit Théâtre",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Stage de manipulation de marionnettes créées à partir d'objets du quotidien, avec Davor et Jelena Dokleja.",
+   "url": "https://www.fest.fr/stage-europeen-de-theatre-dobjets-et-de-marionnettes-2768193.html",
+   "source": "Fest.fr",
+   "price": "90 à 106 € (+ 15 € d'adhésion)",
+   "time": "10h",
+   "genre": "Atelier",
+   "end": "2027-03-14",
+   "added": "2026-12-26"
+  },
+  {
+   "category": "concert",
+   "start": "2027-01-07",
+   "title": "Zik'Elles",
+   "venue": "Salle Stendhal",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "« Un concert dansé » : afrojazz, pop et influences du monde, par trois artistes des Adrets-en-Belledonne.",
+   "url": "https://www.jazzclubdegrenoble.fr/photos-videos/photos-videos-2026/concerts-du-jazz-club-de-grenoble-de-janvier-a-juin-2027/",
+   "source": "Jazz Club de Grenoble",
+   "price": "18 € | 12 € réduit",
+   "time": "19h30",
+   "genre": "Afrojazz",
+   "added": "2026-12-26"
+  },
+  {
+   "category": "concert",
+   "start": "2027-02-11",
+   "title": "Charlotte Isenmann Quartet",
+   "venue": "Salle Stendhal",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "La flûtiste et compositrice présente son deuxième album « In Motion », en quartet jazz.",
+   "url": "https://www.jazzclubdegrenoble.fr/photos-videos/photos-videos-2026/concerts-du-jazz-club-de-grenoble-de-janvier-a-juin-2027/",
+   "source": "Jazz Club de Grenoble",
+   "price": "18 € | 12 € réduit",
+   "time": "19h30",
+   "genre": "Jazz",
+   "added": "2026-12-26"
+  },
+  {
+   "category": "autre",
+   "start": "2027-01-30",
+   "title": "Visite street art (Hip Hop Never Stop Festival)",
+   "venue": "Arrêt Université-Bibliothèques",
+   "town": "Saint-Martin-d'Hères",
+   "distance_km": 4,
+   "description": "Balade guidée d'une heure à la découverte des fresques de Saint-Martin-d'Hères, sur réservation.",
+   "url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-visite-street-art-%f0%9f%94%a5-sam-30-janv-2027/",
+   "source": "Culture Saint-Martin-d'Hères",
+   "price": "Gratuit",
+   "time": "11h",
+   "genre": "Visite guidée",
+   "added": "2026-12-26"
   }
  ],
  "cinema_maj": "2026-12-25T08:48:52Z"
