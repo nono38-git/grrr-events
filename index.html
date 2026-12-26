@@ -463,6 +463,14 @@ html.pc .lieu-panel{max-width:760px;margin:0 auto}
 /* Mode nuit (06/12) : la page se déclare compatible sombre pour que le navigateur (Chrome, Samsung Internet) ne l'assombrisse pas lui-même, mais garde exactement les mêmes couleurs pop art. */
 input,select,textarea,button,details,dialog{color-scheme:light}
 @media (prefers-color-scheme: dark){html{background-color:#86e8c8}body{color:#111}}
+/* Touche « Haut », visible dès qu'on a fait défiler les vignettes (26/12/2026, demande d'Ad) */
+.haut{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:20;width:60px;height:60px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font:400 15px/1 var(--display);letter-spacing:.05em;background:#fff27a;color:#111;border:3px solid #111;border-radius:50%;box-shadow:3px 3px 0 #111;cursor:pointer;opacity:0;visibility:hidden}
+.haut.on{opacity:1;visibility:visible}
+.haut svg{width:22px;height:18px;display:block}
+.haut:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+.haut:focus-visible{outline:3px solid #ff5a4e;outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.haut{transition:opacity .2s,visibility .2s}}
+#foot{padding-bottom:100px} /* la touche « Haut » ne cache pas la fin de page */
 </style>
 
 <header class="mast"><div class="wrap">
@@ -502,6 +510,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
           <li><b>Dates</b> : « Aujourd'hui », « Ce week-end » (vendredi au dimanche soir), « À venir » (jusqu'à 3 mois), « +3 mois ». Touchez de nouveau pour revenir à toutes les dates.</li>
           <li><b>Vue téléphone / vue PC</b> : le bouton à gauche du Mémo (choix retenu sur cet appareil).</li>
           <li>Tous les filtres se combinent.</li>
+          <li><b>Touche « Haut »</b> : quand on fait défiler les vignettes, une touche ronde jaune apparaît en bas à droite ; touchez-la pour remonter tout en haut de la page (ajoutée le 26 déc.).</li>
         </ul>
       </section>
       <section class="fam">
@@ -595,6 +604,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
 
 <main class="wrap" id="list"><p class="empty">Chargement des événements…</p></main>
 <footer class="wrap" id="foot"></footer>
+<button type="button" class="haut" id="haut" aria-label="Remonter en haut de la page"><svg viewBox="0 0 22 18" aria-hidden="true"><path d="M11 1.5 20.5 11H15v5.5H7V11H1.5Z" fill="#ff2b2b" stroke="#111" stroke-width="2.4" stroke-linejoin="round"/></svg>Haut</button>
 <section class="bilan" id="bilan" role="dialog" aria-modal="true" aria-labelledby="bilan-titre" hidden><div class="wrap">
   <div class="top"><h2 id="bilan-titre">Bilan de la mise à jour</h2><button type="button" class="fermer" id="bilan-fermer">✕ Fermer</button></div>
   <div id="bilan-corps"><p class="vide">Chargement du bilan…</p></div>
@@ -1140,6 +1150,19 @@ async function syncWrite() {
   } catch (e) {}
 })();
 document.querySelectorAll(".memo-close").forEach(b => b.addEventListener("click", () => { $("help").open = false; $("help").scrollIntoView({ block: "nearest" }); }));
+
+// Touche « Haut » (26/12/2026) : apparaît après un écran de défilement, remonte tout en haut
+(function () {
+  const btn = $("haut");
+  const voir = () => btn.classList.toggle("on", window.scrollY > window.innerHeight * 0.8);
+  window.addEventListener("scroll", voir, { passive: true });
+  window.addEventListener("resize", voir);
+  btn.addEventListener("click", () => {
+    const calme = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: calme ? "auto" : "smooth" });
+  });
+  voir();
+})();
 </script>
 
 <script>
