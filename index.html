@@ -502,7 +502,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
         <h3 class="fam-t">🔎 Recherche et filtres</h3>
         <ul>
           <li><b>Recherche</b> : un artiste, une salle, une ville, un style… dans tous les événements (accents et majuscules inutiles). Chaque mot tapé doit commencer un mot de l'événement.</li>
-          <li><b>🎵 Styles de musique</b> : touchez la barre de recherche, la ligne « Styles » apparaît dessous avec le nombre de concerts de chaque style (faites-la glisser pour tout voir) ; touchez un style pour afficher ses concerts. On peut aussi taper le style : « classique » trouve aussi baroque, symphonique, opéra ; « électro » trouve techno, house, DJ ; « rap » trouve hip-hop ; « monde » trouve afro, klezmer… Les concerts dont le style n'est pas connu n'apparaissent pas.</li>
+          <li><b>🎵 Styles de musique</b> : touchez la barre de recherche, la ligne « Styles » apparaît dessous avec le nombre de concerts de chaque style (faites-la glisser pour tout voir) ; touchez un style pour afficher seulement ses concerts. On peut aussi taper le style, la recherche est alors plus large : « classique » trouve aussi baroque, symphonique, opéra ; « électro » trouve techno, house, DJ ; « rap » trouve hip-hop ; « monde » trouve afro, klezmer… Les concerts dont le style n'est pas connu n'apparaissent pas.</li>
           <li><b>Catégories</b> : touchez une ou plusieurs pastilles. Les nombres tiennent compte des autres filtres.</li>
           <li><b>NEW !</b> : seulement les nouveautés des 7 derniers jours.</li>
           <li><b>♥ Coup de cœur</b> : seulement les événements mis de côté avec le cœur.</li>
@@ -532,7 +532,9 @@ input,select,textarea,button,details,dialog{color-scheme:light}
           <li>En jaune en bas à droite : le style de musique, le genre du film ou le sport.</li>
           <li><b>Texte souligné = lien</b> vers une autre page (titre, source, site de la salle).</li>
           <li>« Ajouté le … » : date d'arrivée dans l'agenda ; badge <b>NEW !</b> pendant 7 jours.</li>
-          <li>Les événements terminés disparaissent d'eux-mêmes.</li>
+          <li><b>Spectacle joué certains soirs</b> : il s'affiche à sa prochaine date, et « aussi : » donne les suivantes (depuis le 26 déc.).</li>
+          <li><b>Jour en titre</b> : l'année est écrite quand ce n'est pas l'année en cours.</li>
+          <li>Les événements terminés disparaissent d'eux-mêmes, après leur dernière séance du jour.</li>
         </ul>
       </section>
       <section class="fam">
@@ -626,6 +628,8 @@ let newOnly = false;
 let favOnly = false, favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem("agenda-favs") || "[]")); } catch (e) {}
 const favKey = e => [e.category, e.category === "cinema" ? "" : e.start, e.title, e.venue || e.town || ""].join("|");
+// Fiche corrigée (salle, catégorie) : "anciennes" garde ses clés précédentes, pour ne pas perdre un cœur déjà posé (26/12/2026)
+const isFav = e => favs.has(favKey(e)) || !!(e.anciennes && e.anciennes.some(k => favs.has(k)));
 const HEART = `<svg viewBox="0 0 32 29" aria-hidden="true"><path d="M16 27.5C9 22.2 2 16.6 2 9.6 2 5.4 5.2 2 9.2 2c2.9 0 5.3 1.7 6.8 4.2C17.5 3.7 19.9 2 22.8 2 26.8 2 30 5.4 30 9.6c0 7-7 12.6-14 17.9z"/></svg>`;
 const saveFavs = () => { try { localStorage.setItem("agenda-favs", JSON.stringify([...favs])); } catch (e) {} syncSave(); };
 let active = new Set();
@@ -642,7 +646,8 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const today = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
 const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
-const fmtDay = d => d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+// L'année est écrite quand ce n'est pas l'année en cours (recette du 26/12/2026)
+const fmtDay = d => d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", ...(d.getFullYear() === new Date().getFullYear() ? {} : { year: "numeric" }) });
 // Sites officiels des salles de concert (relevés sur les fiches Alpes Isère Tourisme / Grenoble Tourisme, 28/11/2026). Ne jamais en inventer.
 const VENUE_SITE = [
   [/belle [ée]lectrique/i, "https://www.la-belle-electrique.com"],
@@ -675,16 +680,30 @@ let majDay = "";
 const parisDay = iso8601 => { try { return new Date(iso8601).toLocaleDateString("en-CA", { timeZone: "Europe/Paris" }); } catch (x) { return ""; } };
 const isNew = e => !!(e.added && majDay && e.added > LANCEMENT && (parse(majDay) - parse(e.added)) / 864e5 < 7);
 const fmtShort = d => d.toLocaleDateString("fr-FR", d.getFullYear() === new Date().getFullYear() ? { day: "numeric", month: "short" } : { day: "numeric", month: "short", year: "numeric" });
-// Événement terminé : date de fin passée, ou événement d'un seul jour aujourd'hui dont l'heure de début est passée depuis plus de 3 h
+// Heure de fin estimée (en heures, 24 = minuit) à partir du texte de l'horaire, ou null si on ne sait pas (recette du 26/12/2026) :
+// « 8h-17h » -> 17 ; « 16h30 et 20h30 » -> dernière séance + 3 h ; « 19h30 (portes 18h) » -> 19h30 + 3 h ; « dès 9h » -> toute la journée
+function finEstimee(txt) {
+  if (!txt || /minuit|^d[èe]s /i.test(txt)) return null;
+  const t = txt.replace(/\(?(ouverture des )?portes[^)]*\)?/i, " "), num = (h, m) => Number(h) + (Number(m) || 0) / 60;
+  let fin = null;
+  for (const m of (/\d{1,2}h/.test(t) ? t : txt).matchAll(/(\d{1,2})h(\d{2})?(?:\s*(?:-|–|à)\s*(\d{1,2})h(\d{2})?)?/g)) {
+    const deb = num(m[1], m[2]); if (deb < 6) return null;
+    let f = deb + 3; if (m[3]) { f = num(m[3], m[4]); if (f <= deb) f += 24; }
+    fin = Math.max(fin ?? 0, f);
+  }
+  return fin;
+}
+const heureFinie = txt => { const f = finEstimee(txt), n = new Date(); return f != null && n.getHours() + n.getMinutes() / 60 >= f; };
+// Spectacle joué certains soirs : "dates" = { "AAAA-MM-JJ": "20h", … } (26/12/2026). Dates encore à venir, dans l'ordre.
+const datesAVenir = e => { const k = iso(today()); return Object.keys(e.dates).sort().filter(d => d > k || (d === k && !heureFinie(e.dates[d]))); };
+// Événement terminé : date de fin passée, ou événement d'un seul jour aujourd'hui dont la fin estimée est passée
 function isPast(e) {
+  if (e.dates) return !datesAVenir(e).length;
   const t = today(), en = parse(e.end || e.start);
   if (en < t) return true;
   if (e.category === "cinema" || e.category === "exposition") return false;
-  if (parse(e.start).getTime() !== t.getTime() || (e.end && e.end !== e.start) || !e.time) return false;
-  const m = e.time.match(/(\d{1,2})h(\d{2})?/);
-  if (!m || /minuit/.test(e.time)) return false;
-  const h = Number(m[1]); if (h < 6) return false;
-  const now = new Date(); return now.getHours() + now.getMinutes() / 60 >= h + (Number(m[2]) || 0) / 60 + 3;
+  if (parse(e.start).getTime() !== t.getTime() || (e.end && e.end !== e.start)) return false;
+  return heureFinie(e.time);
 }
 
 const allOn = () => !newOnly && !favOnly && Object.keys(CATS).every(k => active.has(k));
@@ -725,7 +744,7 @@ function updateCounts() {
   for (const e of data.events) {
     if (passes(e, "cat", ctx)) byCat[e.category] = (byCat[e.category] || 0) + 1;
     if (isNew(e) && passes(e, "new", ctx)) nn++;
-    if (favs.has(favKey(e)) && passes(e, "fav", ctx)) nf++;
+    if (isFav(e) && passes(e, "fav", ctx)) nf++;
   }
   for (const k in CATS) $("n-" + k).textContent = byCat[k] || 0;
   $("n-new").textContent = nn;
@@ -764,28 +783,38 @@ function dayAllowed(d, we) {
 
 // Tous les filtres se combinent (catégories, NEW, dates, lieu, recherche) ; corrigé le 03/12/2026 à la demande d'Ad.
 // passes(e, skip) renvoie l'affichage de l'événement s'il passe tous les filtres sauf « skip » (pour compter les pastilles), sinon null.
+// Style choisi en touchant un bouton « Styles » : seulement les concerts de ce style (26/12/2026) ; taper dans la barre revient à la recherche large
+let styleSel = null;
+const estDuStyle = (e, st) => e.category === "concert" && !!e.genre && st.rx.test(fold(e.genre).replace(/[^a-z0-9]+/g, " "));
+const cherche = (e, ctx) => ctx.style ? estDuStyle(e, ctx.style) : !ctx.qw.length || matchQ(e, ctx.qw);
 const lieuxSel = new Set();
 // Salles favorites (05/12/2026, demande d'Ad) : étoile dans la liste des lieux, gardées sur l'appareil, affichées en premier
 let lieuxFav = new Set();
 try { lieuxFav = new Set(JSON.parse(localStorage.getItem("agenda-lieux-favs") || "[]")); } catch (e) {}
 const saveLieuxFav = () => { try { localStorage.setItem("agenda-lieux-favs", JSON.stringify([...lieuxFav])); } catch (e) {} syncSave(); };
-function filterCtx() { return { t0: today(), we: weekendDays(), qw: qWords(), lieux: lieuxSel }; }
+function filterCtx() { return { t0: today(), we: weekendDays(), qw: qWords(), style: styleSel, lieux: lieuxSel }; }
 function passes(e, skip, ctx) {
   if (isPast(e) || (e.distance_km != null && e.distance_km > KM)) return null;
   const catsOpen = active.size === 0 && (newOnly || favOnly || skip === "new" || skip === "fav");
   if (skip !== "cat" && !catsOpen && !active.has(e.category)) return null;
   if (skip !== "new" && newOnly && !isNew(e)) return null;
-  if (skip !== "fav" && favOnly && !favs.has(favKey(e))) return null;
+  if (skip !== "fav" && favOnly && !isFav(e)) return null;
   if (skip !== "lieu" && ctx.lieux.size && !ctx.lieux.has(lieuKey(e))) return null;
-  if (ctx.qw.length && !matchQ(e, ctx.qw)) return null;
+  if (!cherche(e, ctx)) return null;
   const t0 = ctx.t0, s = parse(e.start), en = e.end ? parse(e.end) : s;
   // premier jour autorisé par le bouton de dates, entre le début de l'événement et sa fin
   let shown = null;
-  for (let d = s < t0 ? new Date(t0) : new Date(s), n = 0; d <= en && n < 400; d = addDays(d, 1), n++) if (dayAllowed(d, ctx.we)) { shown = d; break; }
+  if (e.dates) { const k = datesAVenir(e).find(x => dayAllowed(parse(x), ctx.we)); if (k) shown = parse(k); }
+  else for (let d = s < t0 ? new Date(t0) : new Date(s), n = 0; d <= en && n < 400; d = addDays(d, 1), n++) if (dayAllowed(d, ctx.we)) { shown = d; break; }
   if (!shown) return null;
-  let shownTime = e.time;
+  let shownTime = e.dates ? e.dates[iso(shown)] : e.time;
   if (e.category === "cinema" && e.seances) {
-    const key = iso(shown), isToday = key === iso(t0);
+    let key = iso(shown), isToday = key === iso(t0);
+    // séances d'aujourd'hui finies : passer au prochain jour permis par les dates dont les séances sont connues (26/12/2026)
+    if (isToday && e.seances[key] && !timesFrom(e.seances[key], new Date().getHours())) {
+      const suite = Object.keys(e.seances).sort().find(k => k > key && e.seances[k] && k <= iso(en) && dayAllowed(parse(k), ctx.we));
+      if (suite) { shown = parse(suite); key = suite; isToday = false; }
+    }
     shownTime = timesFrom(e.seances[key], isToday ? new Date().getHours() : 0);
     if (isToday && e.seances[key] && !shownTime) {
       // toutes les séances du jour sont passées
@@ -794,7 +823,7 @@ function passes(e, skip, ctx) {
     }
     if (!shownTime) shownTime = "horaires pas encore connus, voir le lien";
   }
-  return { e, s, en, shown, ongoing: s < t0 && e.category !== "cinema", time: shownTime };
+  return { e, s, en, shown, ongoing: s < t0 && e.category !== "cinema" && !e.dates, time: shownTime };
 }
 function render() {
   renderLieux();
@@ -805,8 +834,8 @@ function render() {
   items.sort((a, b) => a.shown - b.shown || (a.ongoing - b.ongoing) || a.e.title.localeCompare(b.e.title));
   $("q-info").hidden = !searching;
   if (searching) {
-    const tot = data.events.filter(e => !isPast(e) && !(e.distance_km != null && e.distance_km > KM) && matchQ(e, ctx.qw)).length;
-    $("q-info").textContent = `${items.length} résultat${items.length > 1 ? "s" : ""}` + (tot > items.length ? ` avec vos filtres (${tot} sans les filtres)` : "");
+    const tot = data.events.filter(e => !isPast(e) && !(e.distance_km != null && e.distance_km > KM) && cherche(e, ctx)).length;
+    $("q-info").textContent = `${items.length} ${ctx.style ? "concert" : "résultat"}${items.length > 1 ? "s" : ""}${ctx.style ? ` de style ${ctx.style.name}` : ""}` + (tot > items.length ? ` avec vos filtres (${tot} sans les filtres)` : "");
   }
   if (!items.length) { $("list").innerHTML = `<p class="empty">${searching ? `Aucun événement ne contient « ${esc($("q").value.trim())} » avec ces filtres.` : (favOnly && !favs.size ? "Aucun coup de cœur pour l'instant : touchez le cœur en haut à droite d'une vignette." : active.size ? "Aucun événement ne correspond à ces filtres." : "Aucune catégorie sélectionnée : touchez une catégorie ou « Tout sélectionner ».")}</p>`; return; }
   const groups = new Map();
@@ -817,12 +846,13 @@ function render() {
   }
   $("list").innerHTML = [...groups.values()].map(g => `
     <section class="day"><h2>${esc(g.label)}</h2>
-    ${g.items.map(({ e, s, en, time }) => {
+    ${g.items.map(({ e, s, en, shown, time }) => {
       const c = CATS[e.category] || CATS.autre;
-      const range = e.end && e.end !== e.start ? `du ${fmtShort(s)} au ${fmtShort(en)}` : "";
+      const suite = e.dates ? datesAVenir(e).filter(k => k > iso(shown)) : [];
+      const range = e.dates ? (suite.length ? "aussi : " + suite.map(k => fmtShort(parse(k))).join(", ") : "") : e.end && e.end !== e.start ? `du ${fmtShort(s)} au ${fmtShort(en)}` : "";
       const where = [e.venue, e.town].filter((v, i, a) => v && a.indexOf(v) === i).join(", ");
       const title = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
-      const nw = isNew(e), fv = favs.has(favKey(e));
+      const nw = isNew(e), fv = isFav(e);
       return `<article class="ev"><span class="bursts"><span class="burst cat" style="--cc:var(${c.color})"><span>${esc(c.tag || c.label.replace(/s$/, ""))}</span></span>${nw ? `<span class="burst new" aria-label="Nouveau"><span>NEW !</span></span>` : ""}</span>${e.venue || e.town ? `<span class="genre ciné">${esc(e.venue && e.venue !== "inconnu" ? e.venue : e.town)}</span>` : ""}<button class="fav" type="button" data-fav="${esc(favKey(e))}" aria-pressed="${fv}" aria-label="Coup de cœur" title="Coup de cœur">${HEART}</button><div class="stripe" style="background:var(${c.color})"></div><div>
         <span class="tag" style="color:var(${c.color})">${esc(c.tag || c.label.replace(/s$/, ""))}</span>
         <h3>${title}</h3>
@@ -838,8 +868,10 @@ function render() {
 // Cœur d'une vignette : ajoute ou retire le coup de cœur (gardé sur l'appareil)
 document.addEventListener("click", ev => {
   const b = ev.target.closest && ev.target.closest(".ev .fav"); if (!b) return;
-  const k = b.dataset.fav, on = !favs.has(k);
-  on ? favs.add(k) : favs.delete(k); saveFavs();
+  const k = b.dataset.fav, on = b.getAttribute("aria-pressed") !== "true";
+  if (on) favs.add(k);
+  else { favs.delete(k); const e = data.events.find(x => x.anciennes && favKey(x) === k); if (e) e.anciennes.forEach(a => favs.delete(a)); }
+  saveFavs();
   if (favOnly && !on) { render(); return; }
   b.setAttribute("aria-pressed", on);
   updateCounts();
@@ -924,12 +956,13 @@ const PHRASES = [
   [/\bmusiques? (du|de|des) monde\b/g, "monde"], [/\bworld music\b/g, "world"],
   [/\bmusiques? (electroniques?|electro)\b/g, "electro"], [/\belectroniques?\b/g, "electro"],
   [/\bmusiques? classiques?\b/g, "classique"], [/\bhip hop\b/g, "hiphop"], [/\bhard rock\b/g, "hardrock"],
-  [/\br ?n ?b\b/g, "rnb"], [/\brock n roll\b/g, "rock"],
+  [/\br (n )?b\b|\brn b\b/g, "rnb"], [/\brock n roll\b/g, "rock"],
+  [/\bstand up\b/g, "standup"], [/\b(drum (and |n |et )?bass|dnb)\b/g, "drumbass"], // 26/12/2026
 ];
+const canon = s => PHRASES.reduce((x, [rx, to]) => x.replace(rx, to), s);
 const FILLER = new Set(["musique", "musiques", "style", "styles", "genre"]);
 function qWords() {
-  let q = " " + fold($("q").value).replace(/[^a-z0-9€]+/g, " ") + " ";
-  for (const [rx, to] of PHRASES) q = q.replace(rx, to);
+  const q = canon(" " + fold($("q").value).replace(/[^a-z0-9€]+/g, " ") + " ");
   const w = q.split(" ").filter(Boolean);
   const kept = w.filter(x => !FILLER.has(x));
   return kept.length ? kept : w;   // « musique » seul reste cherché tel quel
@@ -945,6 +978,7 @@ function matchQ(e, words) {
   if (h == null) {
     const c = CATS[e.category] || CATS.autre;
     h = " " + fold([e.title, e.venue, e.town, e.description, e.genre, e.price, e.source, sourceName(e), c.label, c.tag, e.time].join(" ")).replace(/[^a-z0-9€]+/g, " ") + " ";
+    h += canon(h);   // « R&B », « stand-up », « drum & bass » trouvés quelle que soit l'écriture
     hayCache.set(e, h);
   }
   const g = e.category === "concert" && e.genre ? fold(e.genre).replace(/[^a-z0-9]+/g, " ") : "";
@@ -961,9 +995,8 @@ function renderStyles() {
   const typed = fold($("q").value).replace(/[^a-z0-9]+/g, " ").trim();
   const n = new Map();
   for (const e of data.events) {
-    if (e.category !== "concert" || !e.genre || !inScope(e)) continue;
-    const g = fold(e.genre).replace(/[^a-z0-9]+/g, " ");
-    for (const st of STYLES) if (st.rx.test(g)) n.set(st, (n.get(st) || 0) + 1);
+    if (!inScope(e)) continue;
+    for (const st of STYLES) if (estDuStyle(e, st)) n.set(st, (n.get(st) || 0) + 1);
   }
   const list = STYLES.filter(st => n.get(st) && (!typed || fold(st.name).replace(/[^a-z0-9]+/g, " ").startsWith(typed) || st.keys.some(k => k.startsWith(typed.replace(/ /g, "")))))
     .sort((a, b) => n.get(b) - n.get(a));
@@ -974,15 +1007,15 @@ function renderStyles() {
 $("q-styles").addEventListener("pointerdown", ev => ev.preventDefault());   // garder le clavier ouvert le temps du choix
 $("q-styles").addEventListener("click", ev => {
   const b = ev.target.closest("button[data-q]"); if (!b) return;
-  $("q").value = b.dataset.q; $("q-clear").hidden = false;
+  $("q").value = b.dataset.q; $("q-clear").hidden = false; styleSel = STYLES.find(st => st.q === b.dataset.q) || null;
   $("q-styles").hidden = true; $("q").blur(); render();
 });
 $("q").addEventListener("focus", renderStyles);
 $("q").addEventListener("blur", () => setTimeout(() => { if (document.activeElement !== $("q")) $("q-styles").hidden = true; }, 150));
 let qTimer = 0;
-$("q").addEventListener("input", () => { $("q-clear").hidden = !$("q").value; renderStyles(); clearTimeout(qTimer); qTimer = setTimeout(render, 120); });
-$("q").addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); $("q").blur(); } if (ev.key === "Escape") { $("q").value = ""; $("q-clear").hidden = true; render(); } });
-$("q-clear").addEventListener("click", () => { $("q").value = ""; $("q-clear").hidden = true; render(); $("q").focus(); renderStyles(); });
+$("q").addEventListener("input", () => { styleSel = null; $("q-clear").hidden = !$("q").value; renderStyles(); clearTimeout(qTimer); qTimer = setTimeout(render, 120); });
+$("q").addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); $("q").blur(); } if (ev.key === "Escape") { styleSel = null; $("q").value = ""; $("q-clear").hidden = true; render(); } });
+$("q-clear").addEventListener("click", () => { styleSel = null; $("q").value = ""; $("q-clear").hidden = true; render(); $("q").focus(); renderStyles(); });
 $("dates").querySelectorAll(".chip").forEach(b => b.onclick = () => {
   when = when === b.dataset.w ? "" : b.dataset.w;
   $("dates").querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.w === when));

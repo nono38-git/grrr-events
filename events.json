@@ -147,7 +147,16 @@
    "distance_km": 0,
    "price": "inconnu",
    "source": "JDS",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "dates": {
+    "2027-01-12": "19h30",
+    "2027-01-26": "19h30",
+    "2027-02-09": "19h30",
+    "2027-02-23": "19h30",
+    "2027-03-09": "19h30",
+    "2027-03-23": "19h30"
+   },
+   "time": "19h30"
   },
   {
    "category": "spectacle",
@@ -159,11 +168,18 @@
    "distance_km": 1,
    "genre": "Humour",
    "description": "Battle d'humoristes, le public vote pour son préféré.",
-   "price": "inconnu",
+   "price": "14 €",
    "url": "https://www.fest.fr/battle-du-rire---comedie-de-grenoble-1927752.html",
    "source": "Fest.fr",
    "added": "2026-11-28",
-   "time": "19h30"
+   "time": "19h30",
+   "dates": {
+    "2027-01-10": "19h30",
+    "2027-02-07": "19h30",
+    "2027-03-07": "19h30",
+    "2027-04-04": "19h30",
+    "2027-05-23": "19h30"
+   }
   },
   {
    "category": "spectacle",
@@ -175,9 +191,14 @@
    "url": "https://www.fest.fr/comment-devenir-un-bon-grenoblois---comedie-de-grenoble-1984995.html",
    "distance_km": 0,
    "end": "2027-03-09",
-   "price": "inconnu",
+   "price": "19 €",
    "time": "20h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "dates": {
+    "2027-01-26": "20h",
+    "2027-02-09": "20h",
+    "2027-03-09": "20h"
+   }
   },
   {
    "category": "autre",
@@ -882,7 +903,7 @@
    "category": "autre",
    "start": "2027-01-16",
    "title": "Marché aux livres et vinyles",
-   "venue": "Grenoble",
+   "venue": "Jardin de Ville",
    "town": "Grenoble",
    "distance_km": 1,
    "genre": "Marché aux livres",
@@ -890,7 +911,11 @@
    "price": "inconnu",
    "url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles",
    "source": "Brocabrac",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "time": "9h-17h",
+   "anciennes": [
+    "autre|2027-01-16|Marché aux livres et vinyles|Grenoble"
+   ]
   },
   {
    "category": "spectacle",
@@ -1620,7 +1645,8 @@
    "price": "inconnu",
    "added": "2026-11-28",
    "source": "L'Ilyade",
-   "time": "20h30"
+   "time": "20h30",
+   "genre": "Rap"
   },
   {
    "category": "sport",
@@ -1886,7 +1912,8 @@
    "price": "inconnu",
    "url": "https://www.songkick.com/concerts/43485967",
    "source": "Songkick",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Blues"
   },
   {
    "category": "concert",
@@ -2003,7 +2030,8 @@
    "price": "inconnu",
    "url": "https://www.songkick.com/concerts/43315540",
    "source": "Songkick",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Blues"
   },
   {
    "category": "spectacle",
@@ -2124,7 +2152,11 @@
    "url": "https://www.fest.fr/la-brasserie-de-l-impro-2156872.html",
    "source": "Fest.fr",
    "added": "2026-11-28",
-   "time": "17h"
+   "time": "17h",
+   "dates": {
+    "2027-02-06": "17h",
+    "2027-04-03": "17h"
+   }
   },
   {
    "category": "spectacle",
@@ -2286,7 +2318,8 @@
    "url": "https://www.amperage.fr/evenements/lenaig/",
    "source": "L'Ampérage",
    "time": "20h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Pop rock"
   },
   {
    "category": "spectacle",
@@ -2431,7 +2464,8 @@
    "url": "https://labs.songkick.com/concerts/43405613-zinee-at-la-source",
    "source": "Songkick",
    "time": "20h30",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Rap / Électro"
   },
   {
    "category": "concert",
@@ -2762,7 +2796,7 @@
    "category": "autre",
    "start": "2027-02-20",
    "title": "Marché aux livres et vinyles",
-   "venue": "Grenoble",
+   "venue": "Jardin de Ville",
    "town": "Grenoble",
    "distance_km": 1,
    "genre": "Marché aux livres",
@@ -2770,7 +2804,11 @@
    "price": "inconnu",
    "url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles",
    "source": "Brocabrac",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "time": "9h-17h",
+   "anciennes": [
+    "autre|2027-02-20|Marché aux livres et vinyles|Grenoble"
+   ]
   },
   {
    "category": "concert",
@@ -2903,7 +2941,8 @@
    "url": "https://labs.songkick.com/concerts/43536486-il-est-vilaine-at-la-source",
    "source": "Songkick",
    "time": "20h30",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Techno / House"
   },
   {
    "category": "sport",
@@ -3813,7 +3852,8 @@
    "price": "15 €",
    "url": "https://shotgun.live/en/events/pelouse-extended-2",
    "source": "Shotgun",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Rock / Chanson / Électro"
   },
   {
    "category": "concert",
@@ -3902,7 +3942,8 @@
    "url": "https://www.jazz-rhone-alpes.com/events/migrations/",
    "source": "Jazz Rhône-Alpes",
    "added": "2026-11-28",
-   "time": "19h30"
+   "time": "19h30",
+   "genre": "Classique / Musiques du monde"
   },
   {
    "category": "concert",
@@ -4028,7 +4069,7 @@
    "category": "autre",
    "start": "2027-03-20",
    "title": "Marché aux livres et vinyles",
-   "venue": "Grenoble",
+   "venue": "Jardin de Ville",
    "town": "Grenoble",
    "distance_km": 1,
    "genre": "Marché aux livres",
@@ -4036,7 +4077,11 @@
    "price": "inconnu",
    "url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles",
    "source": "Brocabrac",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "time": "9h-17h",
+   "anciennes": [
+    "autre|2027-03-20|Marché aux livres et vinyles|Grenoble"
+   ]
   },
   {
    "category": "concert",
@@ -4656,7 +4701,8 @@
    "url": "https://www.songkick.com/concerts/43267383",
    "source": "Songkick",
    "time": "19h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Folk metal"
   },
   {
    "category": "concert",
@@ -5065,7 +5111,7 @@
    "category": "autre",
    "start": "2027-04-17",
    "title": "Marché aux livres et vinyles",
-   "venue": "Grenoble",
+   "venue": "Jardin de Ville",
    "town": "Grenoble",
    "distance_km": 1,
    "genre": "Marché aux livres",
@@ -5073,7 +5119,11 @@
    "price": "inconnu",
    "url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles",
    "source": "Brocabrac",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "time": "9h-17h",
+   "anciennes": [
+    "autre|2027-04-17|Marché aux livres et vinyles|Grenoble"
+   ]
   },
   {
    "category": "concert",
@@ -5444,7 +5494,8 @@
    "url": "https://labs.songkick.com/concerts/43541826-manon-lisa-at-la-source",
    "source": "Songkick",
    "time": "20h30",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Pop / Folk"
   },
   {
    "category": "concert",
@@ -5540,7 +5591,7 @@
    "category": "autre",
    "start": "2027-05-15",
    "title": "Marché aux livres et vinyles",
-   "venue": "Grenoble",
+   "venue": "Jardin de Ville",
    "town": "Grenoble",
    "distance_km": 1,
    "genre": "Marché aux livres",
@@ -5548,7 +5599,11 @@
    "price": "inconnu",
    "url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles",
    "source": "Brocabrac",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "time": "9h-17h",
+   "anciennes": [
+    "autre|2027-05-15|Marché aux livres et vinyles|Grenoble"
+   ]
   },
   {
    "category": "sport",
@@ -5607,7 +5662,8 @@
    "url": "https://labs.songkick.com/concerts/43532345-lisa-pariente-at-la-source",
    "source": "Songkick",
    "time": "20h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Pop / Folk"
   },
   {
    "category": "spectacle",
@@ -5772,20 +5828,6 @@
    "added": "2026-11-28"
   },
   {
-   "category": "concert",
-   "start": "2027-05-27",
-   "title": "Trans Cover Express",
-   "venue": "Auditorium du Musée de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Concert : Trans Cover Express.",
-   "price": "inconnu",
-   "url": "https://www.songkick.com/concerts/43309747",
-   "source": "Songkick",
-   "added": "2026-11-28",
-   "time": "19h30"
-  },
-  {
    "category": "spectacle",
    "start": "2027-05-27",
    "end": "2027-05-30",
@@ -5909,7 +5951,7 @@
    "category": "autre",
    "start": "2027-06-19",
    "title": "Marché aux livres et vinyles",
-   "venue": "Grenoble",
+   "venue": "Jardin de Ville",
    "town": "Grenoble",
    "distance_km": 1,
    "genre": "Marché aux livres",
@@ -5917,13 +5959,17 @@
    "price": "inconnu",
    "url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles",
    "source": "Brocabrac",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "time": "9h-17h",
+   "anciennes": [
+    "autre|2027-06-19|Marché aux livres et vinyles|Grenoble"
+   ]
   },
   {
    "category": "autre",
    "start": "2027-07-17",
    "title": "Marché aux livres et vinyles",
-   "venue": "Grenoble",
+   "venue": "Square du Docteur-Martin",
    "town": "Grenoble",
    "distance_km": 1,
    "genre": "Marché aux livres",
@@ -5931,7 +5977,11 @@
    "price": "inconnu",
    "url": "https://brocabrac.fr/38/grenoble/1390060-marche-aux-livres-et-vinyles",
    "source": "Brocabrac",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "time": "9h-17h",
+   "anciennes": [
+    "autre|2027-07-17|Marché aux livres et vinyles|Grenoble"
+   ]
   },
   {
    "category": "spectacle",
@@ -5964,18 +6014,22 @@
    "genre": "Chanson"
   },
   {
-   "category": "concert",
+   "category": "spectacle",
    "start": "2027-10-08",
    "title": "Thomas Marty",
-   "venue": "Summum",
+   "venue": "Alpexpo (Auditorium)",
    "town": "Grenoble",
    "distance_km": 0,
-   "description": "Date listée au Summum.",
+   "description": "Humour : le nouveau spectacle de Thomas Marty.",
    "price": "39 €",
    "url": "https://www.summum-grenoble.com/evenements/thomas-marty/",
    "source": "Summum",
    "time": "20h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Humour",
+   "anciennes": [
+    "concert|2027-10-08|Thomas Marty|Summum"
+   ]
   },
   {
    "category": "concert",
@@ -6127,18 +6181,22 @@
    "time": "20h"
   },
   {
-   "category": "concert",
+   "category": "spectacle",
    "start": "2027-11-07",
    "title": "Edgar-Yves Jr.",
-   "venue": "Summum",
+   "venue": "Alpexpo (Auditorium)",
    "town": "Grenoble",
    "distance_km": 0,
-   "description": "Date listée au Summum.",
+   "description": "Humour : « Vigilance », le nouveau spectacle d'Edgar-Yves.",
    "price": "42 €",
    "url": "https://www.summum-grenoble.com/evenements/edgar-yves-2/",
    "source": "Summum",
    "time": "18h",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "genre": "Humour",
+   "anciennes": [
+    "concert|2027-11-07|Edgar-Yves Jr.|Summum"
+   ]
   },
   {
    "category": "spectacle",
@@ -6505,11 +6563,17 @@
    "town": "Grenoble",
    "distance_km": 0,
    "description": "Scène ouverte mêlant humour, slam, concert et comédie.",
-   "price": "inconnu",
+   "price": "à partir de 12 €",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/open-mic-de-la-comedie-de-grenoble-1585451_A",
    "source": "JDS",
    "genre": "Humour",
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "dates": {
+    "2027-01-18": "20h",
+    "2027-02-08": "20h",
+    "2027-03-08": "20h"
+   },
+   "time": "20h"
   },
   {
    "category": "spectacle",
@@ -6575,7 +6639,7 @@
    "category": "sport",
    "start": "2027-01-09",
    "title": "Tronche Meylan - Landes (LFB)",
-   "venue": "Meylan",
+   "venue": "Gymnase du Charlaix",
    "town": "Meylan",
    "distance_km": 5,
    "description": "Basket féminin LFB : Tronche Meylan reçoit Basket Landes.",
@@ -6583,7 +6647,10 @@
    "source": "JDS",
    "genre": "Basket",
    "price": "inconnu",
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "anciennes": [
+    "sport|2027-01-09|Tronche Meylan - Landes (LFB)|Meylan"
+   ]
   },
   {
    "category": "sport",
@@ -6619,7 +6686,7 @@
    "category": "sport",
    "start": "2027-01-24",
    "title": "FC Grenoble Amazones - RC Toulon (Élite 1 féminine)",
-   "venue": "Grenoble",
+   "venue": "Stade Lesdiguières",
    "town": "Grenoble",
    "distance_km": 0,
    "description": "Rugby Élite 1 féminine : Grenoble reçoit Toulon.",
@@ -6627,7 +6694,10 @@
    "source": "JDS",
    "genre": "Rugby",
    "price": "inconnu",
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "anciennes": [
+    "sport|2027-01-24|FC Grenoble Amazones - RC Toulon (Élite 1 féminine)|Grenoble"
+   ]
   },
   {
    "category": "sport",
@@ -6647,7 +6717,7 @@
    "category": "sport",
    "start": "2027-01-31",
    "title": "Tronche Meylan - Lattes Montpellier (LFB)",
-   "venue": "Meylan",
+   "venue": "Gymnase du Charlaix",
    "town": "Meylan",
    "distance_km": 5,
    "description": "Basket féminin LFB : Tronche Meylan reçoit Lattes Montpellier.",
@@ -6655,7 +6725,10 @@
    "source": "JDS",
    "genre": "Basket",
    "price": "inconnu",
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "anciennes": [
+    "sport|2027-01-31|Tronche Meylan - Lattes Montpellier (LFB)|Meylan"
+   ]
   },
   {
    "category": "sport",
@@ -6676,7 +6749,7 @@
    "category": "sport",
    "start": "2027-02-21",
    "title": "FC Grenoble Amazones - Stade Bordelais (Élite 1 féminine)",
-   "venue": "Grenoble",
+   "venue": "Stade Lesdiguières",
    "town": "Grenoble",
    "distance_km": 0,
    "description": "Rugby Élite 1 féminine : Grenoble reçoit le Stade Bordelais.",
@@ -6685,13 +6758,16 @@
    "genre": "Rugby",
    "price": "inconnu",
    "added": "2026-12-05",
-   "time": "15h"
+   "time": "15h",
+   "anciennes": [
+    "sport|2027-02-21|FC Grenoble Amazones - Stade Bordelais (Élite 1 féminine)|Grenoble"
+   ]
   },
   {
    "category": "sport",
    "start": "2027-02-21",
    "title": "Tronche Meylan - Bourges (LFB)",
-   "venue": "Meylan",
+   "venue": "Gymnase du Charlaix",
    "town": "Meylan",
    "distance_km": 5,
    "description": "Basket féminin LFB : Tronche Meylan reçoit Bourges.",
@@ -6700,13 +6776,16 @@
    "genre": "Basket",
    "price": "inconnu",
    "added": "2026-12-05",
-   "time": "15h30"
+   "time": "15h30",
+   "anciennes": [
+    "sport|2027-02-21|Tronche Meylan - Bourges (LFB)|Meylan"
+   ]
   },
   {
    "category": "sport",
    "start": "2027-02-28",
    "title": "FC Grenoble Amazones - Lyon (Élite 1 féminine)",
-   "venue": "Grenoble",
+   "venue": "Stade Lesdiguières",
    "town": "Grenoble",
    "distance_km": 0,
    "description": "Rugby Élite 1 féminine : Grenoble reçoit Lyon.",
@@ -6715,7 +6794,10 @@
    "genre": "Rugby",
    "price": "inconnu",
    "added": "2026-12-05",
-   "time": "15h"
+   "time": "15h",
+   "anciennes": [
+    "sport|2027-02-28|FC Grenoble Amazones - Lyon (Élite 1 féminine)|Grenoble"
+   ]
   },
   {
    "category": "sport",
@@ -6855,7 +6937,8 @@
    "url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/immersive-maquam",
    "source": "L'Hexagone",
    "added": "2026-12-05",
-   "time": "20h"
+   "time": "20h",
+   "genre": "Musiques du monde"
   },
   {
    "category": "concert",
@@ -6985,28 +7068,34 @@
    "start": "2026-09-18",
    "end": "2027-03-31",
    "title": "À la conquête de l'eau aux 19e et 20e siècles en Isère",
-   "venue": "Lieu à préciser",
+   "venue": "Archives départementales de l'Isère",
    "town": "Saint-Martin-d'Hères",
    "distance_km": 4,
    "description": "Exposition sur l'histoire de l'eau et de ses usages en Isère.",
    "price": "inconnu",
    "url": "https://www.echosciences-grenoble.fr/evenements/a-la-conquete-de-l-eau-aux-19e-et-20e-siecles-en-isere",
    "source": "Echosciences Grenoble",
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "anciennes": [
+    "exposition|2026-09-18|À la conquête de l'eau aux 19e et 20e siècles en Isère|Lieu à préciser"
+   ]
   },
   {
    "category": "autre",
    "start": "2026-09-29",
    "end": "2027-01-31",
    "title": "Festival nomade « Les voyageuses – Histoires de migrations »",
-   "venue": "Lieu à préciser",
+   "venue": "Domaine universitaire",
    "town": "Saint-Martin-d'Hères",
    "distance_km": 4,
    "description": "Festival itinérant autour des récits de migrations.",
    "price": "inconnu",
    "url": "https://www.echosciences-grenoble.fr/evenements/festival-nomade-les-voyageuses-histoires-de-migrations",
    "source": "Echosciences Grenoble",
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "anciennes": [
+    "autre|2026-09-29|Festival nomade « Les voyageuses – Histoires de migrations »|Lieu à préciser"
+   ]
   },
   {
    "category": "spectacle",
@@ -7628,20 +7717,6 @@
   },
   {
    "category": "concert",
-   "start": "2027-03-18",
-   "title": "Frida, la puissante",
-   "venue": "L'Ilyade",
-   "town": "Seyssinet-Pariset",
-   "description": "Spectacle musical autour de Frida Kahlo.",
-   "url": "https://www.lilyade.fr/evenements/frida/",
-   "time": "19h30",
-   "distance_km": 4,
-   "price": "inconnu",
-   "source": "L'Ilyade",
-   "added": "2026-12-06"
-  },
-  {
-   "category": "concert",
    "start": "2027-04-06",
    "title": "Ablaye Cissoko & Cyrille Brotto",
    "venue": "L'Ilyade",
@@ -7694,9 +7769,15 @@
    "description": "Spectacle d'humour présenté régulièrement à la Comédie de Grenoble.",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/le-narvalo-1573020_A",
    "distance_km": 0,
-   "price": "inconnu",
+   "price": "à partir de 19 €",
    "source": "JDS",
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "dates": {
+    "2027-01-27": "20h",
+    "2027-02-10": "20h",
+    "2027-03-24": "20h"
+   },
+   "time": "20h"
   },
   {
    "category": "spectacle",
@@ -7708,23 +7789,36 @@
    "description": "Comédie sur l'adolescence d'hier et d'aujourd'hui.",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/ado-d-hier-et-d-aujourd-hui-comedie-de-grenoble-1872687_A",
    "distance_km": 0,
-   "price": "inconnu",
+   "price": "à partir de 19 €",
    "source": "JDS",
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "dates": {
+    "2027-02-02": "20h"
+   },
+   "time": "20h"
   },
   {
    "category": "spectacle",
    "start": "2026-12-20",
-   "end": "2027-03-08",
+   "end": "2027-06-13",
    "title": "Grenoble Comedy Switch",
    "venue": "Comédie de Grenoble",
    "town": "Grenoble",
    "description": "Plateau d'humoristes à la Comédie de Grenoble.",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/grenoble-comedy-switch-comedie-de-grenoble-grenoble-1539838_A",
    "distance_km": 0,
-   "price": "inconnu",
+   "price": "à partir de 14 €",
    "source": "JDS",
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "dates": {
+    "2027-01-17": "19h30",
+    "2027-02-21": "19h30",
+    "2027-03-21": "19h30",
+    "2027-04-25": "19h30",
+    "2027-05-30": "19h30",
+    "2027-06-13": "19h30"
+   },
+   "time": "19h30"
   },
   {
    "category": "spectacle",
@@ -7736,9 +7830,15 @@
    "description": "Comédie sur les relations parents-adolescents.",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/1h-pour-comprendre-son-ado-comedie-de-grenoble-1479098_A",
    "distance_km": 0,
-   "price": "inconnu",
+   "price": "à partir de 19 €",
    "source": "JDS",
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "dates": {
+    "2026-12-28": "18h",
+    "2026-12-29": "18h",
+    "2026-12-30": "18h"
+   },
+   "time": "18h"
   },
   {
    "category": "spectacle",
@@ -7791,9 +7891,14 @@
    "description": "Comédie de couple à la Comédie de Grenoble.",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/chouchou-et-loulou-1616060_A",
    "distance_km": 0,
-   "price": "inconnu",
+   "price": "à partir de 19 €",
    "source": "JDS",
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "dates": {
+    "2027-01-12": "20h",
+    "2027-03-23": "20h",
+    "2027-02-14": "19h30"
+   }
   },
   {
    "category": "spectacle",
@@ -7805,9 +7910,15 @@
    "description": "Comédie sur un Parisien découvrant Grenoble.",
    "url": "https://www.jds.fr/grenoble/spectacles/humour/un-parisien-a-grenoble-961905_A",
    "distance_km": 0,
-   "price": "inconnu",
+   "price": "à partir de 19 €",
    "source": "JDS",
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "dates": {
+    "2027-01-13": "20h",
+    "2027-02-24": "20h",
+    "2027-03-31": "20h"
+   },
+   "time": "20h"
   },
   {
    "category": "spectacle",
@@ -8923,7 +9034,8 @@
    "url": "https://labs.songkick.com/concerts/43563976-maddy-street-at-la-source",
    "description": "Concert de Maddy Street à La Source, Fontaine.",
    "time": "20h30",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "genre": "Pop"
   },
   {
    "category": "concert",
@@ -8937,7 +9049,8 @@
    "url": "https://labs.songkick.com/concerts/43563961-pi-ja-ma-at-la-source",
    "description": "Concert de Pi Ja Ma à La Source, Fontaine.",
    "time": "20h30",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "genre": "Pop"
   },
   {
    "category": "concert",
@@ -8951,7 +9064,8 @@
    "url": "https://labs.songkick.com/concerts/43564013-dom-la-nena-at-la-source",
    "description": "Concert de Dom La Nena à La Source, Fontaine.",
    "time": "20h30",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "genre": "Folk / Pop"
   },
   {
    "category": "concert",
@@ -9202,7 +9316,8 @@
    "distance_km": 0,
    "price": "inconnu",
    "source": "Le Prunier Sauvage",
-   "added": "2026-12-12"
+   "added": "2026-12-12",
+   "genre": "Symphonique / Jazz"
   },
   {
    "category": "sport",
@@ -9222,7 +9337,7 @@
    "category": "sport",
    "start": "2027-03-14",
    "title": "Tronche Meylan - Flammes Carolo (LFB)",
-   "venue": "Meylan",
+   "venue": "Gymnase du Charlaix",
    "town": "Meylan",
    "description": "Basket féminin, Ligue féminine (LFB) : La Tronche-Meylan reçoit les Flammes Carolo.",
    "url": "https://www.jds.fr/grenoble/sports/matchs/tronche-meylan-flammes-carolo-basketball-lfb-w-1873505_A",
@@ -9230,7 +9345,10 @@
    "price": "inconnu",
    "source": "JDS",
    "genre": "Basket",
-   "added": "2026-12-12"
+   "added": "2026-12-12",
+   "anciennes": [
+    "sport|2027-03-14|Tronche Meylan - Flammes Carolo (LFB)|Meylan"
+   ]
   },
   {
    "category": "concert",
@@ -9700,7 +9818,8 @@
    "description": "Concert au bar-concert Titi Twister.",
    "url": "https://www.titi-twister.fr/evenement/la-papa-caliente/",
    "added": "2026-12-18",
-   "time": "21h"
+   "time": "21h",
+   "genre": "Salsa"
   },
   {
    "category": "concert",
@@ -9805,7 +9924,7 @@
    "time": "21h"
   },
   {
-   "category": "autre",
+   "category": "concert",
    "start": "2027-01-22",
    "title": "Coalition",
    "venue": "L'Ampérage",
@@ -9817,7 +9936,10 @@
    "price": "inconnu",
    "source": "L'Ampérage",
    "genre": "Électro",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "anciennes": [
+    "autre|2027-01-22|Coalition|L'Ampérage"
+   ]
   },
   {
    "category": "concert",
@@ -9874,7 +9996,8 @@
    "price": "inconnu",
    "source": "Trainetic",
    "genre": "Course à pied",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "time": "9h30"
   },
   {
    "category": "autre",
@@ -10077,7 +10200,8 @@
    "price": "inconnu",
    "url": "https://www.infoconcert.com/concerts/concert-vincent-stephan-fontanil-1985145",
    "source": "Infoconcert",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "genre": "Jazz / Blues"
   },
   {
    "category": "concert",
@@ -10226,7 +10350,8 @@
    "price": "inconnu",
    "url": "https://www.infoconcert.com/concerts/concert-teddybear-thea-grenoble-1985303",
    "source": "Infoconcert",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "genre": "Pop / Punk"
   },
   {
    "category": "concert",
@@ -10255,7 +10380,8 @@
    "price": "inconnu",
    "url": "https://www.infoconcert.com/concerts/concert-archeres-fontanil-1979437",
    "source": "Infoconcert",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "genre": "Classique"
   },
   {
    "category": "concert",
@@ -10269,7 +10395,8 @@
    "price": "inconnu",
    "url": "https://www.infoconcert.com/concerts/concert-skittles-fontanil-1968139",
    "source": "Infoconcert",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "genre": "Musique irlandaise (trad)"
   },
   {
    "category": "concert",
@@ -10540,7 +10667,7 @@
    "category": "sport",
    "start": "2027-03-21",
    "title": "FC Grenoble Amazones - Montpellier (Élite 1 féminine)",
-   "venue": "Lieu à préciser",
+   "venue": "Stade Lesdiguières",
    "town": "Grenoble",
    "description": "Match de rugby à XV féminin du championnat Élite 1.",
    "url": "https://www.jds.fr/grenoble/sports/matchs/grenoble-montpellier-rugby-elite-1-feminines-1867104_A",
@@ -10548,7 +10675,10 @@
    "price": "inconnu",
    "source": "JDS",
    "genre": "Rugby",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "anciennes": [
+    "sport|2027-03-21|FC Grenoble Amazones - Montpellier (Élite 1 féminine)|Lieu à préciser"
+   ]
   },
   {
    "category": "spectacle",
@@ -12863,20 +12993,6 @@
    "added": "2026-12-26"
   },
   {
-   "category": "autre",
-   "start": "2027-01-12",
-   "title": "Science infuse : les stations de montagne face au changement climatique",
-   "venue": "BU Joseph-Fourier",
-   "town": "Saint-Martin-d'Hères",
-   "distance_km": 4,
-   "description": "Rencontre avec Emmanuelle George (INRAE), dans le cadre du Mois de la montagne.",
-   "url": "https://www.echosciences-grenoble.fr/evenements/atelier-science-infuse-adaptations-des-stations-de-montagne-au-changement-climatique-quelles-strategies",
-   "source": "Echosciences Grenoble",
-   "price": "Gratuit",
-   "time": "13h",
-   "added": "2026-12-26"
-  },
-  {
    "category": "sport",
    "start": "2027-03-27",
    "title": "Pays Voironnais - Aulnoye (Ligue 2 féminine)",
@@ -12908,7 +13024,7 @@
    "category": "sport",
    "start": "2027-04-25",
    "title": "FC Grenoble Amazones - Blagnac (Élite 1 féminine)",
-   "venue": "Lieu à préciser",
+   "venue": "Stade Lesdiguières",
    "town": "Grenoble",
    "distance_km": 0,
    "description": "Rugby Élite 1 féminine : Grenoble reçoit Blagnac.",
@@ -12916,13 +13032,16 @@
    "source": "JDS",
    "price": "inconnu",
    "genre": "Rugby",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "anciennes": [
+    "sport|2027-04-25|FC Grenoble Amazones - Blagnac (Élite 1 féminine)|Lieu à préciser"
+   ]
   },
   {
    "category": "sport",
    "start": "2027-05-30",
    "title": "FC Grenoble Amazones - Stade Rochelais (Élite 1 féminine)",
-   "venue": "Lieu à préciser",
+   "venue": "Stade Lesdiguières",
    "town": "Grenoble",
    "distance_km": 0,
    "description": "Rugby Élite 1 féminine : Grenoble reçoit le Stade Rochelais.",
@@ -12930,7 +13049,10 @@
    "source": "JDS",
    "price": "inconnu",
    "genre": "Rugby",
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "anciennes": [
+    "sport|2027-05-30|FC Grenoble Amazones - Stade Rochelais (Élite 1 féminine)|Lieu à préciser"
+   ]
   },
   {
    "category": "sport",
