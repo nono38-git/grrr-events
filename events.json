@@ -11866,102 +11866,6 @@
   },
   {
    "category": "cinema",
-   "title": "I Play Rocky",
-   "description": "Biopic de Peter Farrelly",
-   "genre": "Biopic",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-24",
-   "end": "2026-12-29",
-   "added": "2026-12-24"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Chat chapeauté",
-   "description": "Animation de Alessandro Carloni et Erica Rivinoja",
-   "genre": "Animation, Aventure, Comédie",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-24",
-   "end": "2026-12-29",
-   "added": "2026-12-14"
-  },
-  {
-   "category": "cinema",
-   "title": "Changer l'eau des fleurs",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "distance_km": 22,
-   "genre": "Drame",
-   "description": "Drame de Jean-Pierre Jeunet",
-   "price": "inconnu",
-   "seances": {},
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
-   "source": "AlloCiné",
-   "start": "2026-12-24",
-   "end": "2026-12-29",
-   "added": "2026-12-18"
-  },
-  {
-   "category": "cinema",
-   "title": "Billie, à la croisée des mondes",
-   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
-   "genre": "Animation, Aventure, Comédie",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-24",
-   "end": "2026-12-29",
-   "added": "2026-12-24"
-  },
-  {
-   "category": "cinema",
-   "title": "La Bola Negra",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "distance_km": 22,
-   "genre": "Drame",
-   "description": "Drame de Javier Calvo et Javier Ambrossi",
-   "price": "inconnu",
-   "seances": {},
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
-   "source": "AlloCiné",
-   "start": "2026-12-24",
-   "end": "2026-12-29",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "cinema",
-   "title": "Mariage au goût d'orange",
-   "venue": "PASSr'L Les Écrans",
-   "town": "Voiron",
-   "distance_km": 22,
-   "genre": "Comédie dramatique",
-   "description": "Comédie dramatique de Christophe Honoré",
-   "price": "inconnu",
-   "seances": {},
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
-   "source": "AlloCiné",
-   "start": "2026-12-24",
-   "end": "2026-12-29",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "cinema",
    "title": "Le Procès",
    "venue": "Le Club",
    "town": "Grenoble",
@@ -12535,134 +12439,6 @@
    "added": "2026-11-29"
   },
   {
-   "category": "cinema",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "title": "I Play Rocky",
-   "description": "Biopic de Peter Farrelly",
-   "genre": "Biopic",
-   "seances": {},
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "added": "2026-12-25"
-  },
-  {
-   "category": "cinema",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "title": "Jumanji : Bienvenue dans notre monde",
-   "description": "Action de Jake Kasdan",
-   "genre": "Action, Aventure, Comédie",
-   "seances": {},
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "added": "2026-12-22"
-  },
-  {
-   "category": "cinema",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "title": "Angry Birds - La grande envolée",
-   "description": "Animation de John Rice",
-   "genre": "Animation",
-   "seances": {},
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "added": "2026-12-22"
-  },
-  {
-   "category": "cinema",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "title": "Avengers: Doomsday",
-   "description": "Action de Joe et Anthony Russo",
-   "genre": "Action, Aventure",
-   "seances": {},
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "added": "2026-12-18"
-  },
-  {
-   "category": "cinema",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "title": "Dune : Troisième partie",
-   "description": "Action de Denis Villeneuve",
-   "genre": "Action, Aventure, Science-fiction",
-   "seances": {},
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "added": "2026-12-18"
-  },
-  {
-   "category": "cinema",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "title": "Astérix - Le Royaume de Nubie",
-   "description": "Animation de Alexandre Heboyan",
-   "genre": "Animation, Aventure, Comédie",
-   "seances": {},
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "cinema",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "title": "Changer l'eau des fleurs",
-   "description": "Drame de Jean-Pierre Jeunet",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "added": "2026-12-10"
-  },
-  {
-   "category": "cinema",
-   "venue": "PASSr'L Le Mail",
-   "town": "Voiron",
-   "distance_km": 22,
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "title": "Billie, à la croisée des mondes",
-   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
-   "genre": "Animation, Aventure, Comédie",
-   "seances": {},
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "added": "2026-12-05"
-  },
-  {
    "category": "spectacle",
    "start": "2027-01-09",
    "title": "Les Apprentis Dictateurs",
@@ -13171,40 +12947,343 @@
    "added": "2026-12-26"
   },
   {
+   "category": "concert",
+   "start": "2027-03-20",
+   "title": "Youssef Swatt's + Planète Boum Boum + Vyryl + Les Coureurs de Rempart",
+   "venue": "L'Ilyade",
+   "town": "Seyssinet-Pariset",
+   "distance_km": 4,
+   "description": "Soirée engagée de Mix'arts contre l'extrême droite : rap, techno militante, électro-rock et rock-rap.",
+   "url": "https://www.lilyade.fr/evenements/youssef-swatts-planete-boum-boum-vyryl-les-coureurs-de-rempart/",
+   "source": "L'Ilyade",
+   "price": "20 €",
+   "time": "19h30",
+   "genre": "Rap / Électro",
+   "added": "2026-12-26"
+  },
+  {
+   "category": "cinema",
+   "title": "I Play Rocky",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Biopic de Peter Farrelly",
+   "genre": "Biopic",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 13h40"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "cinema",
+   "title": "Changer l'eau des fleurs",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Drame de Jean-Pierre Jeunet",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 10h40, 14h, 17h, 20h"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Chat chapeauté",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Animation de Alessandro Carloni et Erica Rivinoja",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 11h, 13h30"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-14"
+  },
+  {
+   "category": "cinema",
+   "title": "Le Noël d'Ernest et Célestine",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Animation de Aurélie Raphaël",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 11h"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-05"
+  },
+  {
+   "category": "cinema",
+   "title": "Billie, à la croisée des mondes",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 15h50, 18h10"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-24"
+  },
+  {
+   "category": "cinema",
+   "title": "La Bola Negra",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Drame de Javier Calvo et Javier Ambrossi",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 16h20 ; VOST 19h40"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-05"
+  },
+  {
+   "category": "cinema",
+   "title": "Mariage au goût d'orange",
+   "venue": "PASSr'L Les Écrans",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Comédie dramatique de Christophe Honoré",
+   "genre": "Comédie dramatique",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 20h20"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "I Play Rocky",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Biopic de Peter Farrelly",
+   "genre": "Biopic",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 10h40, 22h10 ; VOST 19h30"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-25"
+  },
+  {
+   "category": "cinema",
+   "title": "Jumanji : Bienvenue dans notre monde",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Action de Jake Kasdan",
+   "genre": "Action, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 10h50, 13h30, 16h, 19h40, 22h10"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-22"
+  },
+  {
+   "category": "cinema",
+   "title": "Angry Birds - La grande envolée",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Animation de John Rice",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 11h, 14h, 16h10"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-22"
+  },
+  {
+   "category": "cinema",
+   "title": "Avengers: Doomsday",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Action de Joe et Anthony Russo",
+   "genre": "Action, Aventure",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 10h30, 13h40, 17h, 18h40, 20h20, 21h45"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "cinema",
+   "title": "Astérix - Le Royaume de Nubie",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Animation de Alexandre Heboyan",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 11h, 13h50, 15h50, 17h45"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-05"
+  },
+  {
+   "category": "cinema",
+   "title": "Billie, à la croisée des mondes",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
+   "genre": "Animation, Aventure, Comédie",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 11h, 14h"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-05"
+  },
+  {
+   "category": "cinema",
+   "title": "Dune : Troisième partie",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Science-fiction de Denis Villeneuve",
+   "genre": "Action, Aventure, Science-fiction",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 13h30, 16h40, 18h20, 21h30 ; VOST 19h50"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-18"
+  },
+  {
+   "category": "cinema",
+   "title": "Hunger Games : Lever de soleil sur la moisson",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Action de Francis Lawrence",
+   "genre": "Action, Aventure, Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 16h20"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-05"
+  },
+  {
+   "category": "cinema",
+   "title": "Changer l'eau des fleurs",
+   "venue": "PASSr'L Le Mail",
+   "town": "Voiron",
+   "distance_km": 22,
+   "description": "Drame de Jean-Pierre Jeunet",
+   "genre": "Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 10h40"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-10"
+  },
+  {
+   "category": "cinema",
+   "title": "Hunger Games : Lever de soleil sur la moisson",
+   "venue": "Espace Aragon",
+   "town": "Villard-Bonnot",
+   "distance_km": 15,
+   "description": "Action de Francis Lawrence",
+   "genre": "Action, Aventure, Drame",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "seances": {
+    "2026-12-27": "VF 14h30"
+   },
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "added": "2026-12-14"
+  },
+  {
    "category": "cinema",
    "title": "Astérix - Le Royaume de Nubie",
    "venue": "Espace Aragon",
    "town": "Villard-Bonnot",
    "distance_km": 15,
    "description": "Animation de Alexandre Heboyan",
-   "genre": "Animation",
+   "genre": "Animation, Aventure, Comédie",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
    "seances": {
-    "2026-12-26": "VF 15h"
+    "2026-12-27": "VF 10h, 15h"
    },
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-14"
-  },
-  {
-   "category": "cinema",
-   "title": "Billie, à la croisée des mondes",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "description": "Animation de Fawn Veerasunthorn, Jason Hand et Josie Trinidad",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {
-    "2026-12-26": "VF 14h30"
-   },
-   "start": "2026-12-26",
-   "end": "2026-12-29",
-   "added": "2026-11-28"
   },
   {
    "category": "cinema",
@@ -13213,14 +13292,14 @@
    "town": "Villard-Bonnot",
    "distance_km": 15,
    "description": "Science-fiction de Denis Villeneuve",
-   "genre": "Science-fiction",
+   "genre": "Action, Aventure, Science-fiction",
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
    "seances": {
-    "2026-12-26": "VF 20h ; VOST 17h"
+    "2026-12-27": "VF 17h15 ; VOST 20h"
    },
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-23"
   },
@@ -13236,9 +13315,9 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "seances": {
-    "2026-12-26": "VF 17h30, 20h30"
+    "2026-12-27": "VF 17h30, 20h15"
    },
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-14"
   },
@@ -13253,58 +13332,13 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-26",
+   "seances": {
+    "2026-12-27": "VF 10h30"
+   },
+   "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-23"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Merveilleux hiver de Tom le chat",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "description": "Animation de Joost Van Den Bosch, Erick Verkerk",
-   "genre": "Animation",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-26",
-   "end": "2026-12-29",
-   "added": "2026-12-06"
-  },
-  {
-   "category": "cinema",
-   "title": "Hunger Games : Lever de soleil sur la moisson",
-   "venue": "Espace Aragon",
-   "town": "Villard-Bonnot",
-   "distance_km": 15,
-   "description": "Action de Francis Lawrence",
-   "genre": "Action",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "seances": {},
-   "start": "2026-12-26",
-   "end": "2026-12-29",
-   "added": "2026-12-14"
-  },
-  {
-   "category": "concert",
-   "start": "2027-03-20",
-   "title": "Youssef Swatt's + Planète Boum Boum + Vyryl + Les Coureurs de Rempart",
-   "venue": "L'Ilyade",
-   "town": "Seyssinet-Pariset",
-   "distance_km": 4,
-   "description": "Soirée engagée de Mix'arts contre l'extrême droite : rap, techno militante, électro-rock et rock-rap.",
-   "url": "https://www.lilyade.fr/evenements/youssef-swatts-planete-boum-boum-vyryl-les-coureurs-de-rempart/",
-   "source": "L'Ilyade",
-   "price": "20 €",
-   "time": "19h30",
-   "genre": "Rap / Électro",
-   "added": "2026-12-26"
   }
  ],
- "cinema_maj": "2026-12-26T03:29:32Z"
+ "cinema_maj": "2026-12-27T08:49:08Z"
 }
