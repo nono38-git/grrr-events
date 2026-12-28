@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:33:52Z",
+ "updated": "2026-12-28T02:43:38Z",
  "events": [
   {
    "category": "exposition",
@@ -122,20 +122,6 @@
    "added": "2026-11-28"
   },
   {
-   "category": "exposition",
-   "title": "Exposition \"Inspirations Japon\"",
-   "venue": "L'Artsolite",
-   "town": "Saint-Jean-en-Royans",
-   "description": "Exposition 2026 ! Inspiration Japon, culture Nippone et création contemporaine.",
-   "url": "http://lartsolite.com/",
-   "distance_km": 39,
-   "price": "8 €",
-   "source": "DATAtourisme",
-   "start": "2026-11-29",
-   "end": "2026-12-27",
-   "added": "2026-11-29"
-  },
-  {
    "category": "spectacle",
    "start": "2026-12-01",
    "end": "2027-03-23",
@@ -215,92 +201,6 @@
    "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
    "source": "Alti Mag",
    "added": "2026-11-28"
-  },
-  {
-   "category": "exposition",
-   "title": "Exposition : \" Lignes de vies\"",
-   "venue": "La Grange Ouverte",
-   "town": "Saint-Martin-en-Vercors",
-   "description": "Hervé Schneider propose son regard de photographe sur ce qui nous entoure et nous fait vivre : LA NATURE... Cette…",
-   "url": "http://alamdo.com/",
-   "distance_km": 29,
-   "price": "inconnu",
-   "source": "DATAtourisme",
-   "time": "14h",
-   "start": "2026-12-19",
-   "end": "2026-12-27",
-   "added": "2026-11-29"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-26",
-   "title": "Les Fourberies du sapin",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "description": "Comédie : un couple bousculé par la livraison d'un sapin.",
-   "url": "https://www.fest.fr/les-fourberies-du-sapin-2713270.html",
-   "distance_km": 0,
-   "end": "2026-12-27",
-   "price": "inconnu",
-   "time": "19h, 21h",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-26",
-   "title": "Le Père Noël en rave",
-   "venue": "Le 404",
-   "town": "Grenoble",
-   "description": "Concert de Le Père Noël en rave (techno) à Le 404.",
-   "url": "https://shotgun.live/en/events/le-pere-noel-en-rave",
-   "distance_km": 0,
-   "price": "Gratuit",
-   "source": "Shotgun",
-   "time": "21h",
-   "genre": "Techno",
-   "added": "2026-11-30"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-27",
-   "title": "Vide-grenier et brocante des serres",
-   "venue": "Anciennes serres",
-   "town": "Tullins",
-   "distance_km": 24,
-   "genre": "Vide-grenier",
-   "description": "Vide-grenier à Tullins.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/tullins/1350263-vide-grenier-et-brocante-des-serres",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-27",
-   "title": "Vide-grenier de l'Esplanade",
-   "venue": "Parc de l'Esplanade",
-   "town": "Grenoble",
-   "distance_km": 1,
-   "genre": "Vide-grenier",
-   "description": "Vide-grenier à Grenoble.",
-   "price": "inconnu",
-   "url": "https://brocabrac.fr/38/grenoble/1419296-vide-grenier-esplanade",
-   "source": "Brocabrac",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "title": "Danse BUTÔ",
-   "venue": "L'Artsolite",
-   "town": "Saint-Jean-en-Royans",
-   "description": "Un corps. Un silence. Le temps qui s'étire. Inspirations Japon referme ses portes en dansant. Pour le final de l'exposition,…",
-   "url": "http://lartsolite.com/",
-   "distance_km": 39,
-   "price": "6.5 à 8 €",
-   "source": "DATAtourisme",
-   "time": "16h",
-   "start": "2026-12-27",
-   "added": "2026-11-30"
   },
   {
    "category": "sport",
@@ -10892,21 +10792,6 @@
   },
   {
    "category": "autre",
-   "start": "2026-12-27",
-   "time": "18h",
-   "title": "Rencontre d'échecs",
-   "venue": "L'Arrosoir",
-   "genre": "Jeux",
-   "description": "Rencontre d'échecs ouverte aux joueurs.",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2006067887052",
-   "source": "Eventbrite",
-   "price": "inconnu",
-   "distance_km": 0,
-   "town": "Grenoble",
-   "added": "2026-12-22"
-  },
-  {
-   "category": "autre",
    "start": "2026-12-30",
    "time": "19h",
    "title": "Rencontre d'échecs",
@@ -11817,21 +11702,6 @@
    "description": "Spectacle de théâtre et de danse à L'Hexagone, scène nationale.",
    "url": "https://www.theatre-hexagone.eu/spectacles/v3-valides/les-galets-au-tilleul-sont-plus-petits-qu-au-havre-ce-qui-rend-la-baignade-bien-plus-agreable",
    "source": "L'Hexagone",
-   "added": "2026-12-24"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-27",
-   "title": "MégaBrunch de Noël",
-   "venue": "Le Café des Eaux Sauvages",
-   "town": "Bilieu",
-   "distance_km": 32,
-   "time": "11h30",
-   "price": "27 €",
-   "genre": "Repas",
-   "description": "Buffet de Noël sucré et salé, produits locaux, sur le thème des résolutions ; réservation obligatoire.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/megabrunch-de-noel-3-3-with-surprise/",
-   "source": "Office de tourisme du Pays voironnais",
    "added": "2026-12-24"
   },
   {
@@ -12972,9 +12842,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 13h40"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-24"
@@ -12990,9 +12858,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 10h40, 14h, 17h, 20h"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -13008,9 +12874,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 11h, 13h30"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -13026,9 +12890,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 11h"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-05"
@@ -13044,9 +12906,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 15h50, 18h10"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-24"
@@ -13062,9 +12922,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 16h20 ; VOST 19h40"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-05"
@@ -13080,9 +12938,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 20h20"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-10"
@@ -13098,9 +12954,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 10h40, 22h10 ; VOST 19h30"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-25"
@@ -13116,9 +12970,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 10h50, 13h30, 16h, 19h40, 22h10"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-22"
@@ -13134,9 +12986,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 11h, 14h, 16h10"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-22"
@@ -13152,9 +13002,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 10h30, 13h40, 17h, 18h40, 20h20, 21h45"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -13170,9 +13018,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 11h, 13h50, 15h50, 17h45"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-05"
@@ -13188,9 +13034,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 11h, 14h"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-05"
@@ -13206,9 +13050,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 13h30, 16h40, 18h20, 21h30 ; VOST 19h50"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-18"
@@ -13224,9 +13066,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 16h20"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-05"
@@ -13242,9 +13082,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 10h40"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-10"
@@ -13260,9 +13098,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 14h30"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -13278,9 +13114,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 10h, 15h"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -13296,9 +13130,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 17h15 ; VOST 20h"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-23"
@@ -13314,9 +13146,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 17h30, 20h15"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-14"
@@ -13332,12 +13162,196 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-27": "VF 10h30"
-   },
+   "seances": {},
    "start": "2026-12-27",
    "end": "2026-12-29",
    "added": "2026-12-23"
+  },
+  {
+   "category": "concert",
+   "start": "2026-12-31",
+   "title": "New Year au Drak-Art",
+   "venue": "Drak-Art",
+   "town": "Grenoble",
+   "description": "Soirée du Nouvel An au Drak-Art, 163 cours Berriat.",
+   "url": "https://allevents.in/grenoble/new-year/200031386236356",
+   "time": "22h",
+   "distance_km": 0,
+   "price": "inconnu",
+   "source": "AllEvents",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "concert",
+   "start": "2027-01-08",
+   "title": "Le Drak-Art fête ses 17 ans",
+   "venue": "Drak-Art",
+   "town": "Grenoble",
+   "description": "Deux nuits de DJ sets avec 16 associations résidentes, vendredi et samedi.",
+   "url": "https://allevents.in/grenoble/le-drak-art-f%C3%8Ate-ses-17-ans-entr%C3%89e-gratuite/200031313701754",
+   "time": "23h",
+   "distance_km": 0,
+   "price": "Gratuit",
+   "source": "AllEvents",
+   "end": "2027-01-09",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "concert",
+   "start": "2027-01-08",
+   "title": "FUN'KompanY",
+   "venue": "L'Entracte",
+   "town": "Eybens",
+   "description": "Sept musiciens grenoblois jouent les classiques disco et funk. Restauration dès 19h, réservation conseillée.",
+   "url": "https://allevents.in/grenoble/funkompany-concert-disco-funk-%C3%A0-lentracte/200031386265059",
+   "time": "20h",
+   "distance_km": 5,
+   "price": "Entrée libre",
+   "source": "AllEvents",
+   "genre": "Disco funk",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "concert",
+   "start": "2027-01-06",
+   "title": "Concert des Assos",
+   "venue": "EVE (Espace Vie Étudiante)",
+   "town": "Saint-Martin-d'Hères",
+   "description": "Soirée étudiante de musique et danse sur le thème de « La Nuit étoilée » de Van Gogh.",
+   "url": "https://allevents.in/grenoble/concert-des-assos%EF%B8%8F/200031304336053",
+   "time": "18h45",
+   "distance_km": 4,
+   "price": "Gratuit",
+   "source": "AllEvents",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "concert",
+   "start": "2027-01-09",
+   "title": "Apéro-mix « Beneath the Surface »",
+   "venue": "Le 404",
+   "town": "Grenoble",
+   "description": "DJ sets de Carli, THARN, Napalm, Nunji et Taÿna, soirée organisée par Insomnium.",
+   "url": "https://allevents.in/grenoble/ap%C3%A9ro-mix-beneath-the-surface-gratuit-downtempo-house-techno/200031376061210",
+   "time": "20h",
+   "distance_km": 0,
+   "price": "Gratuit",
+   "source": "AllEvents",
+   "genre": "Techno",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "spectacle",
+   "start": "2026-12-31",
+   "title": "The Band from New York",
+   "venue": "La Basse Cour",
+   "town": "Grenoble",
+   "description": "Duo burlesque musical : imitations d'Elvis, Brel ou Cloclo au piano. Une coupe offerte avant le spectacle.",
+   "url": "https://allevents.in/grenoble/soir%C3%89e-du-nouvel-an-the-band-from-new-york/200031354246238",
+   "time": "19h",
+   "distance_km": 0,
+   "price": "inconnu",
+   "source": "AllEvents",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "autre",
+   "start": "2026-12-31",
+   "title": "Soirée salsa, bachata et kizomba du 31 décembre",
+   "venue": "10 rue Ampère",
+   "town": "Grenoble",
+   "description": "Soirée dansante du Nouvel An avec DJ Foudil et DJ Juan.",
+   "url": "https://allevents.in/grenoble/soir%C3%89e-du-31-d%C3%89cembre-salsa-bachata-and-kizomba-avec-dj-foudil-and-dj-juan/200031264495710",
+   "time": "19h30",
+   "distance_km": 0,
+   "price": "inconnu",
+   "source": "AllEvents",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "autre",
+   "start": "2027-01-21",
+   "title": "Montagne en Scène : films de montagne",
+   "venue": "Pathé Grenoble",
+   "town": "Grenoble",
+   "description": "Projection de trois films de trail, d'alpinisme et de ski, en version sous-titrée.",
+   "url": "https://allevents.in/grenoble/montagne-en-sc%C3%A8ne-grenoble-3/200031136254906",
+   "time": "19h30",
+   "distance_km": 0,
+   "price": "inconnu",
+   "source": "AllEvents",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "autre",
+   "start": "2027-01-02",
+   "title": "Soirée rock swing, salsa et bachata",
+   "venue": "Grimaldi Danse Club",
+   "town": "Sassenage",
+   "description": "Soirée dansante avec deux salles : rock swing d'un côté, salsa et bachata de l'autre.",
+   "url": "https://allevents.in/grenoble/soir%C3%A9e-rock-swing-and-salsa-bachata/200031371551816",
+   "time": "21h30",
+   "distance_km": 6,
+   "price": "8 €",
+   "source": "AllEvents",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "autre",
+   "start": "2027-01-07",
+   "title": "Happy SBK : soirée salsa, bachata, kizomba",
+   "venue": "La Midinette",
+   "town": "Saint-Martin-d'Hères",
+   "description": "Initiation bachata à 21h puis soirée dansante avec DJ St3f et Diego Diaz.",
+   "url": "https://allevents.in/grenoble/happy-sbk-la-soir%C3%89e-qui-donne-le-smile/200031385653543",
+   "time": "20h30",
+   "distance_km": 4,
+   "price": "8 €",
+   "source": "AllEvents",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "autre",
+   "start": "2027-01-10",
+   "title": "Rencontre d'échecs",
+   "venue": "L'Arrosoir",
+   "town": "Grenoble",
+   "description": "Rencontre d'échecs ouverte aux joueurs.",
+   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2007961784751",
+   "time": "18h",
+   "distance_km": 0,
+   "price": "inconnu",
+   "source": "Eventbrite",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "autre",
+   "start": "2026-12-30",
+   "title": "Visite guidée : 2000 ans d'histoire au cœur du centre historique",
+   "venue": "Centre historique",
+   "town": "Grenoble",
+   "description": "Promenade guidée dans le centre ancien : fontaines, ruelles, cours et personnages.",
+   "url": "https://www.jds.fr/grenoble/activite-experience/visites/visite-guidee-a-grenoble-2000-ans-d-histoire-au-c-ur-du-centre-historique-1910538_A",
+   "time": "14h30",
+   "distance_km": 0,
+   "price": "dès 6 €",
+   "source": "JDS",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "sport",
+   "start": "2027-02-13",
+   "title": "Cular'O Night : course d'orientation nocturne",
+   "venue": "Espace Robert-Fiat",
+   "town": "Saint-Égrève",
+   "description": "Course d'orientation urbaine de nuit, cinq circuits de 2 à 20 km, départs jusqu'à 19h30.",
+   "url": "https://www.jds.fr/grenoble/sports/courses/cular-o-night-course-d-orientation-urbaine-et-nocturne-a-saint-egreve-1912447_A",
+   "time": "17h30",
+   "distance_km": 7,
+   "price": "5 à 23 €",
+   "source": "JDS",
+   "genre": "Course d'orientation",
+   "added": "2026-12-28"
   }
  ],
  "cinema_maj": "2026-12-27T08:49:08Z"

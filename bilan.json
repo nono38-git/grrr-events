@@ -1,43 +1,43 @@
 {
-"updated": "2026-12-26T03:33:52Z",
-"jour": "2026-12-26",
-"avant": 862,
-"apres": 891,
+"updated": "2026-12-28T02:43:38Z",
+"jour": "2026-12-28",
+"avant": 888,
+"apres": 892,
 "categories": [
 {
 "cat": "concert",
-"avant": 323,
-"apres": 327,
+"avant": 324,
+"apres": 328,
 "plus": 5,
 "moins": 1
 },
 {
 "cat": "spectacle",
-"avant": 246,
-"apres": 259,
-"plus": 14,
-"moins": 1
+"avant": 261,
+"apres": 260,
+"plus": 1,
+"moins": 2
 },
 {
 "cat": "autre",
-"avant": 92,
+"avant": 94,
 "apres": 96,
-"plus": 9,
-"moins": 5
+"plus": 6,
+"moins": 4
 },
 {
 "cat": "sport",
-"avant": 77,
-"apres": 85,
-"plus": 8,
+"avant": 85,
+"apres": 86,
+"plus": 1,
 "moins": 0
 },
 {
 "cat": "exposition",
 "avant": 26,
-"apres": 26,
+"apres": 24,
 "plus": 0,
-"moins": 0
+"moins": 2
 },
 {
 "cat": "salon",
@@ -58,511 +58,256 @@
 "ajouts": [
 {
 "category": "concert",
-"title": "Moudjik",
-"start": "2026-12-30",
-"time": "19h30",
-"venue": "Bar La Platine",
-"town": "Voiron",
-"genre": "Fusion",
-"price": "Gratuit (participation libre)",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-moudjik/"
-},
-{
-"category": "concert",
-"title": "Zik'Elles",
-"start": "2027-01-07",
-"time": "19h30",
-"venue": "Salle Stendhal",
+"title": "New Year au Drak-Art",
+"start": "2026-12-31",
+"time": "22h",
+"venue": "Drak-Art",
 "town": "Grenoble",
-"genre": "Afrojazz",
-"price": "18 € | 12 € réduit",
-"url": "https://www.jazzclubdegrenoble.fr/photos-videos/photos-videos-2026/concerts-du-jazz-club-de-grenoble-de-janvier-a-juin-2027/"
+"url": "https://allevents.in/grenoble/new-year/200031386236356"
 },
 {
 "category": "concert",
-"title": "Charlotte Isenmann Quartet",
-"start": "2027-02-11",
-"time": "19h30",
-"venue": "Salle Stendhal",
-"town": "Grenoble",
-"genre": "Jazz",
-"price": "18 € | 12 € réduit",
-"url": "https://www.jazzclubdegrenoble.fr/photos-videos/photos-videos-2026/concerts-du-jazz-club-de-grenoble-de-janvier-a-juin-2027/"
+"title": "Concert des Assos",
+"start": "2027-01-06",
+"time": "18h45",
+"venue": "EVE (Espace Vie Étudiante)",
+"town": "Saint-Martin-d'Hères",
+"price": "Gratuit",
+"url": "https://allevents.in/grenoble/concert-des-assos%EF%B8%8F/200031304336053"
 },
 {
 "category": "concert",
-"title": "Youssef Swatt's + Planète Boum Boum + Vyryl + Les Coureurs de Rempart",
-"start": "2027-03-20",
-"time": "19h30",
-"venue": "L'Ilyade",
-"town": "Seyssinet-Pariset",
-"genre": "Rap / Électro",
-"price": "20 €",
-"url": "https://www.lilyade.fr/evenements/youssef-swatts-planete-boum-boum-vyryl-les-coureurs-de-rempart/"
-},
-{
-"category": "concert",
-"title": "Lynda Lemay - Chemin neuf",
-"start": "2027-09-30",
+"title": "FUN'KompanY",
+"start": "2027-01-08",
 "time": "20h",
-"venue": "Alpexpo (Auditorium)",
-"town": "Grenoble",
-"genre": "Chanson",
-"price": "39 à 58 €",
-"url": "https://www.fest.fr/lynda-lemay-2785396.html"
+"venue": "L'Entracte",
+"town": "Eybens",
+"genre": "Disco funk",
+"price": "Entrée libre",
+"url": "https://allevents.in/grenoble/funkompany-concert-disco-funk-%C3%A0-lentracte/200031386265059"
 },
 {
-"category": "spectacle",
-"title": "Les Apprentis Dictateurs",
+"category": "concert",
+"title": "Le Drak-Art fête ses 17 ans",
+"start": "2027-01-08",
+"end": "2027-01-09",
+"time": "23h",
+"venue": "Drak-Art",
+"town": "Grenoble",
+"price": "Gratuit",
+"url": "https://allevents.in/grenoble/le-drak-art-f%C3%8Ate-ses-17-ans-entr%C3%89e-gratuite/200031313701754"
+},
+{
+"category": "concert",
+"title": "Apéro-mix « Beneath the Surface »",
 "start": "2027-01-09",
-"time": "17h",
-"venue": "Minimistan",
+"time": "20h",
+"venue": "Le 404",
 "town": "Grenoble",
-"genre": "Comédie",
-"price": "Entrée libre (au chapeau)",
-"url": "https://www.fest.fr/les-apprentis-dictateurs-2786167.html"
+"genre": "Techno",
+"price": "Gratuit",
+"url": "https://allevents.in/grenoble/ap%C3%A9ro-mix-beneath-the-surface-gratuit-downtempo-house-techno/200031376061210"
 },
 {
 "category": "spectacle",
-"title": "La Thérapie de la connerie",
-"start": "2027-01-14",
-"end": "2027-01-17",
-"time": "21h (ven.-sam. 18h30, dim. 17h)",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"genre": "Comédie",
-"price": "à partir de 19 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/la-therapie-de-la-connerie-comedie-de-grenoble-1334998_A"
-},
-{
-"category": "spectacle",
-"title": "Hermann Meva - J'ose",
-"start": "2027-01-21",
-"time": "19h30",
-"venue": "Harper's House",
-"town": "Grenoble",
-"genre": "Humour",
-"price": "à partir de 0,95 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/hermann-meva-dans-j-ose-1884642_A"
-},
-{
-"category": "spectacle",
-"title": "QG Comedy Club : jeudi stand-up",
-"start": "2027-01-21",
+"title": "The Band from New York",
+"start": "2026-12-31",
 "time": "19h",
-"venue": "QG Comedy Club",
+"venue": "La Basse Cour",
 "town": "Grenoble",
-"genre": "Humour",
-"price": "à partir de 10,95 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/qg-comedy-club-jeudi-stand-up-1900383_A"
+"url": "https://allevents.in/grenoble/soir%C3%89e-du-nouvel-an-the-band-from-new-york/200031354246238"
 },
 {
-"category": "spectacle",
-"title": "Double Face Comedy Club",
-"start": "2027-01-22",
-"time": "20h",
-"venue": "Brasserie Double Face",
+"category": "autre",
+"title": "Visite guidée : 2000 ans d'histoire au cœur du centre historique",
+"start": "2026-12-30",
+"time": "14h30",
+"venue": "Centre historique",
 "town": "Grenoble",
-"genre": "Humour",
-"price": "à partir de 1,95 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/double-face-comedy-club-1893705_A"
+"price": "dès 6 €",
+"url": "https://www.jds.fr/grenoble/activite-experience/visites/visite-guidee-a-grenoble-2000-ans-d-histoire-au-c-ur-du-centre-historique-1910538_A"
 },
 {
-"category": "spectacle",
-"title": "Hors Jeu : la face cachée du football",
-"start": "2027-02-15",
-"time": "20h",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"genre": "Humour",
-"price": "à partir de 19 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/hors-jeu-la-face-cachee-du-football-1908557_A"
-},
-{
-"category": "spectacle",
-"title": "Calvin Bavoux - Fais-le",
-"start": "2027-02-18",
+"category": "autre",
+"title": "Soirée salsa, bachata et kizomba du 31 décembre",
+"start": "2026-12-31",
 "time": "19h30",
-"venue": "Harper's House",
+"venue": "10 rue Ampère",
 "town": "Grenoble",
-"genre": "Humour",
-"price": "à partir de 0,95 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/calvin-bavoux-dans-fais-le-1909740_A"
+"url": "https://allevents.in/grenoble/soir%C3%89e-du-31-d%C3%89cembre-salsa-bachata-and-kizomba-avec-dj-foudil-and-dj-juan/200031264495710"
 },
 {
-"category": "spectacle",
-"title": "Tom Boudet - Vous dit quoi",
-"start": "2027-03-12",
-"time": "19h",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"genre": "Humour",
-"price": "à partir de 24 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/tom-boudet-vous-dit-quoi-tournee-1855699_A"
-},
-{
-"category": "spectacle",
-"title": "Carte blanche à Elise Dano",
-"start": "2027-03-14",
-"time": "19h30",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"genre": "Humour",
-"price": "à partir de 12,95 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/carte-blanche-a-elise-dano-1886518_A"
-},
-{
-"category": "spectacle",
-"title": "Amy London - J'étais pas prête",
-"start": "2027-03-20",
-"time": "20h30",
-"venue": "Théâtre en Rond",
+"category": "autre",
+"title": "Soirée rock swing, salsa et bachata",
+"start": "2027-01-02",
+"time": "21h30",
+"venue": "Grimaldi Danse Club",
 "town": "Sassenage",
-"genre": "Humour",
-"price": "24,20 €",
-"url": "https://www.fest.fr/amy-london---j-etais-pas-prete---theatre-en-rond---sassenage-2571166.html"
+"price": "8 €",
+"url": "https://allevents.in/grenoble/soir%C3%A9e-rock-swing-and-salsa-bachata/200031371551816"
 },
 {
-"category": "spectacle",
-"title": "Toc Toc",
-"start": "2027-03-20",
-"time": "16h30",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"genre": "Comédie",
-"price": "à partir de 19 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/toc-toc-comedie-de-grenoble-1516394_A"
-},
-{
-"category": "spectacle",
-"title": "Charge mentale : sauve qui peut !",
-"start": "2027-03-25",
-"end": "2027-03-28",
-"time": "21h (sam. 19h et 21h, dim. heure à vérifier)",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"genre": "Comédie",
-"price": "à partir de 19 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/charge-mentale-sauve-qui-peut-tournee-1857380_A"
-},
-{
-"category": "spectacle",
-"title": "Jessé - Message personnel",
-"start": "2027-03-25",
+"category": "autre",
+"title": "Happy SBK : soirée salsa, bachata, kizomba",
+"start": "2027-01-07",
 "time": "20h30",
-"venue": "La Source",
-"town": "Fontaine",
-"genre": "Humour",
-"price": "à partir de 38,15 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/jesse-message-personnel-tournee-1808759_A"
-},
-{
-"category": "spectacle",
-"title": "Waly Dia - Nouveau spectacle (en rodage)",
-"start": "2027-03-25",
-"time": "20h",
-"venue": "Théâtre en Rond",
-"town": "Sassenage",
-"genre": "Humour",
-"price": "à partir de 35 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/waly-dia-nouveau-spectacle-en-rodage-1776672_A"
+"venue": "La Midinette",
+"town": "Saint-Martin-d'Hères",
+"price": "8 €",
+"url": "https://allevents.in/grenoble/happy-sbk-la-soir%C3%89e-qui-donne-le-smile/200031385653543"
 },
 {
 "category": "autre",
 "title": "Rencontre d'échecs",
-"start": "2027-01-06",
-"time": "19h",
-"venue": "Le Chat Qui Dort",
+"start": "2027-01-10",
+"time": "18h",
+"venue": "L'Arrosoir",
 "town": "Grenoble",
-"price": "Gratuit",
-"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-le-chat-qui-dort-tickets-2007785986935"
+"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2007961784751"
 },
 {
 "category": "autre",
-"title": "Club VIP Business Grenoble",
-"start": "2027-01-12",
-"time": "19h",
-"venue": "Donna",
+"title": "Montagne en Scène : films de montagne",
+"start": "2027-01-21",
+"time": "19h30",
+"venue": "Pathé Grenoble",
 "town": "Grenoble",
-"url": "https://www.eventbrite.fr/e/club-vip-business-grenoble-tickets-2004008939685"
-},
-{
-"category": "autre",
-"title": "Science infuse : les stations de montagne face au changement climatique",
-"start": "2027-01-12",
-"time": "13h",
-"venue": "BU Joseph-Fourier",
-"town": "Saint-Martin-d'Hères",
-"price": "Gratuit",
-"url": "https://www.echosciences-grenoble.fr/evenements/atelier-science-infuse-adaptations-des-stations-de-montagne-au-changement-climatique-quelles-strategies"
-},
-{
-"category": "autre",
-"title": "Visite guidée de l'exposition « Peindre est une musique »",
-"start": "2027-01-30",
-"time": "15h",
-"venue": "Musée Mainssieux",
-"town": "Voiron",
-"genre": "Visite guidée",
-"price": "7 € | 3 € réduit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/visite-guidee-de-lexposition-peindre-est-une-musique/"
-},
-{
-"category": "autre",
-"title": "Visite street art (Hip Hop Never Stop Festival)",
-"start": "2027-01-30",
-"time": "11h",
-"venue": "Arrêt Université-Bibliothèques",
-"town": "Saint-Martin-d'Hères",
-"genre": "Visite guidée",
-"price": "Gratuit",
-"url": "https://culture.saintmartindheres.fr/hip-hop-never-stop-festival-visite-street-art-%f0%9f%94%a5-sam-30-janv-2027/"
-},
-{
-"category": "autre",
-"title": "Visite guidée de l'exposition « Peindre est une musique »",
-"start": "2027-02-27",
-"time": "15h",
-"venue": "Musée Mainssieux",
-"town": "Voiron",
-"genre": "Visite guidée",
-"price": "7 € | 3 € réduit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/visite-guidee-de-lexposition-peindre-est-une-musique/"
-},
-{
-"category": "autre",
-"title": "Stage européen de théâtre d'objets et de marionnettes",
-"start": "2027-03-13",
-"end": "2027-03-14",
-"time": "10h",
-"venue": "Petit Théâtre",
-"town": "Grenoble",
-"genre": "Atelier",
-"price": "90 à 106 € (+ 15 € d'adhésion)",
-"url": "https://www.fest.fr/stage-europeen-de-theatre-dobjets-et-de-marionnettes-2768193.html"
-},
-{
-"category": "autre",
-"title": "Visite guidée de l'exposition « Peindre est une musique »",
-"start": "2027-03-20",
-"time": "15h",
-"venue": "Musée Mainssieux",
-"town": "Voiron",
-"genre": "Visite guidée",
-"price": "7 € | 3 € réduit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/visite-guidee-de-lexposition-peindre-est-une-musique/"
-},
-{
-"category": "autre",
-"title": "Pucier du club de handball du PVHB",
-"start": "2027-03-28",
-"time": "8h-17h",
-"venue": "Gymnase du Vergeron",
-"town": "Moirans",
-"price": "1 €",
-"url": "https://brocabrac.fr/38/moirans/1421766-pucier-du-club-de-handball-du-pvhb"
+"url": "https://allevents.in/grenoble/montagne-en-sc%C3%A8ne-grenoble-3/200031136254906"
 },
 {
 "category": "sport",
-"title": "Poly Raid",
-"start": "2027-03-25",
-"venue": "Grenoble",
-"town": "Grenoble",
-"genre": "Raid",
-"url": "https://trainetic.io/courses/poly-raid"
-},
-{
-"category": "sport",
-"title": "Pays Voironnais - Aulnoye (Ligue 2 féminine)",
-"start": "2027-03-27",
-"venue": "Voiron",
-"town": "Voiron",
-"genre": "Basket",
-"url": "https://www.jds.fr/grenoble/sports/matchs/pays-voironnais-aulnoye-as-basketball-ligue-2-feminines-1873443_A"
-},
-{
-"category": "sport",
-"title": "Green Duathlon de la noix",
-"start": "2027-03-28",
-"venue": "Tullins",
-"town": "Tullins",
-"genre": "Duathlon",
-"url": "https://trainetic.io/courses/green-duathlon-de-la-noix"
-},
-{
-"category": "sport",
-"title": "U3C (Ultra Crazy Cross de Champagnier)",
-"start": "2027-03-28",
-"venue": "Champagnier",
-"town": "Champagnier",
-"genre": "Course à pied",
-"url": "https://trainetic.io/courses/u3c-ultra-crazy-cross-de-champagnier"
-},
-{
-"category": "sport",
-"title": "Pays Voironnais - Nice (Ligue 2 féminine)",
-"start": "2027-04-03",
-"venue": "Voiron",
-"town": "Voiron",
-"genre": "Basket",
-"url": "https://www.jds.fr/grenoble/sports/matchs/pays-voironnais-nice-basketball-ligue-2-feminines-1873452_A"
-},
-{
-"category": "sport",
-"title": "Yétis de Grenoble – Angers",
-"start": "2027-04-03",
-"venue": "Halle Clemenceau",
-"town": "Grenoble",
-"genre": "Roller hockey",
-"url": "https://yetis.fr/nos-matchs/"
-},
-{
-"category": "sport",
-"title": "FC Grenoble Amazones - Blagnac (Élite 1 féminine)",
-"start": "2027-04-25",
-"venue": "Lieu à préciser",
-"town": "Grenoble",
-"genre": "Rugby",
-"url": "https://www.jds.fr/grenoble/sports/matchs/grenoble-blagnac-rugby-elite-1-feminines-1867113_A"
-},
-{
-"category": "sport",
-"title": "FC Grenoble Amazones - Stade Rochelais (Élite 1 féminine)",
-"start": "2027-05-30",
-"venue": "Lieu à préciser",
-"town": "Grenoble",
-"genre": "Rugby",
-"url": "https://www.jds.fr/grenoble/sports/matchs/grenoble-stade-rochelais-rugby-elite-1-feminines-1867144_A"
+"title": "Cular'O Night : course d'orientation nocturne",
+"start": "2027-02-13",
+"time": "17h30",
+"venue": "Espace Robert-Fiat",
+"town": "Saint-Égrève",
+"genre": "Course d'orientation",
+"price": "5 à 23 €",
+"url": "https://www.jds.fr/grenoble/sports/courses/cular-o-night-course-d-orientation-urbaine-et-nocturne-a-saint-egreve-1912447_A"
 }
 ],
 "retires": [],
 "passes": [
 {
 "category": "concert",
-"title": "Fanfare L'Attraction à vents au marché de Noël",
-"start": "2026-12-24",
-"time": "14h",
-"venue": "Place Victor-Hugo",
+"title": "Le Père Noël en rave",
+"start": "2026-12-26",
+"time": "21h",
+"venue": "Le 404",
 "town": "Grenoble",
-"genre": "Fanfare",
+"genre": "Techno",
 "price": "Gratuit",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/grenoble-3014728/marche-de-noel-de-grenoble-258480/"
+"url": "https://shotgun.live/en/events/le-pere-noel-en-rave"
 },
 {
 "category": "spectacle",
-"title": "Christmas Impro",
-"start": "2026-12-25",
+"title": "Les Fourberies du sapin",
+"start": "2026-12-26",
+"end": "2026-12-27",
+"time": "19h, 21h",
 "venue": "Comédie de Grenoble",
 "town": "Grenoble",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/christmas-impro-7930002/"
+"url": "https://www.fest.fr/les-fourberies-du-sapin-2713270.html"
+},
+{
+"category": "spectacle",
+"title": "Danse BUTÔ",
+"start": "2026-12-27",
+"time": "16h",
+"venue": "L'Artsolite",
+"town": "Saint-Jean-en-Royans",
+"price": "6.5 à 8 €",
+"url": "http://lartsolite.com/"
 },
 {
 "category": "autre",
-"title": "Marché de Noël de Grenoble",
-"start": "2026-11-20",
-"end": "2026-12-24",
-"time": "tlj 10h-20h (jeu.-sam. jusqu'à 21h)",
-"venue": "Place Victor-Hugo",
-"town": "Grenoble",
-"price": "Accès libre",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-de-grenoble-258480/"
-},
-{
-"category": "autre",
-"title": "Animations et fêtes de Noël à Grenoble",
-"start": "2026-11-27",
-"end": "2026-12-24",
-"venue": "Centre historique",
-"town": "Grenoble",
-"url": "https://www.jds.fr/grenoble/manifestations/animations-et-fetes-de-noel-a-grenoble-chaque-week-end-devient-une-celebration-1864833_A"
-},
-{
-"category": "autre",
-"title": "Marché de Noël de Voiron",
-"start": "2026-12-16",
-"end": "2026-12-24",
-"time": "11h-19h (sam. 19 déc. jusqu'à 21h, 24 déc. jusqu'à 16h)",
-"venue": "Voiron",
-"town": "Voiron",
-"genre": "Marché de Noël",
-"url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere"
-},
-{
-"category": "autre",
-"title": "Marché de Noël des producteurs et artisans éco-responsables",
-"start": "2026-12-24",
-"time": "10h-18h",
-"venue": "Place de Belledonne",
-"town": "Chamrousse",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/marche-de-noel-producteurs-et-artisans-eco-responsables-5653151/"
-},
-{
-"category": "autre",
-"title": "Repas de Noël au Bar Radis",
-"start": "2026-12-24",
-"time": "12h",
-"venue": "Le Bar Radis",
-"town": "Grenoble",
+"title": "MégaBrunch de Noël",
+"start": "2026-12-27",
+"time": "11h30",
+"venue": "Le Café des Eaux Sauvages",
+"town": "Bilieu",
 "genre": "Repas",
-"price": "Gratuit",
-"url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/repas-de-noel-au-bar-radis-8100466/"
+"price": "27 €",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/megabrunch-de-noel-3-3-with-surprise/"
+},
+{
+"category": "autre",
+"title": "Rencontre d'échecs",
+"start": "2026-12-27",
+"time": "18h",
+"venue": "L'Arrosoir",
+"town": "Grenoble",
+"genre": "Jeux",
+"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2006067887052"
+},
+{
+"category": "autre",
+"title": "Vide-grenier de l'Esplanade",
+"start": "2026-12-27",
+"venue": "Parc de l'Esplanade",
+"town": "Grenoble",
+"genre": "Vide-grenier",
+"url": "https://brocabrac.fr/38/grenoble/1419296-vide-grenier-esplanade"
+},
+{
+"category": "autre",
+"title": "Vide-grenier et brocante des serres",
+"start": "2026-12-27",
+"venue": "Anciennes serres",
+"town": "Tullins",
+"genre": "Vide-grenier",
+"url": "https://brocabrac.fr/38/tullins/1350263-vide-grenier-et-brocante-des-serres"
+},
+{
+"category": "exposition",
+"title": "Exposition \"Inspirations Japon\"",
+"start": "2026-11-29",
+"end": "2026-12-27",
+"venue": "L'Artsolite",
+"town": "Saint-Jean-en-Royans",
+"price": "8 €",
+"url": "http://lartsolite.com/"
+},
+{
+"category": "exposition",
+"title": "Exposition : \" Lignes de vies\"",
+"start": "2026-12-19",
+"end": "2026-12-27",
+"time": "14h",
+"venue": "La Grange Ouverte",
+"town": "Saint-Martin-en-Vercors",
+"url": "http://alamdo.com/"
 }
 ],
-"fusions": [
-"2026-12-27 · « Mégabrunch de Noël » (Office de tourisme du Pays voironnais) fusionné avec « MégaBrunch de Noël » (Le Café des Eaux Sauvages)"
-],
-"notes": [
-"Cinéma : seul l'Espace Aragon affichait déjà les séances d'aujourd'hui ; les autres salles gardent leurs films, sans horaires pour l'instant.",
-"FC Grenoble – Angoulême (15/05) : JDS l'annonce annulé, le calendrier du rugby le maintient. Gardé dans l'appli, à surveiller.",
-"Jessé (La Source) et Waly Dia (Sassenage) le 25/03 : annoncés complets."
-],
+"fusions": [],
+"notes": [],
 "doublons_main": [],
 "doublons_possibles": [
 "2026-12-31 · « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra) et « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (Grimaldi Danse Club)"
 ],
 "synchro": {
-"debut": "2026-12-26T03:37:57+01:00",
-"fin": "2026-12-26T03:33:52.467639+00:00",
-"duree_min": 56,
-"pages_lues": 188,
-"refus": 16,
+"debut": "2026-12-28T03:37:45+01:00",
+"fin": "2026-12-28T02:43:47.375647+00:00",
+"duree_min": 6,
+"pages_lues": 108,
+"refus": 4,
 "refus_par_cause": [
 {
 "cause": "limite de lecture",
-"essais": 16
+"essais": 4
 }
 ],
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 45
+"pages": 26
 },
 {
-"type": "fest.fr",
-"pages": 25
-},
-{
-"type": "JDS",
-"pages": 46
-},
-{
-"type": "activités",
-"pages": 17
-},
-{
-"type": "salons",
-"pages": 4
-},
-{
-"type": "sport",
-"pages": 10
+"type": "Voironnais",
+"pages": 8
 },
 {
 "type": "agendas concerts",
-"pages": 12
-},
-{
-"type": "cinéma",
 "pages": 9
 },
 {
@@ -570,56 +315,70 @@
 "pages": 5
 },
 {
-"type": "Voironnais",
-"pages": 15
+"type": "fest.fr",
+"pages": 17
+},
+{
+"type": "JDS",
+"pages": 8
+},
+{
+"type": "salons",
+"pages": 3
+},
+{
+"type": "sport",
+"pages": 13
+},
+{
+"type": "activités",
+"pages": 8
+},
+{
+"type": "fiches",
+"pages": 11
 }
 ],
 "quota": {
 "atteint": true,
-"heure": "2026-12-26T03:42:40+01:00",
-"publication_partielle": "2026-12-26T03:43:30+01:00",
-"reprise": "2026-12-26T03:51:00+01:00",
-"attente_min": 8,
-"relues": [
-"salons",
-"brocantes",
-"humour",
-"sport et courses à pied",
-"Voironnais",
-"L'Ilyade",
-"cinémas"
-],
+"heure": "2026-12-28T03:43:37+01:00",
+"publication_partielle": "2026-12-28T03:43:47+01:00",
+"relues": [],
 "non_lues": [
-"La Vence Scène (son site refuse la lecture)"
+"L'Ilyade (suite du programme)",
+"Le Grand Angle (site officiel, pages 2 à 5)",
+"JDS (suite)",
+"activités (suite)",
+"cinémas"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 188,
+"pages_lues": 108,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.61,
-"par_mois": 2.63
+"par_maj": 0.35,
+"par_mois": 1.51
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 7.51,
-"par_mois": 32.5
+"par_maj": 4.31,
+"par_mois": 18.67
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 15.01,
-"par_mois": 65.0
+"par_maj": 8.62,
+"par_mois": 37.34
 }
 ],
-"prudence_haiku_mois": 5.26,
-"kit_tel_quel_haiku_maj": 7.15,
+"prudence_haiku_mois": 3.02,
+"kit_tel_quel_haiku_maj": 4.11,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
