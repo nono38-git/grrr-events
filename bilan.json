@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-28T02:43:38Z",
+"updated": "2026-12-28T03:31:03Z",
 "jour": "2026-12-28",
 "avant": 888,
-"apres": 892,
+"apres": 900,
 "categories": [
 {
 "cat": "concert",
@@ -14,15 +14,15 @@
 {
 "cat": "spectacle",
 "avant": 261,
-"apres": 260,
-"plus": 1,
+"apres": 261,
+"plus": 2,
 "moins": 2
 },
 {
 "cat": "autre",
 "avant": 94,
-"apres": 96,
-"plus": 6,
+"apres": 103,
+"plus": 13,
 "moins": 4
 },
 {
@@ -50,8 +50,8 @@
 "cat": "cinema",
 "avant": 87,
 "apres": 87,
-"plus": 0,
-"moins": 0
+"plus": 3,
+"moins": 3
 }
 ],
 "alerte": [],
@@ -63,6 +63,8 @@
 "time": "22h",
 "venue": "Drak-Art",
 "town": "Grenoble",
+"genre": "Techno",
+"price": "14,59 € en prévente, 15 € sur place",
 "url": "https://allevents.in/grenoble/new-year/200031386236356"
 },
 {
@@ -112,10 +114,22 @@
 "category": "spectacle",
 "title": "The Band from New York",
 "start": "2026-12-31",
-"time": "19h",
+"time": "19h et 22h",
 "venue": "La Basse Cour",
 "town": "Grenoble",
+"price": "34 € (19h), 44 € (22h)",
 "url": "https://allevents.in/grenoble/soir%C3%89e-du-nouvel-an-the-band-from-new-york/200031354246238"
+},
+{
+"category": "spectacle",
+"title": "Romain Oliviero - Ailleurs",
+"start": "2027-03-27",
+"time": "21h",
+"venue": "Comédie de Grenoble",
+"town": "Grenoble",
+"genre": "Humour",
+"price": "dès 22 €",
+"url": "https://www.jds.fr/grenoble/spectacles/humour/romain-oliviero-ailleurs-1833661_A"
 },
 {
 "category": "autre",
@@ -134,6 +148,7 @@
 "time": "19h30",
 "venue": "10 rue Ampère",
 "town": "Grenoble",
+"price": "5 €",
 "url": "https://allevents.in/grenoble/soir%C3%89e-du-31-d%C3%89cembre-salsa-bachata-and-kizomba-avec-dj-foudil-and-dj-juan/200031264495710"
 },
 {
@@ -145,6 +160,16 @@
 "town": "Sassenage",
 "price": "8 €",
 "url": "https://allevents.in/grenoble/soir%C3%A9e-rock-swing-and-salsa-bachata/200031371551816"
+},
+{
+"category": "autre",
+"title": "Un dimanche en poésie",
+"start": "2027-01-03",
+"time": "16h30",
+"venue": "Centre des Cultures du Monde – Lucie Baud",
+"town": "Voiron",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/un-dimanche-en-poesie/"
 },
 {
 "category": "autre",
@@ -167,12 +192,72 @@
 },
 {
 "category": "autre",
+"title": "30 minutes pour découvrir l'art s'emporte, les 50 ans de l'artothèque",
+"start": "2027-01-15",
+"time": "18h",
+"venue": "Bibliothèque d'étude et du patrimoine",
+"town": "Grenoble",
+"price": "Gratuit",
+"url": "https://www.alpes-isere.com/en/sit/30-minutes-pour-decouvrir-lart-semporte-les-50-ans-de-lartotheque-8091819/"
+},
+{
+"category": "autre",
 "title": "Montagne en Scène : films de montagne",
 "start": "2027-01-21",
 "time": "19h30",
 "venue": "Pathé Grenoble",
 "town": "Grenoble",
 "url": "https://allevents.in/grenoble/montagne-en-sc%C3%A8ne-grenoble-3/200031136254906"
+},
+{
+"category": "autre",
+"title": "30 minutes pour découvrir l'art s'emporte, les 50 ans de l'artothèque",
+"start": "2027-01-29",
+"time": "18h",
+"venue": "Bibliothèque d'étude et du patrimoine",
+"town": "Grenoble",
+"price": "Gratuit",
+"url": "https://www.alpes-isere.com/en/sit/30-minutes-pour-decouvrir-lart-semporte-les-50-ans-de-lartotheque-8091819/"
+},
+{
+"category": "autre",
+"title": "Un dimanche en poésie",
+"start": "2027-02-07",
+"time": "16h30",
+"venue": "Centre des Cultures du Monde – Lucie Baud",
+"town": "Voiron",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/un-dimanche-en-poesie/"
+},
+{
+"category": "autre",
+"title": "30 minutes pour découvrir l'art s'emporte, les 50 ans de l'artothèque",
+"start": "2027-02-12",
+"time": "18h",
+"venue": "Bibliothèque d'étude et du patrimoine",
+"town": "Grenoble",
+"price": "Gratuit",
+"url": "https://www.alpes-isere.com/en/sit/30-minutes-pour-decouvrir-lart-semporte-les-50-ans-de-lartotheque-8091819/"
+},
+{
+"category": "autre",
+"title": "Un dimanche en poésie",
+"start": "2027-03-07",
+"time": "16h30",
+"venue": "Centre des Cultures du Monde – Lucie Baud",
+"town": "Voiron",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/un-dimanche-en-poesie/"
+},
+{
+"category": "autre",
+"title": "30 minutes pour découvrir l'art s'emporte, les 50 ans de l'artothèque",
+"start": "2027-03-19",
+"time": "18h",
+"venue": "Bibliothèque d'étude et du patrimoine",
+"town": "Grenoble",
+"price": "Gratuit",
+"url": "https://www.alpes-isere.com/en/sit/30-minutes-pour-decouvrir-lart-semporte-les-50-ans-de-lartotheque-8091819/"
 },
 {
 "category": "sport",
@@ -184,9 +269,70 @@
 "genre": "Course d'orientation",
 "price": "5 à 23 €",
 "url": "https://www.jds.fr/grenoble/sports/courses/cular-o-night-course-d-orientation-urbaine-et-nocturne-a-saint-egreve-1912447_A"
+},
+{
+"category": "cinema",
+"title": "Billie, à la croisée des mondes",
+"start": "2026-12-28",
+"end": "2026-12-29",
+"venue": "Espace Aragon",
+"town": "Villard-Bonnot",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
+},
+{
+"category": "cinema",
+"title": "Edward aux mains d'argent",
+"start": "2026-12-28",
+"end": "2026-12-29",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Drame fantastique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+},
+{
+"category": "cinema",
+"title": "Le Noël d'Ernest et Célestine",
+"start": "2026-12-28",
+"end": "2026-12-29",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
 }
 ],
-"retires": [],
+"retires": [
+{
+"category": "cinema",
+"title": "Route Algéricaine",
+"start": "2026-12-24",
+"end": "2026-12-29",
+"venue": "Le Club",
+"town": "Grenoble",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
+},
+{
+"category": "cinema",
+"title": "Le Chat chapeauté",
+"start": "2026-12-25",
+"end": "2026-12-29",
+"venue": "La Nef",
+"town": "Grenoble",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+},
+{
+"category": "cinema",
+"title": "Le Noël d'Ernest et Célestine",
+"start": "2026-12-27",
+"end": "2026-12-29",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Animation, Aventure, Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+}
+],
 "passes": [
 {
 "category": "concert",
@@ -280,31 +426,33 @@
 }
 ],
 "fusions": [],
-"notes": [],
+"notes": [
+"Cinéma : 4 salles sur 8 montrent les horaires du 28 décembre (Le Club, La Nef, PASSr'L Les Écrans, Espace Aragon). Pour les 4 autres, AlloCiné ne donnait que d'anciens horaires : les films restent affichés sans horaire."
+],
 "doublons_main": [],
 "doublons_possibles": [
 "2026-12-31 · « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra) et « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (Grimaldi Danse Club)"
 ],
 "synchro": {
 "debut": "2026-12-28T03:37:45+01:00",
-"fin": "2026-12-28T02:43:47.375647+00:00",
-"duree_min": 6,
-"pages_lues": 108,
-"refus": 4,
+"fin": "2026-12-28T03:31:03.870167+00:00",
+"duree_min": 53,
+"pages_lues": 190,
+"refus": 12,
 "refus_par_cause": [
 {
 "cause": "limite de lecture",
-"essais": 4
+"essais": 11
+},
+{
+"cause": "site bloqué ou en erreur",
+"essais": 1
 }
 ],
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 26
-},
-{
-"type": "Voironnais",
-"pages": 8
+"pages": 36
 },
 {
 "type": "agendas concerts",
@@ -320,65 +468,73 @@
 },
 {
 "type": "JDS",
-"pages": 8
+"pages": 29
+},
+{
+"type": "Voironnais",
+"pages": 21
 },
 {
 "type": "salons",
-"pages": 3
+"pages": 5
 },
 {
 "type": "sport",
-"pages": 13
+"pages": 18
 },
 {
 "type": "activités",
-"pages": 8
+"pages": 12
 },
 {
-"type": "fiches",
-"pages": 11
+"type": "fiches d'événements",
+"pages": 29
+},
+{
+"type": "cinéma",
+"pages": 9
 }
 ],
 "quota": {
 "atteint": true,
 "heure": "2026-12-28T03:43:37+01:00",
 "publication_partielle": "2026-12-28T03:43:47+01:00",
-"relues": [],
+"reprise": "2026-12-28T03:53:47+01:00",
+"attente_min": 10,
+"relues": [
+"Les pages refusées pendant la pause ont toutes été relues ensuite"
+],
 "non_lues": [
-"L'Ilyade (suite du programme)",
-"Le Grand Angle (site officiel, pages 2 à 5)",
-"JDS (suite)",
-"activités (suite)",
-"cinémas"
+"La Vence Scène (son site refuse la lecture)"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 108,
+"pages_lues": 190,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.35,
-"par_mois": 1.51
+"par_maj": 0.61,
+"par_mois": 2.66
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 4.31,
-"par_mois": 18.67
+"par_maj": 7.59,
+"par_mois": 32.85
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 8.62,
-"par_mois": 37.34
+"par_maj": 15.17,
+"par_mois": 65.69
 }
 ],
-"prudence_haiku_mois": 3.02,
-"kit_tel_quel_haiku_maj": 4.11,
+"prudence_haiku_mois": 5.32,
+"kit_tel_quel_haiku_maj": 7.22,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
