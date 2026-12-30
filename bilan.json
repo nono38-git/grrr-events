@@ -1,43 +1,43 @@
 {
-"updated": "2026-12-28T03:31:03Z",
-"jour": "2026-12-28",
-"avant": 888,
-"apres": 900,
+"updated": "2026-12-30T02:43:01Z",
+"jour": "2026-12-30",
+"avant": 902,
+"apres": 907,
 "categories": [
 {
 "cat": "concert",
-"avant": 324,
-"apres": 328,
-"plus": 5,
-"moins": 1
+"avant": 328,
+"apres": 331,
+"plus": 3,
+"moins": 0
 },
 {
 "cat": "spectacle",
 "avant": 261,
 "apres": 261,
-"plus": 2,
-"moins": 2
-},
-{
-"cat": "autre",
-"avant": 94,
-"apres": 103,
-"plus": 13,
-"moins": 4
-},
-{
-"cat": "sport",
-"avant": 85,
-"apres": 86,
-"plus": 1,
+"plus": 0,
 "moins": 0
 },
 {
+"cat": "autre",
+"avant": 103,
+"apres": 106,
+"plus": 3,
+"moins": 0
+},
+{
+"cat": "sport",
+"avant": 86,
+"apres": 85,
+"plus": 0,
+"moins": 1
+},
+{
 "cat": "exposition",
-"avant": 26,
+"avant": 24,
 "apres": 24,
 "plus": 0,
-"moins": 2
+"moins": 0
 },
 {
 "cat": "salon",
@@ -48,493 +48,170 @@
 },
 {
 "cat": "cinema",
-"avant": 87,
-"apres": 87,
-"plus": 3,
-"moins": 3
+"avant": 89,
+"apres": 89,
+"plus": 0,
+"moins": 0
 }
 ],
 "alerte": [],
 "ajouts": [
 {
 "category": "concert",
-"title": "New Year au Drak-Art",
-"start": "2026-12-31",
-"time": "22h",
-"venue": "Drak-Art",
-"town": "Grenoble",
-"genre": "Techno",
-"price": "14,59 € en prévente, 15 € sur place",
-"url": "https://allevents.in/grenoble/new-year/200031386236356"
-},
-{
-"category": "concert",
-"title": "Concert des Assos",
-"start": "2027-01-06",
-"time": "18h45",
-"venue": "EVE (Espace Vie Étudiante)",
-"town": "Saint-Martin-d'Hères",
-"price": "Gratuit",
-"url": "https://allevents.in/grenoble/concert-des-assos%EF%B8%8F/200031304336053"
-},
-{
-"category": "concert",
-"title": "FUN'KompanY",
-"start": "2027-01-08",
-"time": "20h",
-"venue": "L'Entracte",
-"town": "Eybens",
-"genre": "Disco funk",
-"price": "Entrée libre",
-"url": "https://allevents.in/grenoble/funkompany-concert-disco-funk-%C3%A0-lentracte/200031386265059"
-},
-{
-"category": "concert",
-"title": "Le Drak-Art fête ses 17 ans",
-"start": "2027-01-08",
-"end": "2027-01-09",
-"time": "23h",
-"venue": "Drak-Art",
-"town": "Grenoble",
-"price": "Gratuit",
-"url": "https://allevents.in/grenoble/le-drak-art-f%C3%8Ate-ses-17-ans-entr%C3%89e-gratuite/200031313701754"
-},
-{
-"category": "concert",
-"title": "Apéro-mix « Beneath the Surface »",
-"start": "2027-01-09",
-"time": "20h",
-"venue": "Le 404",
-"town": "Grenoble",
-"genre": "Techno",
-"price": "Gratuit",
-"url": "https://allevents.in/grenoble/ap%C3%A9ro-mix-beneath-the-surface-gratuit-downtempo-house-techno/200031376061210"
-},
-{
-"category": "spectacle",
-"title": "The Band from New York",
-"start": "2026-12-31",
-"time": "19h et 22h",
-"venue": "La Basse Cour",
-"town": "Grenoble",
-"price": "34 € (19h), 44 € (22h)",
-"url": "https://allevents.in/grenoble/soir%C3%89e-du-nouvel-an-the-band-from-new-york/200031354246238"
-},
-{
-"category": "spectacle",
-"title": "Romain Oliviero - Ailleurs",
-"start": "2027-03-27",
-"time": "21h",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"genre": "Humour",
-"price": "dès 22 €",
-"url": "https://www.jds.fr/grenoble/spectacles/humour/romain-oliviero-ailleurs-1833661_A"
-},
-{
-"category": "autre",
-"title": "Visite guidée : 2000 ans d'histoire au cœur du centre historique",
-"start": "2026-12-30",
-"time": "14h30",
-"venue": "Centre historique",
-"town": "Grenoble",
-"price": "dès 6 €",
-"url": "https://www.jds.fr/grenoble/activite-experience/visites/visite-guidee-a-grenoble-2000-ans-d-histoire-au-c-ur-du-centre-historique-1910538_A"
-},
-{
-"category": "autre",
-"title": "Soirée salsa, bachata et kizomba du 31 décembre",
-"start": "2026-12-31",
-"time": "19h30",
-"venue": "10 rue Ampère",
-"town": "Grenoble",
-"price": "5 €",
-"url": "https://allevents.in/grenoble/soir%C3%89e-du-31-d%C3%89cembre-salsa-bachata-and-kizomba-avec-dj-foudil-and-dj-juan/200031264495710"
-},
-{
-"category": "autre",
-"title": "Soirée rock swing, salsa et bachata",
-"start": "2027-01-02",
-"time": "21h30",
-"venue": "Grimaldi Danse Club",
-"town": "Sassenage",
-"price": "8 €",
-"url": "https://allevents.in/grenoble/soir%C3%A9e-rock-swing-and-salsa-bachata/200031371551816"
-},
-{
-"category": "autre",
-"title": "Un dimanche en poésie",
-"start": "2027-01-03",
-"time": "16h30",
-"venue": "Centre des Cultures du Monde – Lucie Baud",
-"town": "Voiron",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/un-dimanche-en-poesie/"
-},
-{
-"category": "autre",
-"title": "Happy SBK : soirée salsa, bachata, kizomba",
-"start": "2027-01-07",
-"time": "20h30",
-"venue": "La Midinette",
-"town": "Saint-Martin-d'Hères",
-"price": "8 €",
-"url": "https://allevents.in/grenoble/happy-sbk-la-soir%C3%89e-qui-donne-le-smile/200031385653543"
-},
-{
-"category": "autre",
-"title": "Rencontre d'échecs",
-"start": "2027-01-10",
-"time": "18h",
-"venue": "L'Arrosoir",
-"town": "Grenoble",
-"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2007961784751"
-},
-{
-"category": "autre",
-"title": "30 minutes pour découvrir l'art s'emporte, les 50 ans de l'artothèque",
+"title": "Shubiao Quartet",
 "start": "2027-01-15",
-"time": "18h",
-"venue": "Bibliothèque d'étude et du patrimoine",
+"venue": "Café Bayard",
 "town": "Grenoble",
+"url": "https://www.songkick.com/concerts/43589319-shubiao-quartet-at-cafe-bayard"
+},
+{
+"category": "concert",
+"title": "Shubiao Quartet",
+"start": "2027-01-16",
+"venue": "Café Bayard",
+"town": "Grenoble",
+"url": "https://www.songkick.com/concerts/43589320-shubiao-quartet-at-cafe-bayard"
+},
+{
+"category": "concert",
+"title": "A Place To Bury Strangers",
+"start": "2027-05-03",
+"venue": "La Belle Électrique (La Face B)",
+"town": "Grenoble",
+"url": "https://www.songkick.com/concerts/43587189-a-place-to-bury-strangers-at-la-face-b"
+},
+{
+"category": "autre",
+"title": "Micro-conférences : sonder le vivant, les défis de la biologie structurale",
+"start": "2027-01-27",
+"time": "18h30",
+"venue": "Muséum de Grenoble",
+"town": "Grenoble",
+"genre": "Conférence",
 "price": "Gratuit",
-"url": "https://www.alpes-isere.com/en/sit/30-minutes-pour-decouvrir-lart-semporte-les-50-ans-de-lartotheque-8091819/"
+"url": "https://www.echosciences-grenoble.fr/evenements/micro-conferences-sonder-le-vivant-les-defis-de-la-biologie-structurale"
 },
 {
 "category": "autre",
-"title": "Montagne en Scène : films de montagne",
-"start": "2027-01-21",
-"time": "19h30",
-"venue": "Pathé Grenoble",
-"town": "Grenoble",
-"url": "https://allevents.in/grenoble/montagne-en-sc%C3%A8ne-grenoble-3/200031136254906"
-},
-{
-"category": "autre",
-"title": "30 minutes pour découvrir l'art s'emporte, les 50 ans de l'artothèque",
+"title": "Bienvenue en 2055 : conférence de Magali Reghezza-Zitt",
 "start": "2027-01-29",
-"time": "18h",
-"venue": "Bibliothèque d'étude et du patrimoine",
+"time": "18h30",
+"venue": "Hôtel de Ville",
 "town": "Grenoble",
-"price": "Gratuit",
-"url": "https://www.alpes-isere.com/en/sit/30-minutes-pour-decouvrir-lart-semporte-les-50-ans-de-lartotheque-8091819/"
+"genre": "Conférence",
+"url": "https://www.echosciences-grenoble.fr/evenements/bienvenue-en-2055"
 },
 {
 "category": "autre",
-"title": "Un dimanche en poésie",
-"start": "2027-02-07",
-"time": "16h30",
-"venue": "Centre des Cultures du Monde – Lucie Baud",
-"town": "Voiron",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/un-dimanche-en-poesie/"
-},
-{
-"category": "autre",
-"title": "30 minutes pour découvrir l'art s'emporte, les 50 ans de l'artothèque",
-"start": "2027-02-12",
-"time": "18h",
-"venue": "Bibliothèque d'étude et du patrimoine",
+"title": "Club VIP Business Grenoble",
+"start": "2027-03-24",
+"time": "19h",
+"venue": "La Chapelle",
 "town": "Grenoble",
-"price": "Gratuit",
-"url": "https://www.alpes-isere.com/en/sit/30-minutes-pour-decouvrir-lart-semporte-les-50-ans-de-lartotheque-8091819/"
-},
-{
-"category": "autre",
-"title": "Un dimanche en poésie",
-"start": "2027-03-07",
-"time": "16h30",
-"venue": "Centre des Cultures du Monde – Lucie Baud",
-"town": "Voiron",
-"price": "Gratuit",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/un-dimanche-en-poesie/"
-},
-{
-"category": "autre",
-"title": "30 minutes pour découvrir l'art s'emporte, les 50 ans de l'artothèque",
-"start": "2027-03-19",
-"time": "18h",
-"venue": "Bibliothèque d'étude et du patrimoine",
-"town": "Grenoble",
-"price": "Gratuit",
-"url": "https://www.alpes-isere.com/en/sit/30-minutes-pour-decouvrir-lart-semporte-les-50-ans-de-lartotheque-8091819/"
-},
-{
-"category": "sport",
-"title": "Cular'O Night : course d'orientation nocturne",
-"start": "2027-02-13",
-"time": "17h30",
-"venue": "Espace Robert-Fiat",
-"town": "Saint-Égrève",
-"genre": "Course d'orientation",
-"price": "5 à 23 €",
-"url": "https://www.jds.fr/grenoble/sports/courses/cular-o-night-course-d-orientation-urbaine-et-nocturne-a-saint-egreve-1912447_A"
-},
-{
-"category": "cinema",
-"title": "Billie, à la croisée des mondes",
-"start": "2026-12-28",
-"end": "2026-12-29",
-"venue": "Espace Aragon",
-"town": "Villard-Bonnot",
-"genre": "Animation",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P7915.html"
-},
-{
-"category": "cinema",
-"title": "Edward aux mains d'argent",
-"start": "2026-12-28",
-"end": "2026-12-29",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Drame fantastique",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Le Noël d'Ernest et Célestine",
-"start": "2026-12-28",
-"end": "2026-12-29",
-"venue": "La Nef",
-"town": "Grenoble",
-"genre": "Animation",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
+"genre": "Rencontre",
+"url": "https://www.eventbrite.fr/e/club-vip-business-grenoble-tickets-2005012367966"
 }
 ],
-"retires": [
-{
-"category": "cinema",
-"title": "Route Algéricaine",
-"start": "2026-12-24",
-"end": "2026-12-29",
-"venue": "Le Club",
-"town": "Grenoble",
-"genre": "Drame",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html"
-},
-{
-"category": "cinema",
-"title": "Le Chat chapeauté",
-"start": "2026-12-25",
-"end": "2026-12-29",
-"venue": "La Nef",
-"town": "Grenoble",
-"genre": "Animation, Aventure, Comédie",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0068.html"
-},
-{
-"category": "cinema",
-"title": "Le Noël d'Ernest et Célestine",
-"start": "2026-12-27",
-"end": "2026-12-29",
-"venue": "PASSr'L Les Écrans",
-"town": "Voiron",
-"genre": "Animation, Aventure, Comédie",
-"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
-}
-],
+"retires": [],
 "passes": [
 {
-"category": "concert",
-"title": "Le Père Noël en rave",
-"start": "2026-12-26",
-"time": "21h",
-"venue": "Le 404",
+"category": "sport",
+"title": "Brûleurs de Loups – Cergy-Pontoise",
+"start": "2026-12-28",
+"time": "20h",
+"venue": "Patinoire Pôle Sud",
 "town": "Grenoble",
-"genre": "Techno",
-"price": "Gratuit",
-"url": "https://shotgun.live/en/events/le-pere-noel-en-rave"
-},
-{
-"category": "spectacle",
-"title": "Les Fourberies du sapin",
-"start": "2026-12-26",
-"end": "2026-12-27",
-"time": "19h, 21h",
-"venue": "Comédie de Grenoble",
-"town": "Grenoble",
-"url": "https://www.fest.fr/les-fourberies-du-sapin-2713270.html"
-},
-{
-"category": "spectacle",
-"title": "Danse BUTÔ",
-"start": "2026-12-27",
-"time": "16h",
-"venue": "L'Artsolite",
-"town": "Saint-Jean-en-Royans",
-"price": "6.5 à 8 €",
-"url": "http://lartsolite.com/"
-},
-{
-"category": "autre",
-"title": "MégaBrunch de Noël",
-"start": "2026-12-27",
-"time": "11h30",
-"venue": "Le Café des Eaux Sauvages",
-"town": "Bilieu",
-"genre": "Repas",
-"price": "27 €",
-"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/megabrunch-de-noel-3-3-with-surprise/"
-},
-{
-"category": "autre",
-"title": "Rencontre d'échecs",
-"start": "2026-12-27",
-"time": "18h",
-"venue": "L'Arrosoir",
-"town": "Grenoble",
-"genre": "Jeux",
-"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-larrosoir-tickets-2006067887052"
-},
-{
-"category": "autre",
-"title": "Vide-grenier de l'Esplanade",
-"start": "2026-12-27",
-"venue": "Parc de l'Esplanade",
-"town": "Grenoble",
-"genre": "Vide-grenier",
-"url": "https://brocabrac.fr/38/grenoble/1419296-vide-grenier-esplanade"
-},
-{
-"category": "autre",
-"title": "Vide-grenier et brocante des serres",
-"start": "2026-12-27",
-"venue": "Anciennes serres",
-"town": "Tullins",
-"genre": "Vide-grenier",
-"url": "https://brocabrac.fr/38/tullins/1350263-vide-grenier-et-brocante-des-serres"
-},
-{
-"category": "exposition",
-"title": "Exposition \"Inspirations Japon\"",
-"start": "2026-11-29",
-"end": "2026-12-27",
-"venue": "L'Artsolite",
-"town": "Saint-Jean-en-Royans",
-"price": "8 €",
-"url": "http://lartsolite.com/"
-},
-{
-"category": "exposition",
-"title": "Exposition : \" Lignes de vies\"",
-"start": "2026-12-19",
-"end": "2026-12-27",
-"time": "14h",
-"venue": "La Grange Ouverte",
-"town": "Saint-Martin-en-Vercors",
-"url": "http://alamdo.com/"
+"genre": "Hockey sur glace",
+"url": "https://bruleursdeloups.fr/calendrier/"
 }
 ],
 "fusions": [],
-"notes": [
-"Cinéma : 4 salles sur 8 montrent les horaires du 28 décembre (Le Club, La Nef, PASSr'L Les Écrans, Espace Aragon). Pour les 4 autres, AlloCiné ne donnait que d'anciens horaires : les films restent affichés sans horaire."
-],
+"notes": [],
 "doublons_main": [],
 "doublons_possibles": [
 "2026-12-31 · « Réveillon de la Saint-Sylvestre au Zebra » (Le Zèbra) et « Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club » (Grimaldi Danse Club)"
 ],
 "synchro": {
-"debut": "2026-12-28T03:37:45+01:00",
-"fin": "2026-12-28T03:31:03.870167+00:00",
-"duree_min": 53,
-"pages_lues": 190,
-"refus": 12,
+"debut": "2026-12-30T03:37:52+01:00",
+"fin": "2026-12-30T02:43:02.137798+00:00",
+"duree_min": 5,
+"pages_lues": 111,
+"refus": 18,
 "refus_par_cause": [
 {
 "cause": "limite de lecture",
-"essais": 11
-},
-{
-"cause": "site bloqué ou en erreur",
-"essais": 1
+"essais": 18
 }
 ],
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 36
+"pages": 35
+},
+{
+"type": "fest.fr",
+"pages": 16
+},
+{
+"type": "JDS",
+"pages": 30
+},
+{
+"type": "activités",
+"pages": 8
 },
 {
 "type": "agendas concerts",
-"pages": 9
+"pages": 12
 },
 {
 "type": "Infoconcert",
 "pages": 5
 },
 {
-"type": "fest.fr",
-"pages": 17
-},
-{
-"type": "JDS",
-"pages": 29
-},
-{
 "type": "Voironnais",
-"pages": 21
-},
-{
-"type": "salons",
 "pages": 5
-},
-{
-"type": "sport",
-"pages": 18
-},
-{
-"type": "activités",
-"pages": 12
-},
-{
-"type": "fiches d'événements",
-"pages": 29
-},
-{
-"type": "cinéma",
-"pages": 9
 }
 ],
 "quota": {
 "atteint": true,
-"heure": "2026-12-28T03:43:37+01:00",
-"publication_partielle": "2026-12-28T03:43:47+01:00",
-"reprise": "2026-12-28T03:53:47+01:00",
-"attente_min": 10,
-"relues": [
-"Les pages refusées pendant la pause ont toutes été relues ensuite"
-],
+"heure": "2026-12-30T03:42:40+01:00",
+"publication_partielle": "2026-12-30T03:43:02+01:00",
+"relues": [],
 "non_lues": [
-"La Vence Scène (son site refuse la lecture)"
+"Office de tourisme du Pays voironnais",
+"sport (matchs et courses)",
+"quelques fiches de la Comédie de Grenoble",
+"cinémas"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 190,
+"pages_lues": 111,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.61,
-"par_mois": 2.66
+"par_maj": 0.36,
+"par_mois": 1.55
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 7.59,
-"par_mois": 32.85
+"par_maj": 4.43,
+"par_mois": 19.19
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 15.17,
-"par_mois": 65.69
+"par_maj": 8.86,
+"par_mois": 38.38
 }
 ],
-"prudence_haiku_mois": 5.32,
-"kit_tel_quel_haiku_maj": 7.22,
+"prudence_haiku_mois": 3.1,
+"kit_tel_quel_haiku_maj": 4.22,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
