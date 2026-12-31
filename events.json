@@ -12040,246 +12040,6 @@
    "added": "2026-12-28"
   },
   {
-   "category": "cinema",
-   "title": "Roma Elastica",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Bertrand Mandico",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-23"
-  },
-  {
-   "category": "cinema",
-   "title": "Le Procès",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Kai Stänicke",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-23"
-  },
-  {
-   "category": "cinema",
-   "title": "The Education Of Jane Cumming",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Sophie Heldman",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-23"
-  },
-  {
-   "category": "cinema",
-   "title": "Mysterious Skin",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Gregg Araki",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-23"
-  },
-  {
-   "category": "cinema",
-   "title": "Solo Mamma",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Janicke Askevold",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-23"
-  },
-  {
-   "category": "cinema",
-   "title": "The Baltimorons - Noël à Baltimore",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie de Jay Duplass",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Comédie",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-23"
-  },
-  {
-   "category": "cinema",
-   "title": "Dune : Troisième partie",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Science-fiction de Denis Villeneuve",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Science-fiction",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Paper Tiger",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Thriller de James Gray",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Thriller",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Everybody Digs Bill Evans",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Biopic de Grant Gee",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Biopic",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-12"
-  },
-  {
-   "category": "cinema",
-   "title": "Un bon petit soldat",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Stéphane Brizé",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Du fioul dans les artères",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Pierre Le Gall",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-03"
-  },
-  {
-   "category": "cinema",
-   "title": "Changer l'eau des fleurs",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame de Jean-Pierre Jeunet",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-09"
-  },
-  {
-   "category": "cinema",
-   "title": "Edward aux mains d'argent",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Drame fantastique de Tim Burton",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Drame fantastique",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-28"
-  },
-  {
-   "category": "cinema",
-   "title": "Je vois des immeubles tomber comme la foudre",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie dramatique de Clio Barnard",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Comédie dramatique",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-12-16"
-  },
-  {
-   "category": "cinema",
-   "title": "Wild Horse Nine",
-   "venue": "Le Club",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Thriller de Martin McDonagh",
-   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
-   "source": "AlloCiné",
-   "price": "inconnu",
-   "genre": "Thriller",
-   "seances": {},
-   "start": "2026-12-28",
-   "end": "2027-01-05",
-   "added": "2026-11-28"
-  },
-  {
    "category": "autre",
    "start": "2027-01-03",
    "time": "16h30",
@@ -12886,9 +12646,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-30": "VF 20h15"
-   },
+   "seances": {},
    "start": "2026-12-30",
    "end": "2027-01-05",
    "added": "2026-12-30"
@@ -12904,9 +12662,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-30": "VF 13h30"
-   },
+   "seances": {},
    "start": "2026-12-30",
    "end": "2027-01-05",
    "added": "2026-12-05"
@@ -12922,9 +12678,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-30": "VF 13h40, 17h30, 19h40"
-   },
+   "seances": {},
    "start": "2026-12-30",
    "end": "2027-01-05",
    "added": "2026-12-24"
@@ -12940,9 +12694,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-30": "VF 13h50, 16h50, 19h50"
-   },
+   "seances": {},
    "start": "2026-12-30",
    "end": "2027-01-05",
    "added": "2026-12-18"
@@ -12958,9 +12710,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-30": "VF 15h15"
-   },
+   "seances": {},
    "start": "2026-12-30",
    "end": "2027-01-05",
    "added": "2026-12-24"
@@ -12976,9 +12726,7 @@
    "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html",
    "source": "AlloCiné",
    "price": "inconnu",
-   "seances": {
-    "2026-12-30": "VF 16h20"
-   },
+   "seances": {},
    "start": "2026-12-30",
    "end": "2027-01-05",
    "added": "2026-12-05"
@@ -13702,7 +13450,241 @@
    "start": "2026-12-30",
    "end": "2027-01-05",
    "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Les Cœurs affamés",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie de Nanni Moretti",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Comédie",
+   "seances": {
+    "2026-12-31": "VOST 12h, 16h40, 19h15"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-31"
+  },
+  {
+   "category": "cinema",
+   "title": "Les Filles d'Abraham",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Hanaël El Yousfi",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame",
+   "seances": {
+    "2026-12-31": "VF 12h, 14h, 21h15"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-31"
+  },
+  {
+   "category": "cinema",
+   "title": "The Last Pickpocket in New York",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Thriller de Noah Segan",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Thriller",
+   "seances": {
+    "2026-12-31": "VF 14h40, 18h40, 21h15"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-31"
+  },
+  {
+   "category": "cinema",
+   "title": "Changer l'eau des fleurs",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Jean-Pierre Jeunet",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame",
+   "seances": {
+    "2026-12-31": "VF 12h, 16h, 18h40"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-09"
+  },
+  {
+   "category": "cinema",
+   "title": "The Baltimorons - Noël à Baltimore",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie de Jay Duplass",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Comédie",
+   "seances": {
+    "2026-12-31": "VOST 12h, 16h30"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Paper Tiger",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Thriller de James Gray",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Thriller",
+   "seances": {
+    "2026-12-31": "VOST 12h05"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Dune : Troisième partie",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Science-fiction de Denis Villeneuve",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Science-fiction",
+   "seances": {
+    "2026-12-31": "VOST 13h50, 16h30, 20h30"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "Je vois des immeubles tomber comme la foudre",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Comédie dramatique de Clio Barnard",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Comédie dramatique",
+   "seances": {
+    "2026-12-31": "VOST 14h, 18h45"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-16"
+  },
+  {
+   "category": "cinema",
+   "title": "The Education Of Jane Cumming",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Sophie Heldman",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame",
+   "seances": {
+    "2026-12-31": "VOST 14h15"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-23"
+  },
+  {
+   "category": "cinema",
+   "title": "Wild Horse Nine",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Thriller de Martin McDonagh",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Thriller",
+   "seances": {
+    "2026-12-31": "VOST 16h10"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-11-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Edward aux mains d'argent",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame fantastique de Tim Burton",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame fantastique",
+   "seances": {
+    "2026-12-31": "VOST 18h30"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-28"
+  },
+  {
+   "category": "cinema",
+   "title": "Du fioul dans les artères",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Pierre Le Gall",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame",
+   "seances": {
+    "2026-12-31": "VF 20h45"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-03"
+  },
+  {
+   "category": "cinema",
+   "title": "Roma Elastica",
+   "venue": "Le Club",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "description": "Drame de Bertrand Mandico",
+   "url": "https://www.allocine.fr/seance/salle_gen_csalle=P0069.html",
+   "source": "AlloCiné",
+   "price": "inconnu",
+   "genre": "Drame",
+   "seances": {
+    "2026-12-31": "VOST 20h50"
+   },
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "added": "2026-12-23"
   }
  ],
- "cinema_maj": "2026-12-30T03:13:47Z"
+ "cinema_maj": "2026-12-31T08:48:49Z"
 }
