@@ -1,42 +1,42 @@
 {
-"updated": "2027-01-01T02:43:42Z",
+"updated": "2027-01-01T03:25:06Z",
 "jour": "2027-01-01",
 "avant": 911,
-"apres": 893,
+"apres": 902,
 "categories": [
 {
 "cat": "concert",
 "avant": 331,
-"apres": 331,
-"plus": 6,
-"moins": 6
+"apres": 333,
+"plus": 7,
+"moins": 5
 },
 {
 "cat": "spectacle",
 "avant": 264,
-"apres": 257,
-"plus": 2,
+"apres": 258,
+"plus": 3,
 "moins": 9
 },
 {
 "cat": "autre",
 "avant": 106,
-"apres": 98,
-"plus": 0,
+"apres": 100,
+"plus": 2,
 "moins": 8
 },
 {
 "cat": "sport",
 "avant": 86,
-"apres": 86,
-"plus": 0,
+"apres": 89,
+"plus": 3,
 "moins": 0
 },
 {
 "cat": "exposition",
 "avant": 25,
-"apres": 22,
-"plus": 0,
+"apres": 24,
+"plus": 2,
 "moins": 3
 },
 {
@@ -49,13 +49,24 @@
 {
 "cat": "cinema",
 "avant": 88,
-"apres": 88,
-"plus": 0,
-"moins": 0
+"apres": 87,
+"plus": 3,
+"moins": 4
 }
 ],
 "alerte": [],
 "ajouts": [
+{
+"category": "concert",
+"title": "Concert d'ouverture du Festival Stravinsky : Geister Duo",
+"start": "2027-01-03",
+"time": "17h",
+"venue": "L'Arrosoir",
+"town": "Voreppe",
+"genre": "Classique",
+"price": "Entrée libre (au chapeau)",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-douverture-du-festival-stravinsky/"
+},
 {
 "category": "concert",
 "title": "Christian Mille & Pascal Perrier",
@@ -118,6 +129,16 @@
 },
 {
 "category": "spectacle",
+"title": "Soirée stand-up au Perchoir",
+"start": "2027-02-12",
+"time": "20h",
+"venue": "Au Perchoir",
+"town": "Crolles",
+"genre": "Humour",
+"url": "https://www.eventbrite.com/e/soiree-standup-12-fevrier-tickets-2008141622651"
+},
+{
+"category": "spectacle",
 "title": "Mortellement Con",
 "start": "2027-04-02",
 "end": "2027-04-04",
@@ -138,20 +159,110 @@
 "genre": "Humour",
 "price": "à partir de 24,20 €",
 "url": "https://www.jds.fr/grenoble/spectacles/humour/l-effet-barnum-theatre-en-rond-sassenage-1625273_A"
+},
+{
+"category": "autre",
+"title": "Visite guidée du Musée de la Révolution française",
+"start": "2027-01-03",
+"end": "2027-04-04",
+"time": "15h",
+"venue": "Domaine de Vizille",
+"town": "Vizille",
+"genre": "Visite",
+"price": "Gratuit",
+"url": "https://www.jds.fr/grenoble/activite-experience/visites/visite-guidee-gratuite-du-musee-de-la-revolution-francaise-a-vizille-1915247_A"
+},
+{
+"category": "autre",
+"title": "Rencontre d'échecs",
+"start": "2027-01-13",
+"time": "19h",
+"venue": "Le Chat Qui Dort",
+"town": "Grenoble",
+"genre": "Jeux",
+"url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-le-chat-qui-dort-tickets-2008251709925"
+},
+{
+"category": "sport",
+"title": "GEM Courir",
+"start": "2027-04-03",
+"venue": "Parc Paul-Mistral",
+"town": "Grenoble",
+"genre": "Course à pied",
+"url": "https://runrun.fr/runs/gem-courir-2027"
+},
+{
+"category": "sport",
+"title": "L'Ismérusienne",
+"start": "2027-04-03",
+"venue": "Saint-Ismier",
+"town": "Saint-Ismier",
+"genre": "Trail",
+"url": "https://trainetic.io/calendrier-courses/isere/"
+},
+{
+"category": "sport",
+"title": "Les 24 Heures de l'Isère",
+"start": "2027-04-03",
+"venue": "Tullins",
+"town": "Tullins",
+"genre": "Course à pied",
+"url": "https://trainetic.io/calendrier-courses/isere/"
+},
+{
+"category": "exposition",
+"title": "Exposition Sonia La Greca",
+"start": "2027-01-05",
+"end": "2027-01-30",
+"time": "17h-23h",
+"venue": "Bar La Platine",
+"town": "Voiron",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-sonia-la-greca/"
+},
+{
+"category": "exposition",
+"title": "Dessin en tous sens",
+"start": "2027-01-06",
+"end": "2027-02-06",
+"time": "mer.-sam. 14h30-18h30",
+"venue": "Galerie Place à l'art",
+"town": "Voiron",
+"price": "Gratuit",
+"url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/exposition-dessin-en-tous-sens/"
+},
+{
+"category": "cinema",
+"title": "Avis de tempête",
+"start": "2027-01-01",
+"end": "2027-01-05",
+"venue": "PASSr'L Le Mail",
+"town": "Voiron",
+"genre": "Comédie",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
+},
+{
+"category": "cinema",
+"title": "Changer l'eau des fleurs",
+"start": "2027-01-01",
+"end": "2027-01-05",
+"venue": "PASSr'L Le Mail",
+"town": "Voiron",
+"genre": "Drame",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
+},
+{
+"category": "cinema",
+"title": "Mariage au goût d'orange",
+"start": "2027-01-01",
+"end": "2027-01-05",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Comédie dramatique",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
 }
 ],
 "retires": [
-{
-"category": "concert",
-"title": "Marine",
-"start": "2027-11-20",
-"time": "20h",
-"venue": "Summum",
-"town": "Grenoble",
-"genre": "Pop",
-"price": "45 à 65 €",
-"url": "https://www.summum-grenoble.com/evenements/marine/"
-},
 {
 "category": "spectacle",
 "title": "Cyrano de Bergerac - La comédie musicale",
@@ -171,6 +282,46 @@
 "town": "Grenoble",
 "genre": "Danse",
 "url": "https://www.fest.fr/don-quichotte---cie-pietragalla-derouault---tournee-2396142.html"
+},
+{
+"category": "cinema",
+"title": "Hunger Games : Lever de soleil sur la moisson",
+"start": "2026-12-29",
+"end": "2027-01-05",
+"venue": "PASSr'L Le Mail",
+"town": "Voiron",
+"genre": "Action",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
+},
+{
+"category": "cinema",
+"title": "I Play Rocky",
+"start": "2026-12-29",
+"end": "2027-01-05",
+"venue": "PASSr'L Le Mail",
+"town": "Voiron",
+"genre": "Biopic",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P3850.html"
+},
+{
+"category": "cinema",
+"title": "Billie, à la croisée des mondes",
+"start": "2026-12-30",
+"end": "2027-01-05",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
+},
+{
+"category": "cinema",
+"title": "Le Noël d'Ernest et Célestine",
+"start": "2026-12-30",
+"end": "2027-01-05",
+"venue": "PASSr'L Les Écrans",
+"town": "Voiron",
+"genre": "Animation",
+"url": "https://www.allocine.fr/seance/salle_gen_csalle=P0540.html"
 }
 ],
 "passes": [
@@ -407,32 +558,36 @@
 "url": "https://www.alpes-isere.com/sit/exposition-le-reve-blanc-lepopee-des-sports-dhiver-dans-les-alpes-6702664/"
 }
 ],
-"fusions": [],
+"fusions": [
+"2027-03-07 · « Run and Bike de Pontcharra » (Trainetic) fusionné avec « Run and Bike de Pontcharra » (Pontcharra)",
+"2027-02-11 · « Carton Comedy Club au Bazar » (Eventbrite) fusionné avec « Carton Comedy Club » (BAZAR Bistroclub)"
+],
 "notes": [
-"Première version : la suite des lectures arrive dans la matinée."
+"Summum : Cyrano de Bergerac (13/03) et Don Quichotte (25/03) sont retirés, car ils ne sont pas au programme officiel du Summum. Don Quichotte est encore annoncé par d'autres sites. Marine (20/11) est gardée : sa page officielle confirme le report à cette date.",
+"Cinéma : seuls les deux PASSr'L de Voiron ont leurs horaires du jour. Les films des autres salles restent affichés sans horaire."
 ],
 "doublons_main": [],
 "doublons_possibles": [],
 "synchro": {
 "debut": "2027-01-01T03:37:53+01:00",
-"fin": "2027-01-01T02:44:07.239237+00:00",
-"duree_min": 6,
-"pages_lues": 103,
-"refus": 12,
+"fin": "2027-01-01T03:25:06.979696+00:00",
+"duree_min": 47,
+"pages_lues": 168,
+"refus": 23,
 "refus_par_cause": [
 {
 "cause": "limite de lecture",
-"essais": 11
+"essais": 21
 },
 {
 "cause": "site bloqué ou en erreur",
-"essais": 1
+"essais": 2
 }
 ],
 "pages_par_type": [
 {
 "type": "salles",
-"pages": 40
+"pages": 43
 },
 {
 "type": "agendas concerts",
@@ -444,67 +599,79 @@
 },
 {
 "type": "fest.fr",
-"pages": 5
+"pages": 10
 },
 {
 "type": "JDS",
-"pages": 20
+"pages": 24
 },
 {
 "type": "activités",
-"pages": 3
+"pages": 13
 },
 {
 "type": "Voironnais",
-"pages": 9
+"pages": 12
 },
 {
 "type": "sport",
-"pages": 3
+"pages": 10
+},
+{
+"type": "cinéma",
+"pages": 9
 },
 {
 "type": "fiches",
-"pages": 9
+"pages": 33
 }
 ],
 "quota": {
 "atteint": true,
 "heure": "2027-01-01T03:43:00+01:00",
 "publication_partielle": "2027-01-01T03:44:07+01:00",
-"relues": [],
+"reprise": "2027-01-01T03:52:00+01:00",
+"attente_min": 9,
+"relues": [
+"Office de tourisme du Pays voironnais",
+"sport (matchs et courses)",
+"activités et expositions",
+"fiches des spectacles",
+"cinémas"
+],
 "non_lues": [
 "La Vence Scène (le site refuse la lecture)",
-"cinémas (lecture en cours)",
-"sport, activités et Voironnais (lecture en cours)"
+"le site du Café des Arts (ne répondait pas)",
+"horaires du jour de 6 cinémas sur 8 (pages pas encore à jour cette nuit)"
 ],
 "complete": false
 }
 },
 "cout_api": {
-"pages_lues": 103,
+"pages_lues": 168,
 "maj_par_mois": 4.33,
 "modeles": [
 {
 "modele": "Haiku",
 "note": "conseillé",
-"par_maj": 0.33,
-"par_mois": 1.44
+"par_maj": 0.54,
+"par_mois": 2.35
 },
 {
 "modele": "Sonnet",
 "note": "plus fort",
-"par_maj": 4.11,
-"par_mois": 17.81
+"par_maj": 6.71,
+"par_mois": 29.04
 },
 {
 "modele": "Opus",
 "note": "le plus fort",
-"par_maj": 8.22,
-"par_mois": 35.61
+"par_maj": 13.41,
+"par_mois": 58.08
 }
 ],
-"prudence_haiku_mois": 2.88,
-"kit_tel_quel_haiku_maj": 3.92,
+"prudence_haiku_mois": 4.7,
+"kit_tel_quel_haiku_maj": 6.39,
 "base": "règle de trois sur le test complet du 05/12/2026 14h56 (263 pages lues), estimation sans vraie clé"
 }
 }
