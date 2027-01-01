@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:13:47Z",
+ "updated": "2027-01-01T02:43:42Z",
  "events": [
   {
    "category": "exposition",
@@ -10,36 +10,6 @@
    "town": "Grenoble",
    "description": "La dynastie d'ébénistes grenoblois Hache face à la création contemporaine.",
    "url": "https://www.alpes-isere.com/sit/exposition-de-tous-bois-ebenistes-hache-creation-contemporaine-7807427/",
-   "distance_km": 0,
-   "price": "Gratuit",
-   "time": "mar.-dim. 10h-18h",
-   "added": "2026-11-28",
-   "source": "Alpes Isère Tourisme"
-  },
-  {
-   "category": "exposition",
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "title": "Alpins, 7000 ans d'histoires",
-   "venue": "Musée dauphinois",
-   "town": "Grenoble",
-   "description": "Exposition de référence sur les populations alpines, pensée aussi pour le jeune public.",
-   "url": "https://www.alpes-isere.com/sit/exposition-alpins-7000-ans-dhistoires-6683126/",
-   "distance_km": 0,
-   "price": "Gratuit",
-   "time": "mar.-dim. 10h-18h",
-   "added": "2026-11-28",
-   "source": "Alpes Isère Tourisme"
-  },
-  {
-   "category": "exposition",
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "title": "Le rêve blanc, l'épopée des sports d'hiver dans les Alpes",
-   "venue": "Musée dauphinois",
-   "town": "Grenoble",
-   "description": "L'histoire des sports d'hiver dans les Alpes.",
-   "url": "https://www.alpes-isere.com/sit/exposition-le-reve-blanc-lepopee-des-sports-dhiver-dans-les-alpes-6702664/",
    "distance_km": 0,
    "price": "Gratuit",
    "time": "mar.-dim. 10h-18h",
@@ -200,77 +170,6 @@
    "price": "inconnu",
    "url": "https://www.alti-mag.com/alti-actus/les-marches-de-noel-en-isere",
    "source": "Alti Mag",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-31",
-   "title": "Les cons, c'est les autres",
-   "venue": "Le Prisme",
-   "town": "Seyssins",
-   "description": "Comédie pour le réveillon.",
-   "url": "https://www.fest.fr/les-cons-c-est-les-autres-2465957.html",
-   "distance_km": 5,
-   "time": "20h45",
-   "price": "34,90 €",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-31",
-   "title": "Le Titi fait son réveillon !",
-   "venue": "Titi Twister",
-   "town": "Le Fontanil-Cornillon",
-   "distance_km": 8,
-   "description": "Réveillon pop, rock, funk et disco.",
-   "price": "inconnu",
-   "url": "https://www.titi-twister.fr/evenement/reveillon-nouvel-an-titi-twister-concert-hedfone/",
-   "source": "Titi Twister",
-   "genre": "Funk",
-   "time": "20h",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-31",
-   "title": "Les Langages de l'amour",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "time": "21h, 22h30",
-   "description": "Comédie de quiproquos sur les cinq langages de l'amour, soirée du réveillon.",
-   "price": "19 €",
-   "url": "https://www.fnacspectacles.com/en/event/les-langages-de-lamour-comedie-de-grenoble-comedie-de-grenoble-22038464/",
-   "source": "Fnac Spectacles",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-31",
-   "title": "Lendemain de soirée",
-   "venue": "Le Prisme",
-   "town": "Seyssins",
-   "distance_km": 5,
-   "time": "18h30",
-   "description": "Comédie survoltée : deux amnésiques tentent de fuir un appartement avec un invité dangereux.",
-   "price": "dès 34,90 €",
-   "url": "https://www.fnacspectacles.com/en/event/lendemain-de-soiree-tournee-le-prisme-seyssins-21617965/",
-   "source": "Fnac Spectacles",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-31",
-   "title": "Aliento & DJ Mahi Mahi",
-   "venue": "Rockypop",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "price": "Gratuit",
-   "url": "https://shotgun.live/en/events/alientoetdjmahimahi-rockypop-grenoble",
-   "source": "Shotgun",
-   "description": "Soirée du Nouvel An gratuite au Rockypop.",
-   "time": "19h",
-   "genre": "Électro",
    "added": "2026-11-28"
   },
   {
@@ -3517,25 +3416,10 @@
    "distance_km": 0,
    "time": "20h",
    "genre": "Rock",
-   "description": "Complet selon la salle. Programme officiel de La Belle Électrique.",
+   "description": "Complet selon la salle. Programme officiel de La Belle Électrique. Avec Supreme Nightclub.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/skip-the-use",
    "source": "La Belle Électrique",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2027-03-13",
-   "title": "Cyrano de Bergerac - La comédie musicale",
-   "venue": "Summum",
-   "town": "Grenoble",
-   "distance_km": 1,
-   "time": "20h30",
-   "genre": "Comédie musicale",
-   "description": "Comédie musicale inspirée de Cyrano de Bergerac.",
-   "price": "inconnu",
-   "url": "https://www.fest.fr/cyrano-de-bergerac---la-comedie-musicale-2662033.html",
-   "source": "Fest.fr",
    "added": "2026-11-28"
   },
   {
@@ -4023,7 +3907,7 @@
    "distance_km": 0,
    "time": "20h",
    "genre": "Électro",
-   "description": "Complet selon la salle. Programme officiel de La Belle Électrique.",
+   "description": "Complet selon la salle. Programme officiel de La Belle Électrique. Avec Cécile Lacharme.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/thylacine-2026-2",
    "source": "La Belle Électrique",
@@ -4038,7 +3922,7 @@
    "distance_km": 0,
    "time": "20h",
    "genre": "Électro",
-   "description": "Complet selon la salle. Programme officiel de La Belle Électrique.",
+   "description": "Complet selon la salle. Programme officiel de La Belle Électrique. Avec Cécile Lacharme.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/thylacine-2026",
    "source": "La Belle Électrique",
@@ -4163,21 +4047,6 @@
   {
    "category": "spectacle",
    "start": "2027-03-25",
-   "title": "Don Quichotte - Cie Pietragalla-Derouault (tournée)",
-   "venue": "Summum",
-   "town": "Grenoble",
-   "distance_km": 1,
-   "time": "20h30",
-   "genre": "Danse",
-   "description": "Création chorégraphique de Pietragalla et Derouault. Complet.",
-   "price": "inconnu",
-   "url": "https://www.fest.fr/don-quichotte---cie-pietragalla-derouault---tournee-2396142.html",
-   "source": "Fest.fr",
-   "added": "2026-11-28"
-  },
-  {
-   "category": "spectacle",
-   "start": "2027-03-25",
    "time": "20h",
    "title": "Les Fo'Plafonds",
    "venue": "Le Grand Angle",
@@ -4198,7 +4067,7 @@
    "distance_km": 0,
    "time": "20h",
    "genre": "Pop",
-   "description": "Programme officiel de La Belle Électrique.",
+   "description": "Programme officiel de La Belle Électrique. Avec Elliott Armen.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/rover",
    "source": "La Belle Électrique",
@@ -4972,7 +4841,7 @@
    "distance_km": 1,
    "time": "20h",
    "genre": "Pop",
-   "description": "Concert de Juste Shani.",
+   "description": "Concert de Juste Shani. Avec Mona Guba.",
    "price": "inconnu",
    "url": "https://www.la-belle-electrique.com/fr/agenda/juste-shani",
    "source": "La Belle Électrique",
@@ -6160,21 +6029,6 @@
   },
   {
    "category": "concert",
-   "start": "2027-11-20",
-   "title": "Marine",
-   "venue": "Summum",
-   "town": "Grenoble",
-   "description": "Pop française.",
-   "url": "https://www.summum-grenoble.com/evenements/marine/",
-   "distance_km": 0,
-   "price": "45 à 65 €",
-   "genre": "Pop",
-   "time": "20h",
-   "added": "2026-11-28",
-   "source": "Summum"
-  },
-  {
-   "category": "concert",
    "start": "2027-11-26",
    "title": "Les Années 80 : la tournée",
    "venue": "Summum",
@@ -6909,20 +6763,6 @@
    "added": "2026-12-05"
   },
   {
-   "category": "exposition",
-   "start": "2026-07-27",
-   "end": "2026-12-31",
-   "title": "De la Terre à l'Univers + salle immersive",
-   "venue": "Cosmocité",
-   "town": "Le Pont-de-Claix",
-   "distance_km": 8,
-   "description": "Exposition sur l'astronomie avec salle immersive.",
-   "price": "inconnu",
-   "url": "https://www.echosciences-grenoble.fr/evenements/expo-de-la-terre-a-l-univers-salle-immersive",
-   "source": "Echosciences Grenoble",
-   "added": "2026-12-05"
-  },
-  {
    "category": "autre",
    "start": "2026-07-27",
    "end": "2027-01-02",
@@ -7487,34 +7327,6 @@
    "added": "2026-12-05"
   },
   {
-   "category": "autre",
-   "start": "2026-12-31",
-   "title": "Feux d'artifice du Nouvel An à Chamrousse",
-   "town": "Chamrousse",
-   "distance_km": 30,
-   "description": "Soirée du réveillon et feu d'artifice du Nouvel An à Chamrousse.",
-   "url": "https://www.evous.fr/grenoble/feu-artifice-nouvel-an/#20550",
-   "time": "15h",
-   "price": "inconnu",
-   "source": "Evous",
-   "added": "2026-12-05"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "title": "Noël part en vrille",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "description": "Comédie loufoque et barrée autour d'un Noël qui dérape, en café-théâtre.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/noel-part-en-vrille-7836622/",
-   "price": "14 à 20 €",
-   "source": "Grenoble Tourisme",
-   "time": "20h00",
-   "added": "2026-12-05"
-  },
-  {
    "category": "sport",
    "start": "2027-02-13",
    "title": "Coupe AuRA de skijoring, manche 3",
@@ -7720,38 +7532,6 @@
     "2027-06-13": "19h30"
    },
    "time": "19h30"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "title": "1h pour comprendre son ado",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "description": "Comédie sur les relations parents-adolescents.",
-   "url": "https://www.jds.fr/grenoble/spectacles/humour/1h-pour-comprendre-son-ado-comedie-de-grenoble-1479098_A",
-   "distance_km": 0,
-   "price": "à partir de 19 €",
-   "source": "JDS",
-   "added": "2026-12-06",
-   "dates": {
-    "2026-12-30": "18h"
-   },
-   "time": "18h"
-  },
-  {
-   "category": "spectacle",
-   "start": "2026-12-31",
-   "title": "Je préfère qu'on reste amis",
-   "venue": "Comédie de Grenoble",
-   "town": "Grenoble",
-   "description": "Comédie sur l'amitié et l'amour, en tournée.",
-   "url": "https://www.jds.fr/grenoble/spectacles/humour/je-prefere-qu-on-reste-amis-tournee-1650146_A",
-   "time": "18h et 19h30",
-   "distance_km": 0,
-   "price": "inconnu",
-   "source": "JDS",
-   "added": "2026-12-06"
   },
   {
    "category": "spectacle",
@@ -8545,34 +8325,6 @@
    "description": "Film de planétarium de 27 min sur les sondes Voyager, dès 12 ans, précédé d'une découverte du ciel.",
    "url": "https://www.echosciences-grenoble.fr/evenements/voyager-le-voyage-sans-fin-film-de-planetarium-a-cosmocite",
    "source": "Echosciences Grenoble",
-   "added": "2026-12-07"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-31",
-   "title": "Réveillon de la Saint-Sylvestre au Zebra",
-   "venue": "Le Zèbra",
-   "town": "Sassenage",
-   "distance_km": 7,
-   "price": "149 à 170 €",
-   "description": "Dîner-spectacle du Nouvel An : cocktail, dîner, revue cabaret puis piste de danse avec DJ.",
-   "url": "https://allevents.in/grenoble/literary-art",
-   "source": "allevents.in",
-   "added": "2026-12-07",
-   "time": "inconnu"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-31",
-   "title": "Réveillon de la Saint-Sylvestre aux Arcades",
-   "venue": "Brasserie Les Arcades",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "time": "19h",
-   "price": "135 à 155 €",
-   "description": "Dîner-spectacle cabaret Belle Époque à bord de l'« Express 26/26 », avec un chef chanteur.",
-   "url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/reveillon-de-la-saint-sylvestre-les-arcades-5685203/",
-   "source": "Grenoble Tourisme",
    "added": "2026-12-07"
   },
   {
@@ -9899,20 +9651,6 @@
    "time": "9h30"
   },
   {
-   "category": "autre",
-   "start": "2026-12-31",
-   "title": "Réveillon de la Saint-Sylvestre 2026 au Grimaldi Danse Club",
-   "venue": "Grimaldi Danse Club",
-   "town": "Sassenage",
-   "description": "Soirée du Nouvel An dansante avec musique live du Snoop Rocky Band.",
-   "url": "https://allevents.in/grenoble/literary-art",
-   "time": "inconnu",
-   "distance_km": 6,
-   "price": "inconnu",
-   "source": "allevents.in",
-   "added": "2026-12-18"
-  },
-  {
    "category": "spectacle",
    "start": "2027-03-18",
    "title": "Nelvar, le royaume sans peuple",
@@ -10503,21 +10241,6 @@
    "added": "2026-12-20"
   },
   {
-   "category": "concert",
-   "start": "2026-12-31",
-   "title": "Before Réveillon surprise : Rock & plus",
-   "venue": "Barbarins Fourchus (19 rue des Arts-et-Métiers)",
-   "town": "Grenoble",
-   "description": "Soirée rock avant le réveillon proposée par l'association Barbarins Fourchus.",
-   "url": "https://barbarins.com/before-reveillon/",
-   "time": "20h",
-   "distance_km": 0,
-   "price": "25 €",
-   "source": "AllEvents",
-   "genre": "Rock",
-   "added": "2026-12-20"
-  },
-  {
    "category": "autre",
    "start": "2027-01-08",
    "title": "Visite flash : Drowning World, Gideon Mendel",
@@ -10635,21 +10358,6 @@
    "price": "inconnu",
    "url": "https://trainetic.io/courses/trail-des-grenouilles-valencogne",
    "source": "Trainetic",
-   "added": "2026-12-22"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-31",
-   "time": "20h",
-   "title": "Nouvel An avec Rockypop",
-   "venue": "Rockypop",
-   "town": "Grenoble",
-   "distance_km": 0,
-   "genre": "Soirée",
-   "description": "Soirée du Nouvel An au Rockypop.",
-   "price": "Gratuit",
-   "url": "https://shotgun.live/en/events/nouvel-an-avec-rockypop-rocky-pop-grenoble",
-   "source": "Shotgun",
    "added": "2026-12-22"
   },
   {
@@ -10787,21 +10495,6 @@
    "url": "https://www.eventbrite.com/e/atelier-decriture-de-lattrape-mots-jeudi-14-janvier-18h30-salle-des-fete-tickets-2006669489461",
    "source": "Eventbrite",
    "price": "inconnu",
-   "added": "2026-12-22"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-30",
-   "time": "19h",
-   "title": "Rencontre d'échecs",
-   "venue": "Le Chat Qui Dort",
-   "genre": "Jeux",
-   "description": "Rencontre d'échecs ouverte aux joueurs.",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-grenoble-le-chat-qui-dort-tickets-2007034598512",
-   "source": "Eventbrite",
-   "price": "inconnu",
-   "distance_km": 0,
-   "town": "Grenoble",
    "added": "2026-12-22"
   },
   {
@@ -11706,21 +11399,6 @@
    "added": "2026-12-26"
   },
   {
-   "category": "concert",
-   "start": "2026-12-30",
-   "title": "Moudjik",
-   "venue": "Bar La Platine",
-   "town": "Voiron",
-   "distance_km": 22,
-   "description": "Collectif de Vinay : fusion et groove, entre musiques du monde, hip-hop, acoustique et électronique.",
-   "url": "https://en.tourisme.paysvoironnais.com/fete-manifestation/concert-moudjik/",
-   "source": "Office de tourisme du Pays voironnais",
-   "price": "Gratuit (participation libre)",
-   "time": "19h30",
-   "genre": "Fusion",
-   "added": "2026-12-26"
-  },
-  {
    "category": "autre",
    "start": "2027-01-30",
    "title": "Visite guidée de l'exposition « Peindre est une musique »",
@@ -11779,21 +11457,6 @@
    "time": "19h30",
    "genre": "Rap / Électro",
    "added": "2026-12-26"
-  },
-  {
-   "category": "concert",
-   "start": "2026-12-31",
-   "title": "New Year au Drak-Art",
-   "venue": "Drak-Art",
-   "town": "Grenoble",
-   "description": "Nuit techno, acid et hardbounce avec Cookie Maya, Voushna, Lumi et Bassloutre. Dès 18 ans.",
-   "url": "https://allevents.in/grenoble/new-year/200031386236356",
-   "time": "22h",
-   "distance_km": 0,
-   "price": "14,59 € en prévente, 15 € sur place",
-   "source": "AllEvents",
-   "added": "2026-12-28",
-   "genre": "Techno"
   },
   {
    "category": "concert",
@@ -11856,34 +11519,6 @@
    "added": "2026-12-28"
   },
   {
-   "category": "spectacle",
-   "start": "2026-12-31",
-   "title": "The Band from New York",
-   "venue": "La Basse Cour",
-   "town": "Grenoble",
-   "description": "Duo burlesque musical : imitations d'Elvis, Brel ou Cloclo au piano. Une coupe offerte avant le spectacle.",
-   "url": "https://allevents.in/grenoble/soir%C3%89e-du-nouvel-an-the-band-from-new-york/200031354246238",
-   "time": "19h et 22h",
-   "distance_km": 0,
-   "price": "34 € (19h), 44 € (22h)",
-   "source": "AllEvents",
-   "added": "2026-12-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-31",
-   "title": "Soirée salsa, bachata et kizomba du 31 décembre",
-   "venue": "10 rue Ampère",
-   "town": "Grenoble",
-   "description": "Buffet partagé puis soirée dansante avec DJ Foudil et DJ Juan (Salsa Grenoble). Inscription obligatoire.",
-   "url": "https://allevents.in/grenoble/soir%C3%89e-du-31-d%C3%89cembre-salsa-bachata-and-kizomba-avec-dj-foudil-and-dj-juan/200031264495710",
-   "time": "19h30",
-   "distance_km": 0,
-   "price": "5 €",
-   "source": "AllEvents",
-   "added": "2026-12-28"
-  },
-  {
    "category": "autre",
    "start": "2027-01-21",
    "title": "Montagne en Scène : films de montagne",
@@ -11937,20 +11572,6 @@
    "distance_km": 0,
    "price": "inconnu",
    "source": "Eventbrite",
-   "added": "2026-12-28"
-  },
-  {
-   "category": "autre",
-   "start": "2026-12-30",
-   "title": "Visite guidée : 2000 ans d'histoire au cœur du centre historique",
-   "venue": "Centre historique",
-   "town": "Grenoble",
-   "description": "Promenade guidée dans le centre ancien : fontaines, ruelles, cours et personnages.",
-   "url": "https://www.jds.fr/grenoble/activite-experience/visites/visite-guidee-a-grenoble-2000-ans-d-histoire-au-c-ur-du-centre-historique-1910538_A",
-   "time": "14h30",
-   "distance_km": 0,
-   "price": "dès 6 €",
-   "source": "JDS",
    "added": "2026-12-28"
   },
   {
@@ -13462,9 +13083,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-31": "VOST 12h, 16h40, 19h15"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-31"
@@ -13480,9 +13099,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-31": "VF 12h, 14h, 21h15"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-31"
@@ -13498,9 +13115,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-31": "VF 14h40, 18h40, 21h15"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-31"
@@ -13516,9 +13131,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-31": "VF 12h, 16h, 18h40"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-09"
@@ -13534,9 +13147,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie",
-   "seances": {
-    "2026-12-31": "VOST 12h, 16h30"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-23"
@@ -13552,9 +13163,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-31": "VOST 12h05"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-11-28"
@@ -13570,9 +13179,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Science-fiction",
-   "seances": {
-    "2026-12-31": "VOST 13h50, 16h30, 20h30"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-16"
@@ -13588,9 +13195,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Comédie dramatique",
-   "seances": {
-    "2026-12-31": "VOST 14h, 18h45"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-16"
@@ -13606,9 +13211,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-31": "VOST 14h15"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-23"
@@ -13624,9 +13227,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Thriller",
-   "seances": {
-    "2026-12-31": "VOST 16h10"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-11-28"
@@ -13642,9 +13243,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame fantastique",
-   "seances": {
-    "2026-12-31": "VOST 18h30"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-28"
@@ -13660,9 +13259,7 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-31": "VF 20h45"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-03"
@@ -13678,12 +13275,136 @@
    "source": "AlloCiné",
    "price": "inconnu",
    "genre": "Drame",
-   "seances": {
-    "2026-12-31": "VOST 20h50"
-   },
+   "seances": {},
    "start": "2026-12-31",
    "end": "2027-01-05",
    "added": "2026-12-23"
+  },
+  {
+   "category": "concert",
+   "start": "2027-01-22",
+   "time": "20h30",
+   "title": "Christian Mille & Pascal Perrier",
+   "venue": "Café des Arts",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "price": "inconnu",
+   "description": "Christian Mille et Pascal Perrier en concert, annoncé par l'agenda Jazz Rhône-Alpes.",
+   "url": "https://www.jazz-rhone-alpes.com/events/christian-mille-pascal-perrier/",
+   "source": "Jazz Rhône-Alpes",
+   "genre": "Jazz",
+   "added": "2027-01-01"
+  },
+  {
+   "category": "concert",
+   "start": "2027-03-12",
+   "time": "20h30",
+   "title": "Olga Amelchenko (Voiron Jazz Festival)",
+   "venue": "Salle des fêtes",
+   "town": "Voiron",
+   "distance_km": 22,
+   "price": "inconnu",
+   "description": "Concert du Voiron Jazz Festival.",
+   "url": "https://www.jazz-rhone-alpes.com/events/olga-amelchenko/",
+   "source": "Jazz Rhône-Alpes",
+   "genre": "Jazz",
+   "added": "2027-01-01"
+  },
+  {
+   "category": "concert",
+   "start": "2027-03-13",
+   "time": "20h30",
+   "title": "Soba / Mountain Men (Voiron Jazz Festival)",
+   "venue": "Salle des fêtes",
+   "town": "Voiron",
+   "distance_km": 22,
+   "price": "inconnu",
+   "description": "Soirée en deux groupes du Voiron Jazz Festival.",
+   "url": "https://www.jazz-rhone-alpes.com/events/soba-mountain-men/",
+   "source": "Jazz Rhône-Alpes",
+   "genre": "Jazz",
+   "added": "2027-01-01"
+  },
+  {
+   "category": "concert",
+   "start": "2027-03-16",
+   "time": "20h30",
+   "title": "Bulb / Freshtet & Telep (Voiron Jazz Festival)",
+   "venue": "Salle des fêtes",
+   "town": "Voiron",
+   "distance_km": 22,
+   "price": "inconnu",
+   "description": "Soirée partagée du Voiron Jazz Festival.",
+   "url": "https://www.jazz-rhone-alpes.com/events/bulb-freshtet-telep/",
+   "source": "Jazz Rhône-Alpes",
+   "genre": "Jazz",
+   "added": "2027-01-01"
+  },
+  {
+   "category": "concert",
+   "start": "2027-03-17",
+   "time": "20h30",
+   "title": "Melotronic / Sébastien Blanchon aka N'zeng (Voiron Jazz Festival)",
+   "venue": "Salle des fêtes",
+   "town": "Voiron",
+   "distance_km": 22,
+   "price": "inconnu",
+   "description": "Soirée partagée du Voiron Jazz Festival.",
+   "url": "https://www.jazz-rhone-alpes.com/events/melotronic-sebastien-blanchon-aka-nzeng/",
+   "source": "Jazz Rhône-Alpes",
+   "genre": "Jazz",
+   "added": "2027-01-01"
+  },
+  {
+   "category": "concert",
+   "start": "2027-03-18",
+   "time": "20h30",
+   "title": "MNBig Band (Voiron Jazz Festival)",
+   "venue": "Salle des fêtes",
+   "town": "Voiron",
+   "distance_km": 22,
+   "price": "inconnu",
+   "description": "Concert du Voiron Jazz Festival.",
+   "url": "https://www.jazz-rhone-alpes.com/events/mnbig-band/",
+   "source": "Jazz Rhône-Alpes",
+   "genre": "Jazz",
+   "added": "2027-01-01"
+  },
+  {
+   "category": "spectacle",
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "dates": {
+    "2027-04-02": "21h",
+    "2027-04-03": "19h et 21h",
+    "2027-04-04": "17h"
+   },
+   "time": "21h",
+   "title": "Mortellement Con",
+   "venue": "Comédie de Grenoble",
+   "town": "Grenoble",
+   "distance_km": 0,
+   "price": "à partir de 19 €",
+   "description": "La Mort coache un raté pour que sa disparition touche au moins une personne.",
+   "url": "https://www.jds.fr/grenoble/spectacles/humour/mortellement-con-1741068_A",
+   "source": "JDS",
+   "genre": "Comédie",
+   "added": "2027-01-01"
+  },
+  {
+   "category": "spectacle",
+   "start": "2027-04-03",
+   "time": "20h30",
+   "title": "L'Effet Barnum",
+   "venue": "Théâtre en Rond",
+   "town": "Sassenage",
+   "distance_km": 6,
+   "price": "à partir de 24,20 €",
+   "description": "Spectacle dont le titre évoque l'effet Barnum, ce biais qui nous fait croire aux portraits vagues.",
+   "url": "https://www.jds.fr/grenoble/spectacles/humour/l-effet-barnum-theatre-en-rond-sassenage-1625273_A",
+   "source": "JDS",
+   "genre": "Humour",
+   "added": "2027-01-01"
   }
  ],
  "cinema_maj": "2026-12-31T08:48:49Z"
