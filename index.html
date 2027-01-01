@@ -551,7 +551,7 @@ input,select,textarea,button,details,dialog{color-scheme:light}
       <section class="fam">
         <h3 class="fam-t">📚 Sources lues à chaque mise à jour</h3>
         <ul>
-          <li><b>Salles</b> : La Belle Électrique, L'Ampérage, Summum (site officiel), MC2, Le Ciel, Titi Twister, Le Prunier Sauvage, L'Ilyade, Hexagone, L'Heure Bleue, Café des Arts, Austra Rocks, La Source, Le Prisme, Le Grand Angle, Comédie de Grenoble, <b>Jazz Club de Grenoble</b> (salle Stendhal, toute la saison, ajouté le 6 déc.)…</li>
+          <li><b>Salles</b> : La Belle Électrique, L'Ampérage, Summum (site officiel), MC2, Le Ciel, Titi Twister, Le Prunier Sauvage, L'Ilyade, Hexagone, L'Heure Bleue, Café des Arts, Austra Rocks, La Source, Le Prisme, Le Grand Angle, Comédie de Grenoble, <b>La Vence Scène</b> (Saint-Égrève, billetterie et plaquette, ajoutée le 1er janv.), <b>Jazz Club de Grenoble</b> (salle Stendhal, toute la saison, ajouté le 6 déc.)…</li>
           <li><b>Cinéma</b> : AlloCiné (Méliès, Le Club, La Nef, Pathé Grenoble et Échirolles, Espace Aragon, les 2 cinémas de Voiron <b>PASSr'L Les Écrans</b> et <b>PASSr'L Le Mail</b> (ajoutés le 5 déc.), et le <b>Mégarama Neyrpic</b> à Saint-Martin-d'Hères, ajouté le 5 déc. : ouverture annoncée en février 2027, ses films apparaîtront dès les premières séances).</li>
           <li><b>Offices de tourisme</b> : DATAtourisme (Vercors, Chartreuse, Matheysine, Grésivaudan…) et l'<b>Office de tourisme du Pays voironnais</b> (Voiron, Voreppe, Moirans, Tullins, lac de Paladru…), ajouté le 5 déc.</li>
           <li><b>Agendas</b> : Grenoble Alpes Métropole, Alpes Isère Tourisme, Fest.fr (dont Voiron), JDS, eVous, Alti-Mag, Brocabrac, Jazz Rhône-Alpes.</li>
@@ -665,6 +665,7 @@ const VENUE_SITE = [
   [/^la rampe/i, "http://www.larampe-echirolles.fr"],
   [/^l'atrium/i, "http://www.fontanil.fr"],
   [/grand angle/i, "https://www.le-grand-angle.fr/"],
+  [/vence sc[èe]ne/i, "https://lavencescene.saint-egreve.fr/"],
 ];
 const venueSite = e => { if (e.category !== "concert" || !e.venue) return ""; const m = VENUE_SITE.find(([r]) => r.test(e.venue)); return m ? m[1] : ""; };
 const siteLabel = u => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
